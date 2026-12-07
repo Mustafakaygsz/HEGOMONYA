@@ -180,8 +180,6 @@ public class AdjacencyManager : MonoBehaviour
 
     string ReadFile(string fileName)
     {
-        if (MapManager.Instance != null && MapManager.Instance.UsesHexWorld)
-            return Resources.Load<TextAsset>("Data/HexWorld/gameplay_" + fileName)?.text;
         var asset = Resources.Load<TextAsset>($"{ActiveMapDataFolder}/{fileName}");
         return asset != null ? asset.text : null;
     }

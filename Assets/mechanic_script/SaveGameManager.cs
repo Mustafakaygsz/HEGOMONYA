@@ -111,10 +111,7 @@ public partial class SaveGameManager : MonoBehaviour
 
     string GetSavePath()
     {
-        MapManager map = MapManager.Instance;
-        string fileName = map != null && map.UsesHexWorld && saveFileName == "hexworld_savegame.json"
-            ? "hexworld_588x252_savegame.json" : saveFileName;
-        return Path.Combine(Application.persistentDataPath, fileName);
+        return Path.Combine(Application.persistentDataPath, saveFileName);
     }
 
     public bool SaveGame()

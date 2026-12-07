@@ -1,7 +1,7 @@
 HEGOMONYA
 =========
 
-Hex tabanlı dünya haritasında geçen, Unity ve C# ile geliştirilen bir tur tabanlı strateji oyunu.
+Klasik vilayet haritasında geçen, Unity ve C# ile geliştirilen bir tur tabanlı strateji oyunu.
 
 Unity sürümü: 2022.3.62f3. Proje kökünü Unity Hub üzerinden açın.
 Harita, kara ve deniz birlikleri, diplomasi ve ülke yönetimi proje içinde yer alır.

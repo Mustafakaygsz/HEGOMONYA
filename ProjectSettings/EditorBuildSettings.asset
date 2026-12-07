@@ -11,7 +11,4 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/SampleScene.unity
     guid: 2cda990e2423bbf4892e6590ba056729
-  - enabled: 0
-    path: Assets/Scenes/HexWorldPrototype.unity
-    guid: a5adc66c0fc37bb45b5badadad89211a
   m_configObjects: {}

@@ -22,7 +22,6 @@ public partial class MapManager
 
     void UpdateMapRenderingCaches()
     {
-        if (UsesHexWorld) return;
         if (mat == null || idMap == null || paintPixels == null) return;
         if (CurrentMapMode == MapMode.Political && SystemInfo.SupportsTextureFormat(TextureFormat.R8))
         {

@@ -13,7 +13,7 @@ public partial class MapManager
 
     void UpdateDiplomaticCities()
     {
-        if (UsesHexWorld || cam == null || mapQuad == null)
+        if (cam == null || mapQuad == null)
         { diplomaticCities?.Hide(); return; }
         if (diplomaticCities == null) diplomaticCities = new DiplomaticCityPresentation(this);
         diplomaticCities.Tick(cam);

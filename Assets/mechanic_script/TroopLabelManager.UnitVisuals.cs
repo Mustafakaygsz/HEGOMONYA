@@ -33,7 +33,7 @@ public partial class TroopLabelManager
 
     public float SoldierIconPixelSize => GetUnitIconPixelSize(false);
 
-    float GetUnitIconPixelSize(bool ship, bool transport = false, string provinceId = null)
+    float GetUnitIconPixelSize(bool ship, bool transport = false)
     {
         float size = unitIconPixelSize * unitIconScaleMultiplier;
         // Only the art changes. Label layout, hit areas and troop text keep their scale.
@@ -46,31 +46,13 @@ public partial class TroopLabelManager
             int stage = SoldierZoomStage;
             size *= stage == 0 ? far : stage == 1 ? medium : near;
         }
-        float cellWidth = MapManager.Instance != null ? MapManager.Instance.HexCellWidth : 0f;
-        if (cellWidth <= 0f || LabelWorldUnitsPerPixel <= 0f) return size;
-        float span = !string.IsNullOrEmpty(provinceId) && MapManager.Instance != null
-            ? MapManager.Instance.GetProvinceHexSpan(provinceId) : 1f;
-        float maxWorldSize = cellWidth * span * (ship ? 1.35f : 1.25f);
-        return Mathf.Min(size, maxWorldSize / LabelWorldUnitsPerPixel);
+        return size;
     }
 
     float LabelWorldUnitsPerPixel => cam != null
         ? cam.orthographicSize * 2f / Mathf.Max(1, cam.pixelHeight) : 0f;
 
     float LabelWorldScale => targetPixelHeight * LabelWorldUnitsPerPixel / CANVAS_UNIT_H;
-
-    float GetLabelWorldScale(LabelRefs label)
-    {
-        float cellWidth = MapManager.Instance != null ? MapManager.Instance.HexCellWidth : 0f;
-        if (cellWidth <= 0f || label.bgRect == null) return LabelWorldScale;
-        float span = label.unit != null && !string.IsNullOrEmpty(label.unit.province) && MapManager.Instance != null
-            ? MapManager.Instance.GetProvinceHexSpan(label.unit.province) : 1f;
-        Vector2 box = label.bgRect.sizeDelta;
-        float maxWorldWidth = cellWidth * Mathf.Max(1.85f, span * 1.65f);
-        float minReadableScale = LabelWorldUnitsPerPixel > 0f
-            ? Mathf.Min(LabelWorldScale, 15f * LabelWorldUnitsPerPixel / CANVAS_UNIT_H) : LabelWorldScale;
-        return Mathf.Min(LabelWorldScale, Mathf.Max(minReadableScale, maxWorldWidth / Mathf.Max(1f, box.x)));
-    }
 
     public bool TryGetUnitIconWorldPosition(string province, string owner, out Vector3 position, int tier = 0, int rank = -1, bool? transport = null)
     {
@@ -234,7 +216,7 @@ public partial class TroopLabelManager
 
     void LayoutUnitIcon(LabelRefs label)
         => LayoutUnitIcon(label, GetUnitIconPixelSize(label.unit != null && label.unit.ship,
-            label.unit != null && label.unit.transport, label.unit != null ? label.unit.province : null));
+            label.unit != null && label.unit.transport));
 
     void LayoutUnitIcon(LabelRefs label, float pixelSize)
     {
@@ -243,8 +225,6 @@ public partial class TroopLabelManager
         float previousSize = view.size;
         Vector3 previousRest = view.rest;
         float unitsPerPixel = CANVAS_UNIT_H / Mathf.Max(1f, targetPixelHeight);
-        if (MapManager.Instance != null && MapManager.Instance.UsesHexWorld && LabelWorldUnitsPerPixel > 0f)
-            unitsPerPixel = LabelWorldUnitsPerPixel / Mathf.Max(.000001f, GetLabelWorldScale(label));
         view.size = pixelSize * unitsPerPixel;
         float pivotY = UnitAnimations(view.ship, view.transport)?.Pivot.y ?? .5f;
         // Keep the visible hull/feet close to the label instead of preserving
@@ -264,16 +244,9 @@ public partial class TroopLabelManager
         if (label.root == null || label.unit == null || !label.unit.enabled || label.unit.art == null)
             return Vector3.zero;
         // Center the label until the large art appears, then hand the center over to the art.
-        float centerY = label.unit.rest.y - label.unit.groupOffset.y + UnitArtCenterOffset(label.unit);
+        float centerY = label.unit.rest.y - label.unit.groupOffset.y;
         return label.root.transform.TransformVector(Vector3.up * centerY)
             * UnitIconVisibility(label.unit);
-    }
-
-    float UnitArtCenterOffset(UnitIconView unit)
-    {
-        if (MapManager.Instance == null || !MapManager.Instance.UsesHexWorld) return 0f;
-        float pivotY = UnitAnimations(unit.ship, unit.transport)?.Pivot.y ?? .5f;
-        return unit.size * (.5f - pivotY);
     }
 
     float UnitIconVisibility(UnitIconView unit)
@@ -287,8 +260,7 @@ public partial class TroopLabelManager
         if (unit?.art == null) return Vector3.zero;
         Transform parent = unit.art.parent;
         if (parent == null) return unit.art.position;
-        Vector3 center = unit.art.position + parent.TransformVector(Vector3.up * UnitArtCenterOffset(unit));
-        return Vector3.Lerp(parent.position, center, UnitIconVisibility(unit));
+        return Vector3.Lerp(parent.position, unit.art.position, UnitIconVisibility(unit));
     }
 
     void ResetUnitPose(UnitIconView view)
@@ -788,7 +760,7 @@ public partial class TroopLabelManager
             Vector3 position = Vector3.Lerp(view.fromPosition, view.toPosition, progress);
             MapManager map = MapManager.Instance;
             if (map != null) position = map.GetWorldPositionNearestToCamera(position);
-            float scale = cam != null ? GetLabelWorldScale(view.label) : view.root.transform.localScale.x;
+            float scale = cam != null ? LabelWorldScale : view.root.transform.localScale.x;
             position += view.labelOffset * scale;
             view.root.transform.localScale = Vector3.one * scale;
             LayoutUnitIcon(view.label);

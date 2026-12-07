@@ -74,19 +74,6 @@ public partial class MapManager
     bool ApplyMapModeShader()
     {
         if (mat == null) return false;
-        if (UsesHexWorld)
-        {
-            string[] keywords = { "HEX_POPULATION", "HEX_ECONOMY", "HEX_MILITARY", "HEX_BUILDINGS", "HEX_DIPLOMATIC", "HEX_PEACE" };
-            for (int i = 0; i < keywords.Length; i++)
-            {
-                if ((int)CurrentMapMode == i + 1) mat.EnableKeyword(keywords[i]);
-                else mat.DisableKeyword(keywords[i]);
-            }
-            mat.SetFloat("_GameplayMapMode", (int)CurrentMapMode);
-            if (modeDataTexture != null) mat.SetTexture(ModeDataId, modeDataTexture);
-            if (occupationDataTexture != null) mat.SetTexture(OccupationDataId, occupationDataTexture);
-            return true;
-        }
         Shader shader;
         switch (CurrentMapMode)
         {

@@ -8507,7 +8507,7 @@ MeshRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 183727427}
-  m_Enabled: 0
+  m_Enabled: 1
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_DynamicOccludee: 1
@@ -8520,7 +8520,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 0}
+  - {fileID: 2100000, guid: f37d76dffcbd07c48a639ef185f8f5e5, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -50627,7 +50627,6 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 9180001000}
   - component: {fileID: 1124539494}
   - component: {fileID: 1124539493}
   - component: {fileID: 1124539495}
@@ -50650,14 +50649,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 09b07ba67a469de4483b8f82b96fcd72, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  hexWorld: {fileID: 9180001000}
   armyNeighborGlowRatio: 0.45
   atmosphereEnabled: 1
   atmosphereMaxZoom: 0.65
   atmosphereIntensity: 0.8
   desktopZoomSmoothing: 0.045
   touchZoomSmoothing: 0.055
-  idMap: {fileID: 0}
+  idMap: {fileID: 2800000, guid: a74f91e83c2b48d09f61e2c45a8b7d10, type: 3}
   mapQuad: {fileID: 183727428}
   provinceNameText: {fileID: 0}
   provinceInfoText: {fileID: 0}
@@ -92522,7 +92520,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c8cdcde60c26c944ba32f6eed819df4b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  saveFileName: hexworld_savegame.json
+  saveFileName: savegame.json
 --- !u!114 &2084587088
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -104265,36 +104263,3 @@ SceneRoots:
   - {fileID: 281935189}
   - {fileID: 12901118}
   - {fileID: 2146000009}
-
---- !u!114 &9180001000
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1124539492}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e72faebbd7fee984daa3e719d9318b57, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  targetCamera: {fileID: 1879039299}
-  mapLayerSource: {fileID: 2100000, guid: f3e626c6a851442192cf907045f98f53, type: 2}
-  gameplayInput: 1
-  globeRadius: 5
-  globeDefaultDistance: 14.5
-  globeMinDistance: 6.8
-  globeMaxDistance: 19
-  globeApproachDistance: 5.65
-  globeFov: 45
-  globeDragSensitivity: 0.22
-  initialFocusLat: 39
-  initialFocusLon: 35
-  flatMapWidth: 40
-  flatMinOrthoSize: 0.45
-  flatMaxOrthoSize: 4.6
-  flatZoomOutTriggerOrthoSize: 4.3
-  flatEntryOrthoSize: 1.15
-  approachDuration: 0.4
-  cloudCoverDuration: 0.25
-  cloudRevealDuration: 0.45

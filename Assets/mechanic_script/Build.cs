@@ -101,8 +101,7 @@ public partial class Build : MonoBehaviour
         definitions.Clear();
         positions.Clear();
         TextAsset catalogAsset = Resources.Load<TextAsset>("Data/buildings");
-        TextAsset positionAsset = Resources.Load<TextAsset>(map != null && map.UsesHexWorld
-            ? "Data/HexWorld/gameplay_building_positions" : "Data/MapV2/building_positions");
+        TextAsset positionAsset = Resources.Load<TextAsset>("Data/MapV2/building_positions");
         BuildingCatalog catalog = catalogAsset != null ? JsonUtility.FromJson<BuildingCatalog>(catalogAsset.text) : null;
         if (catalog?.buildings != null)
             foreach (var d in catalog.buildings)

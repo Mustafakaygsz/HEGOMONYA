@@ -162,7 +162,7 @@ public partial class TroopLabelManager : MonoBehaviour
     void Start()
     {
         MapManager map = MapManager.Instance;
-        if (map != null && (map.UsesHexWorld || mapQuad == null))
+        if (map != null && mapQuad == null)
             mapQuad = map.mapQuad;
         if (cam == null) cam = Camera.main;
 
@@ -315,8 +315,7 @@ public partial class TroopLabelManager : MonoBehaviour
             _lastStartupAlpha = alpha;
             if (_startupCanvasGroup != null) _startupCanvasGroup.alpha = alpha;
         }
-        float iconAlpha = map != null && map.UsesHexWorld ? alpha
-            : startupAlpha * MapZoomPresentation.Evaluate(distance * 2f, settings).Details;
+        float iconAlpha = startupAlpha * MapZoomPresentation.Evaluate(distance * 2f, settings).Details;
         if (_unitMaterial != null && !Mathf.Approximately(_unitMaterial.color.a, iconAlpha))
             _unitMaterial.color = new Color(1f, 1f, 1f, iconAlpha);
     }
@@ -955,7 +954,7 @@ public partial class TroopLabelManager : MonoBehaviour
         if (labelGO.activeSelf != visible) labelGO.SetActive(visible);
         if (!visible) return;
 
-        Vector3 scale = Vector3.one * GetLabelWorldScale(label);
+        Vector3 scale = Vector3.one * LabelWorldScale;
         if (labelGO.transform.localScale != scale) labelGO.transform.localScale = scale;
     }
 
@@ -981,11 +980,11 @@ public partial class TroopLabelManager : MonoBehaviour
                 if (allowed) AddDeferredProvince(provinceId, province);
                 continue;
             }
-            Vector3 scale = Vector3.one * GetLabelWorldScale(kv.Value);
+            Vector3 scale = Vector3.one * LabelWorldScale;
             if (go.transform.localScale != scale) go.transform.localScale = scale;
             bool isShip = kv.Value.unit != null && kv.Value.unit.ship;
             bool isTransport = kv.Value.unit != null && kv.Value.unit.transport;
-            LayoutUnitIcon(kv.Value, GetUnitIconPixelSize(isShip, isTransport, provinceId));
+            LayoutUnitIcon(kv.Value, GetUnitIconPixelSize(isShip, isTransport));
             PositionSeaLabel(kv.Key, go);
             bool labelVisible = visible && IsUnitLabelOnScreen(kv.Value);
             if (go.activeSelf != labelVisible)
@@ -1166,9 +1165,9 @@ public partial class TroopLabelManager : MonoBehaviour
         ProvinceData province = MapManager.Instance?.GetProvince(layout.provinceId);
         if (province == null || cam == null) return;
 
-        if (_labels.TryGetValue(labelKey, out LabelRefs currentLabel))
+        if (_labels.ContainsKey(labelKey))
         {
-            Vector3 scale = Vector3.one * GetLabelWorldScale(currentLabel);
+            Vector3 scale = Vector3.one * LabelWorldScale;
             if (labelRoot.transform.localScale != scale) labelRoot.transform.localScale = scale;
         }
 
@@ -1355,7 +1354,6 @@ public partial class TroopLabelManager : MonoBehaviour
     {
         if(!isActiveAndEnabled || camera==null) return false;
         MapManager map = MapManager.Instance;
-        if (map != null && map.UsesHexWorld && !map.IsHexFlatView) return false;
         var settings=map != null ? map.VisibilitySettings : null;
         if(settings==null && (camera.orthographicSize>hideAboveZoom || camera.orthographicSize<hideBelowZoom)) return false;
         return MapZoomPresentation.ForCamera(camera,mapQuad!=null ? mapQuad.transform : null,settings).Details>.001f;

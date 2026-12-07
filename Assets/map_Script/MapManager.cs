@@ -158,9 +158,9 @@ public partial class MapManager : MonoBehaviour
     private Coroutine startupRoutine;
     private Vector2 introPlayerUv = new Vector2(0.5f, 0.5f);
     private bool provinceInteractionBlockedByClouds;
-    public bool CanInteractWithProvinces => (!UsesHexWorld || IsHexFlatView) && !cartographicIntroActive && cam != null && mapQuad != null &&
+    public bool CanInteractWithProvinces => !cartographicIntroActive && cam != null && mapQuad != null &&
         (CurrentMapMode == MapMode.Diplomatic || CanInteractWithProvinceDetails);
-    public bool CanInteractWithProvinceDetails => (!UsesHexWorld || IsHexFlatView) && !cartographicIntroActive && cam != null && mapQuad != null &&
+    public bool CanInteractWithProvinceDetails => !cartographicIntroActive && cam != null && mapQuad != null &&
         MapZoomPresentation.ForCamera(cam, mapQuad.transform, VisibilitySettings).InnerBorders *
         Mathf.Clamp01(innerBorderMaxAlpha) * borderColor.a > .001f;
 
@@ -173,8 +173,6 @@ public partial class MapManager : MonoBehaviour
         IsStartupCloudReadyForLabels = !playCartographicIntro;
         StartupPresentationAlpha = playCartographicIntro ? 0f : 1f;
         StartupUnitPresentationAlpha = playCartographicIntro ? 0f : 1f;
-
-        if (InitializeHexWorld()) return;
 
         if (idMap == null || mapQuad == null)
         {
@@ -214,7 +212,6 @@ public partial class MapManager : MonoBehaviour
         // Device Simulator can restore its last portrait profile after domain reload.
         ApplyLandscapeScreenOrientation();
         cam = Camera.main;
-        if (UsesHexWorld) { RecalculateCameraLimits(); CompleteCartographicIntro(); UpdateHexPresentation(); return; }
         if (Application.isMobilePlatform)
         {
             QualitySettings.antiAliasing = 0;
@@ -250,7 +247,6 @@ public partial class MapManager : MonoBehaviour
             ApplyLandscapeScreenOrientation();
 
         if (cam == null || mat == null) return;
-        if (UsesHexWorld && !IsHexFlatView) { ResetCameraInputState(); return; }
         if (NewGameUIManager.Instance?.BlocksArmySelectionMapInput == true)
         {
             ResetCameraInputState();
@@ -288,8 +284,6 @@ public partial class MapManager : MonoBehaviour
         ClampCameraToMap();
         if (IsMapMovementEnabled && !peaceSelecting && !cameraGestureCaptured)
             HandleInput();
-        if (UsesHexWorld && cam.orthographicSize >= hexWorld.FlatReturnSize)
-            hexWorld.LeaveFlatMapToGlobe();
     }
 
     static void ApplyLandscapeScreenOrientation()
@@ -308,7 +302,6 @@ public partial class MapManager : MonoBehaviour
 
     void LateUpdate()
     {
-        if (UsesHexWorld) UpdateHexPresentation();
         UpdateSelectionTrace();
         UpdateMapMode();
         UpdateArmySelection();
@@ -386,7 +379,6 @@ public partial class MapManager : MonoBehaviour
 
     void OnDestroy()
     {
-        DisposeHexWorld();
         DisposeMapRenderingCaches();
         if (paintUploadTile != null) Destroy(paintUploadTile);
         DisposeAtmosphere();
@@ -524,7 +516,6 @@ public partial class MapManager : MonoBehaviour
         // Haritanin onceki maksimum zoom seviyesini koru.
         zoomMin = sizePerN / 8f;
         zoomMax = (quadWorldH / 2f) * zoomOutPadding;
-        if (UsesHexWorld) { zoomMin = hexWorld.FlatMinSize; zoomMax = hexWorld.FlatMaxSize; }
 
         lastScreenW = Screen.width;
         lastScreenH = Screen.height;
@@ -688,7 +679,6 @@ public partial class MapManager : MonoBehaviour
             (!horizontalWrapEnabled && (local.x < -.5f || local.x > .5f))) return null;
 
         float wrappedU = Mathf.Repeat(local.x + 0.5f, 1f);
-        if (UsesHexWorld) return GetHexProvinceAtUv(wrappedU, local.y + .5f);
         int px = Mathf.Clamp((int)(wrappedU * idMap.width), 0, idMap.width - 1);
         int py = Mathf.Clamp((int)((local.y + 0.5f) * idMap.height), 0, idMap.height - 1);
 
@@ -738,7 +728,6 @@ public partial class MapManager : MonoBehaviour
             return;
         }
         selected = p;
-        if (UsesHexWorld) hexWorld.SelectRegion(p != null ? ColorToEnc(p.mapColor) - 1 : -1, false);
         RefreshArmySelection(p);
 
         bool isOwnedLand = p != null && p.IsLand && IsPlayerOwnedLand(p);
@@ -840,7 +829,6 @@ public partial class MapManager : MonoBehaviour
     public void ClearProvinceSelection()
     {
         selected = null;
-        if (UsesHexWorld) hexWorld.SelectRegion(-1, false);
         lastOwnedProvinceClickId = "";
         lastOwnedProvinceClickTime = -1f;
         selectionTraceActive = false;
@@ -862,7 +850,6 @@ public partial class MapManager : MonoBehaviour
     {
         if (hovered == p) return;
         hovered = p;
-        if (UsesHexWorld && mat != null) mat.SetFloat("_HoveredRegionId", p != null ? ColorToEnc(p.mapColor) - 1 : -1);
 
         if (mat == null) return;
 
@@ -947,7 +934,6 @@ public partial class MapManager : MonoBehaviour
 
     void BuildPaintTextureAndFindNeighbors()
     {
-        if (UsesHexWorld) { BuildHexPaint(); return; }
         renderTileCache?.InvalidateAll();
         countryGlowDirty = true;
         FinanceWorldRevision.MapChanged();
@@ -1079,7 +1065,6 @@ public partial class MapManager : MonoBehaviour
 
     void ApplyMaterial()
     {
-        if (UsesHexWorld) { ApplyHexMaterial(); return; }
         mat = mapQuad.material;
         ApplyMapModeShader();
         mat.SetTexture("_IdMap", idMap);
@@ -1153,7 +1138,6 @@ public partial class MapManager : MonoBehaviour
 
     string ReadFile(string f)
     {
-        if (UsesHexWorld && f == "provinces") return Resources.Load<TextAsset>("Data/HexWorld/gameplay_provinces")?.text;
         var a = Resources.Load<TextAsset>($"{ActiveMapDataFolder}/{f}");
 #if !UNITY_EDITOR
         // Oyuncu build'inde S ile kaydedilen düzenlemeler paketlenmiş Resources
@@ -1212,7 +1196,6 @@ public partial class MapManager : MonoBehaviour
 
     public ProvinceData GetProvinceAtUV(float u, float v)
     {
-        if (UsesHexWorld) return GetHexProvinceAtUv(u, v);
         if (idMap == null || idMapPixels == null) return null;
         int width = idMap.width, height = idMap.height;
         float wrappedU = Mathf.Repeat(u, 1f);
@@ -1240,7 +1223,6 @@ public partial class MapManager : MonoBehaviour
 
     public void RefreshPaintColors()
     {
-        if (UsesHexWorld) { RefreshHexColors(); return; }
         renderTileCache?.InvalidateAll();
         countryGlowDirty = true;
         if (paintTex == null || paintPixels == null || provincePixelIndices.Count == 0)
@@ -1275,7 +1257,6 @@ public partial class MapManager : MonoBehaviour
     /// </summary>
     public void RepaintProvinceFast(ProvinceData p, bool applyNow = false)
     {
-        if (UsesHexWorld) { RefreshHexProvince(p); return; }
         if (p == null || idMapPixels == null || paintPixels == null || paintTex == null)
         {
             RebuildPaintAll();
@@ -1362,7 +1343,6 @@ public partial class MapManager : MonoBehaviour
     /// </summary>
     public void ClearSelectionTint()
     {
-        if (UsesHexWorld) hexWorld.SelectRegion(-1, false);
         ClearArmyNeighborSelection();
         if (mat == null) return;
         mat.SetFloat("_SelR", -1);

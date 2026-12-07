@@ -50,7 +50,6 @@ public sealed class MinimapViewportGraphic : MaskableGraphic
     {
         if (Application.isPlaying) BindPoliticalTexture();
         bool valid = worldCamera != null && overviewCamera != null && map != null && map.mapQuad != null;
-        if (valid && map.UsesHexWorld && !map.IsHexFlatView) valid = false;
         Rect next = default;
         bool nextWrap = valid && map.horizontalWrapEnabled;
         if (valid)

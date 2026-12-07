@@ -215,7 +215,7 @@ public class CountryManager : MonoBehaviour
 
     void LoadCapitals()
     {
-        TextAsset asset = Resources.Load<TextAsset>(mapManager != null && mapManager.UsesHexWorld ? "Data/HexWorld/gameplay_capitals" : "Data/capitals");
+        TextAsset asset = Resources.Load<TextAsset>("Data/capitals");
         if (asset == null) return;
 
         CountryCapitalList list = JsonUtility.FromJson<CountryCapitalList>(asset.text);
@@ -531,8 +531,6 @@ public class CountryManager : MonoBehaviour
 
     string ReadFile(string f)
     {
-        if (f == "countries" && mapManager != null && mapManager.UsesHexWorld)
-            return Resources.Load<TextAsset>("Data/HexWorld/gameplay_countries")?.text;
         var a = Resources.Load<TextAsset>($"Data/{f}");
         if (a != null) return a.text;
 
