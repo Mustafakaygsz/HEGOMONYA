@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="61" height="57" viewBox="0 0 61 57">
+  <title>Olumsuz bildirim</title>
+  <desc>61 by 57 px square-corner tile with a dark navy frame and red interior.</desc>
+  <defs><linearGradient id="red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#65353A"/><stop offset="1" stop-color="#45252C"/></linearGradient></defs>
+  <rect x="1" y="1" width="59" height="55" fill="#111927" stroke="#26364C" stroke-width="2"/>
+  <rect x="4" y="4" width="53" height="49" fill="url(#red)"/>
+  <path d="M5 5H56" fill="none" stroke="#B88484" stroke-opacity=".25" stroke-width="1"/>
+</svg>

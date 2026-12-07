@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="650" viewBox="0 0 520 650">
+  <title>Colony Era - Ayarlar paneli</title>
+  <rect x="0" y="8" width="520" height="642" rx="13" fill="#080F19" fill-opacity="0.5"/>
+  <path d="M16 3H504L517 16V630L504 643H16L3 630V16Z" fill="#101B2A" stroke="#526980" stroke-width="1.5"/>
+  <path d="M19 11H501L509 19V627L501 635H19L11 627V19Z" fill="#162235" stroke="#2C3D51" stroke-width="1"/>
+  <path d="M20 12H500L508 20V132H12V20Z" fill="#1B2B3E"/>
+  <path d="M32 3H126M394 3H488" fill="none" stroke="#B59A5D" stroke-width="2"/>
+  <path d="M3 42V20L20 3M500 3L517 20V42M3 603V626L20 643M500 643L517 626V603" fill="none" stroke="#D8C68F" stroke-width="1.5"/>
+  <path d="M34 610H235M285 610H486" fill="none" stroke="#394B60" stroke-width="1"/>
+  <path d="M252 610L260 602L268 610L260 618Z" fill="none" stroke="#B59A5D" stroke-width="1.4"/>
+  <path d="M242 610H248M272 610H278" fill="none" stroke="#D8C68F" stroke-width="1.4"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64">
+  <title>Army — compact helmet label badge</title>
+  <path d="M14 31C14 16 21 8 32 8S50 16 50 31V51L39 56L32 51L25 56L14 51Z" fill="#F3E6C8" stroke="#1B2632" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M20 29H44V36H36V49H28V36H20Z" fill="#1B2632"/>
+  <path d="M21 24C22 17 26 14 32 14" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+</svg>

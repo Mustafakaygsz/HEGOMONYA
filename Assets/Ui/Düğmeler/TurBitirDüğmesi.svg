@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="112" viewBox="0 0 400 112">
+  <!-- Sağ uç sekmesi: alt çizgi yoktur, doğrudan alt panele gömülür. -->
+  <path d="M0 112L84 4H400V112Z" fill="#71323B"/>
+  <path d="M2 110L84 4H398V110" fill="none" stroke="#E5C782" stroke-width="3" stroke-linejoin="miter"/>
+  <path d="M21.81 104L89.89 16H386V104" fill="none" stroke="#B95A61" stroke-width="2" stroke-linejoin="miter"/>
+  <path d="M100 26H374" stroke="#B95A61" stroke-width="1" opacity=".7"/>
+</svg>

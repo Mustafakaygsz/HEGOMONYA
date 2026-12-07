@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="208" height="44" viewBox="0 0 208 44">
+<title>Colony Era - HaritaSecimDugmesi</title>
+  <path d="M10 2H198L206 10V34L198 42H10L2 34V10Z" fill="#142233" stroke="#6C6758" stroke-width="1.5"/>
+  <path d="M12 7H196L201 12V32L196 37H12L7 32V12Z" fill="#1B2D40" stroke="#334951" stroke-width="0.8"/>
+  <path d="M2 24V10L10 2H31M177 2H198L206 10V24M2 20V34L10 42H31M177 42H198L206 34V20" stroke="#C89C54" stroke-width="1.6" fill="none"/>
+  <path d="M13 8H195" stroke="#D8C68F" stroke-opacity="0.17" fill="none" stroke-width="0.8"/>
+  <circle cx="10" cy="11" r="1.2" fill="#D8C68F"/><circle cx="198" cy="33" r="1.2" fill="#A58950"/>
+</svg>

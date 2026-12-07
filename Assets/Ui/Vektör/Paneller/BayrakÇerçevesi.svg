@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="240" viewBox="0 0 336 240">
+  <title>Hegemonya — sol üst bayrak çerçevesi</title>
+  <desc>Transparent 300 by 200 flag opening at x14 y14. The inner rectangle is counter-wound; no backing, mask or flag image is included.</desc>
+  <!-- Clockwise exterior, counterclockwise opening: a real transparent hole. -->
+  <path d="M0 0H336V240H0ZM14 14V214H314V14Z" fill="#111927" fill-rule="nonzero"/>
+  <path d="M6 6H329V192C329 216 314 232 287 232H6V220H320V8H6Z" fill="#23354B"/>
+  <path d="M1 1H335V239H1Z" fill="none" stroke="#9F814E" stroke-width="2"/>
+  <path d="M1 1V239" fill="none" stroke="#34455A" stroke-width="2"/>
+  <path d="M10 10H318V218H10Z" fill="none" stroke="#C89C54" stroke-width="2"/>
+  <path d="M12.5 12.5H315.5V215.5H12.5Z" fill="none" stroke="#52647A" stroke-width="1"/>
+  <path d="M20 6H298M6 22V197" fill="none" stroke="#D5B878" stroke-width="1"/>
+  <path d="M20 228H283C305 228 323 214 327 199" fill="none" stroke="#405872" stroke-width="1"/>
+  <path d="M287 232C310 232 325 217 328 199" fill="none" stroke="#C89C54" stroke-width="1.5"/>
+</svg>

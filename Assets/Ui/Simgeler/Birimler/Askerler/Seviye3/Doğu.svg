@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Askerler 3 — E</title>
+<g transform="translate(12 18) scale(.9)">
+<polyline points="138.00,148.80 152.00,125.58" fill="none" stroke="#182735" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="138.00,148.80 152.00,125.58" fill="none" stroke="#E1D2AA" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M147.0 118.57999999999998L144.0 56.579999999999984L152.0 35.579999999999984L160.0 56.579999999999984L157.0 118.57999999999998Z" fill="#ACD7D7" stroke="#182735" stroke-width="3"/>
+<path d="M152.0 41.579999999999984V117.57999999999998H156.0L158.0 57.579999999999984Z" fill="#63758A"/>
+<path d="M140.0 120.57999999999998H164.0M152.0 123.57999999999998V144.57999999999998" fill="none" stroke="#C89C54" stroke-width="6" stroke-linecap="round"/>
+<ellipse cx="152.00" cy="128.58" rx="7" ry="9" fill="#E1B78D" stroke="#182735" stroke-width="3"/>
+<polyline points="128.00,155.30 128.00,204.06" fill="none" stroke="#182735" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="128.00,155.30 128.00,204.06" fill="none" stroke="#63758A" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="128.00,201.06 136.00,216.06" fill="none" stroke="#422D27" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="128.00,201.06 131.00,204.06" fill="none" stroke="#A36639" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="128.00,142.70 128.00,189.94" fill="none" stroke="#182735" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="128.00,142.70 128.00,189.94" fill="none" stroke="#63758A" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="128.00,186.94 136.00,201.94" fill="none" stroke="#422D27" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="128.00,186.94 131.00,189.94" fill="none" stroke="#A36639" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="119.00,94.02 119.00,67.98 136.00,132.30 140.00,148.06 138.00,140.00 140.00,154.36 136.00,161.70" fill="#344C5B" stroke="#182735" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="137.00,94.02 137.00,67.98 145.00,105.50 136.00,132.30 140.00,148.06 138.00,140.00 140.00,154.36 136.00,161.70 145.00,126.50" fill="#427C98" stroke="#182735" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="114.00,93.60 145.00,93.60 145.00,161.70 114.00,161.70" fill="#344C5B" stroke="#182735" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="146.00,129.34 146.00,106.66" fill="none" stroke="#422D27" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="148.00" cy="118.00" rx="5" ry="5" fill="#C89C54" stroke="#182735" stroke-width="2"/>
+<polyline points="128.00,96.18 138.00,133.80" fill="none" stroke="#182735" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="128.00,96.18 138.00,133.80" fill="none" stroke="#E1D2AA" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="147.00,91.50 147.00,70.50 149.00,93.66 151.00,105.86 151.00,120.14 149.00,116.34" fill="#63758A" stroke="#182735" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="152.00,94.56 152.00,107.30 152.00,106.00" fill="none" stroke="#ACD7D7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="128.00" cy="96.18" rx="13" ry="8" fill="#63758A" stroke="#182735" stroke-width="3"/>
+<ellipse cx="128.00" cy="71.82" rx="13" ry="8" fill="#63758A" stroke="#182735" stroke-width="3"/>
+<polyline points="128.00,84.00 128.00,65.00" fill="none" stroke="#CA9068" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="128.00" cy="51.00" rx="19" ry="24" fill="#E1B78D" stroke="#182735" stroke-width="3"/>
+<polyline points="116.00,32.00 120.00,12.00 140.00,11.00 150.00,24.00" fill="none" stroke="#BB4850" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="128.00" cy="39.00" rx="22" ry="19" fill="#63758A" stroke="#182735" stroke-width="3"/>
+<polyline points="142.00,51.98 142.00,36.02" fill="none" stroke="#C89C54" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="146.00,55.78 146.00,48.22" fill="none" stroke="#182735" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="148.00,45.00 150.00,61.00" fill="none" stroke="#C89C54" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="140.00,54.72 141.00,75.72" fill="none" stroke="#63758A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="140.00,41.28 141.00,62.28" fill="none" stroke="#63758A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="127.00,31.78 128.00,39.46" fill="none" stroke="#ACD7D7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="151.00,83.12 157.00,63.20 151.00,61.28 152.00,96.96 158.00,135.20 152.00,115.44" fill="#C89C54" stroke="#182735" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="152.00,84.18 158.00,70.20 152.00,68.22 153.00,97.48 159.00,125.20 153.00,110.92" fill="#427C98" stroke="#182735" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="160.00,80.20 160.00,114.20" fill="none" stroke="#C89C54" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="157.00,99.24 157.00,89.16" fill="none" stroke="#C89C54" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="161.00" cy="94.20" rx="4" ry="6" fill="#E1D2AA" stroke="#182735" stroke-width="2"/>
+</g>
+</svg>

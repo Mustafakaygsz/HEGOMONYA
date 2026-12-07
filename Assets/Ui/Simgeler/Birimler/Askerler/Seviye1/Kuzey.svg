@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Askerler 1 — N</title>
+<g transform="translate(12 18) scale(.9)">
+<polyline points="98.00,83.58 87.00,120.22 89.00,133.86" fill="none" stroke="#182735" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="98.00,83.58 87.00,120.22" fill="none" stroke="#E1D2AA" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="89.00" cy="131.86" rx="7" ry="10" fill="#E1B78D" stroke="#182735" stroke-width="3"/>
+<polyline points="143.00,149.00 144.80,197.00" fill="none" stroke="#182735" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="143.00,149.00 144.80,197.00" fill="none" stroke="#63758A" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="144.80,194.00 144.80,205.64" fill="none" stroke="#422D27" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="144.80,194.00 144.80,195.74" fill="none" stroke="#A36639" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="113.00,149.00 111.20,197.00" fill="none" stroke="#182735" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="113.00,149.00 111.20,197.00" fill="none" stroke="#63758A" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="111.20,194.00 111.20,205.64" fill="none" stroke="#422D27" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="111.20,194.00 111.20,195.74" fill="none" stroke="#A36639" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="159.00,84.78 97.00,84.78 93.00,143.64 121.00,145.96 128.00,135.80 136.00,145.96 163.00,143.64" fill="#BAAC89" stroke="#182735" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="159.00,77.22 97.00,77.22 103.00,108.86 93.00,143.64 121.00,145.96 128.00,135.80 136.00,145.96 163.00,143.64 153.00,108.86" fill="#E1D2AA" stroke="#182735" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="155.00,110.44 101.00,110.44" fill="none" stroke="#422D27" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="128.00" cy="109.60" rx="5" ry="5" fill="#C89C54" stroke="#182735" stroke-width="2"/>
+<polyline points="157.00,84.00 168.00,112.80" fill="none" stroke="#182735" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="157.00,84.00 168.00,112.80" fill="none" stroke="#E1D2AA" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="128.00,84.00 128.00,65.00" fill="none" stroke="#CA9068" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="128.00" cy="51.00" rx="19" ry="24" fill="#422D27" stroke="#182735" stroke-width="3"/>
+<ellipse cx="128.00" cy="36.84" rx="20" ry="12" fill="#422D27" stroke="#182735" stroke-width="3"/>
+<ellipse cx="128.00" cy="52.10" rx="19" ry="19" fill="#422D27" stroke="#182735" stroke-width="3"/>
+<polyline points="137.00,36.78 123.00,32.78" fill="none" stroke="#A36639" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="168.00,127.80 177.00,94.92" fill="none" stroke="#182735" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="168.00,127.80 177.00,94.92" fill="none" stroke="#E1D2AA" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M172.0 87.91999999999999L169.0 25.919999999999987L177.0 4.9199999999999875L185.0 25.919999999999987L182.0 87.91999999999999Z" fill="#ACD7D7" stroke="#182735" stroke-width="3"/>
+<path d="M177.0 10.919999999999987V86.91999999999999H181.0L183.0 26.919999999999987Z" fill="#63758A"/>
+<path d="M165.0 89.91999999999999H189.0M177.0 92.91999999999999V113.91999999999999" fill="none" stroke="#C89C54" stroke-width="6" stroke-linecap="round"/>
+<ellipse cx="177.00" cy="97.92" rx="7" ry="9" fill="#E1B78D" stroke="#182735" stroke-width="3"/>
+</g>
+</svg>

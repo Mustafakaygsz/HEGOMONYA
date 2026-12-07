@@ -1,0 +1,46 @@
+{
+  "buildings": [
+    {
+      "kind": 0,
+      "displayName": "Liman",
+      "goldCost": 60,
+      "buildTurns": 3
+    },
+    {
+      "kind": 1,
+      "displayName": "Deniz Feneri",
+      "goldCost": 30,
+      "buildTurns": 2
+    },
+    {
+      "kind": 2,
+      "displayName": "Kale",
+      "goldCost": 80,
+      "buildTurns": 4
+    },
+    {
+      "kind": 3,
+      "displayName": "Ordugâh",
+      "goldCost": 50,
+      "buildTurns": 3
+    },
+    {
+      "kind": 4,
+      "displayName": "Gözetleme Kulesi",
+      "goldCost": 20,
+      "buildTurns": 2
+    },
+    {
+      "kind": 5,
+      "displayName": "Ordu Kampı",
+      "goldCost": 35,
+      "buildTurns": 2
+    },
+    {
+      "kind": 6,
+      "displayName": "Çiftlik",
+      "goldCost": 25,
+      "buildTurns": 2
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+<title>Ticaret — ahşap sandıklar, altın ve karşılıklı oklar</title>
+<desc>Hegemonya material icon. Transparent canvas; atlas-free solid vector colors.</desc>
+<path d="M54 63Q132 5 199 58L211 43L223 96L170 78L185 67Q125 25 65 77Z" fill="#699566" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M204 196Q128 250 60 202L48 216L35 165L87 181L74 192Q133 228 194 183Z" fill="#EABF4F" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="translate(33 91) scale(1.123076923076923)">
+<rect x="0" y="0" width="65" height="65" rx="2" fill="#A36639" stroke="#182735" stroke-width="3"/>
+<path d="M21 5V60M43 5V60" fill="none" stroke="#6D462F" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 6L59 59M6 6H59V59H6Z" fill="none" stroke="#E1D2AA" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="7" cy="7" rx="2.5" ry="2.5" fill="#EAD79D" stroke="#715736" stroke-width="1"/>
+<ellipse cx="58" cy="7" rx="2.5" ry="2.5" fill="#EAD79D" stroke="#715736" stroke-width="1"/>
+<ellipse cx="7" cy="58" rx="2.5" ry="2.5" fill="#EAD79D" stroke="#715736" stroke-width="1"/>
+<ellipse cx="58" cy="58" rx="2.5" ry="2.5" fill="#EAD79D" stroke="#715736" stroke-width="1"/>
+</g>
+<g transform="translate(148 115) scale(1.123076923076923)">
+<rect x="0" y="0" width="65" height="65" rx="2" fill="#A36639" stroke="#182735" stroke-width="3"/>
+<path d="M21 5V60M43 5V60" fill="none" stroke="#6D462F" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 6L59 59M6 6H59V59H6Z" fill="none" stroke="#E1D2AA" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="7" cy="7" rx="2.5" ry="2.5" fill="#EAD79D" stroke="#715736" stroke-width="1"/>
+<ellipse cx="58" cy="7" rx="2.5" ry="2.5" fill="#EAD79D" stroke="#715736" stroke-width="1"/>
+<ellipse cx="7" cy="58" rx="2.5" ry="2.5" fill="#EAD79D" stroke="#715736" stroke-width="1"/>
+<ellipse cx="58" cy="58" rx="2.5" ry="2.5" fill="#EAD79D" stroke="#715736" stroke-width="1"/>
+</g>
+<ellipse cx="121" cy="164" rx="16" ry="7.04" fill="#805020" stroke="#59452A" stroke-width="2"/>
+<ellipse cx="121" cy="160" rx="16" ry="7.04" fill="#EABF4F" stroke="#795429" stroke-width="2"/>
+<path d="M110.6 160Q121 153.92 131.4 160" fill="none" stroke="#FFF0A4" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="121" cy="157" rx="16" ry="7.04" fill="#805020" stroke="#59452A" stroke-width="2"/>
+<ellipse cx="121" cy="153" rx="16" ry="7.04" fill="#EABF4F" stroke="#795429" stroke-width="2"/>
+<path d="M110.6 153Q121 146.92 131.4 153" fill="none" stroke="#FFF0A4" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="121" cy="150" rx="16" ry="7.04" fill="#805020" stroke="#59452A" stroke-width="2"/>
+<ellipse cx="121" cy="146" rx="16" ry="7.04" fill="#EABF4F" stroke="#795429" stroke-width="2"/>
+<path d="M110.6 146Q121 139.92 131.4 146" fill="none" stroke="#FFF0A4" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="118" cy="187" rx="12" ry="5.28" fill="#805020" stroke="#59452A" stroke-width="2"/>
+<ellipse cx="118" cy="183" rx="12" ry="5.28" fill="#EABF4F" stroke="#795429" stroke-width="2"/>
+<path d="M110.2 183Q118 178.44 125.8 183" fill="none" stroke="#FFF0A4" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+</svg>

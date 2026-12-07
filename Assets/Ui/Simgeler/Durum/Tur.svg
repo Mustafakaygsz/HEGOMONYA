@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+  <title>Tur — Altın Kum Saati</title>
+  <desc>Hegemonya turn icon. Broad gold caps, blue glass and ivory sand. Solid vector colors on a transparent canvas, designed for small UI sizes.</desc>
+  <!-- Thick glass silhouette with a generous central neck. -->
+  <path d="M64 47H192V68C192 93 171 108 145 125V131C171 148 192 163 192 188V209H64V188C64 163 85 148 111 131V125C85 108 64 93 64 68Z" fill="#427C98" stroke="#182735" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M164 51H186V69C186 89 165 105 139 122V135C165 152 186 168 186 189V205H164V184C164 162 143 149 128 137V119C151 101 164 90 164 68Z" fill="#344C5B"/>
+  <!-- Two solid sand masses, connected by a single falling stream. -->
+  <path d="M77 77H179C173 95 150 109 128 121C106 109 83 95 77 77Z" fill="#E1D2AA" stroke="#182735" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M83 81H171L157 91H96Z" fill="#FFF3CB"/>
+  <path d="M128 123V161" fill="none" stroke="#EABF4F" stroke-width="7" stroke-linecap="round"/>
+  <path d="M75 202V187Q95 180 115 163Q128 152 141 163Q161 180 181 187V202Z" fill="#EABF4F" stroke="#182735" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M82 191Q103 182 121 168Q128 161 135 168L146 178Q113 188 82 191Z" fill="#FFF0A4"/>
+  <!-- Broad highlights avoid fragile decorative details. -->
+  <path d="M75 55V65M76 96L98 115M76 174Q81 159 97 148" fill="none" stroke="#ACBFCA" stroke-width="6" stroke-linecap="round"/>
+  <!-- Gold cap bevels are built from flat fills for Unity SVG import. -->
+  <path d="M51 25H205V47L190 59H66L51 47Z" fill="#BC8430" stroke="#182735" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M51 25H205V43H51Z" fill="#EABF4F" stroke="#182735" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M64 32H192" fill="none" stroke="#FFF0A4" stroke-width="5" stroke-linecap="round"/>
+  <path d="M66 197H190L205 209V231H51V209Z" fill="#BC8430" stroke="#182735" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M66 197H190L205 211H51Z" fill="#EABF4F" stroke="#182735" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M70 202H184" fill="none" stroke="#FFF0A4" stroke-width="4" stroke-linecap="round"/>
+</svg>

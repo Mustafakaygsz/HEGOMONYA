@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="456" height="96" viewBox="0 0 456 96">
+  <title>Ayarlar baslik bezemesi</title>
+  <path d="M7 10H57L66 19V69L57 78H7L0 71V17Z" fill="#142132" stroke="#40566C" stroke-width="1"/>
+  <g fill="none" stroke="#D8C68F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 26V34M18 44V62M33 26V51M33 61V62M48 26V39M48 49V62"/>
+    <path d="M12 34H24V44H12ZM27 51H39V61H27ZM42 39H54V49H42Z" fill="#203447"/>
+  </g>
+  <path d="M0 95H456" stroke="#40566C" stroke-width="1"/>
+  <path d="M0 95H66" stroke="#D8C68F" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Askerler 1 — S</title>
+<g transform="translate(12 18) scale(.9)">
+<polyline points="113.00,149.00 111.20,197.00" fill="none" stroke="#182735" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="113.00,149.00 111.20,197.00" fill="none" stroke="#63758A" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="111.20,194.00 111.20,212.36" fill="none" stroke="#422D27" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="111.20,194.00 111.20,198.26" fill="none" stroke="#A36639" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="143.00,149.00 144.80,197.00" fill="none" stroke="#182735" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="143.00,149.00 144.80,197.00" fill="none" stroke="#63758A" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="144.80,194.00 144.80,212.36" fill="none" stroke="#422D27" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="144.80,194.00 144.80,198.26" fill="none" stroke="#A36639" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="97.00,77.22 159.00,77.22 163.00,150.36 135.00,156.04 128.00,144.20 120.00,156.04 93.00,150.36" fill="#BAAC89" stroke="#182735" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="97.00,84.78 159.00,84.78 153.00,123.14 163.00,150.36 135.00,156.04 128.00,144.20 120.00,156.04 93.00,150.36 103.00,123.14" fill="#E1D2AA" stroke="#182735" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="101.00,125.56 155.00,125.56" fill="none" stroke="#422D27" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="128.00" cy="126.40" rx="5" ry="5" fill="#C89C54" stroke="#182735" stroke-width="2"/>
+<polyline points="99.00,84.00 88.00,121.20" fill="none" stroke="#182735" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="99.00,84.00 88.00,121.20" fill="none" stroke="#E1D2AA" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="128.00,84.00 128.00,65.00" fill="none" stroke="#CA9068" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="128.00" cy="51.00" rx="19" ry="24" fill="#E1B78D" stroke="#182735" stroke-width="3"/>
+<ellipse cx="128.00" cy="35.16" rx="20" ry="12" fill="#422D27" stroke="#182735" stroke-width="3"/>
+<ellipse cx="128.00" cy="58.98" rx="4" ry="5" fill="#CA9068" stroke="#182735" stroke-width="1"/>
+<ellipse cx="120.00" cy="49.56" rx="2" ry="2" fill="#182735" stroke="#182735" stroke-width="0"/>
+<ellipse cx="136.00" cy="49.56" rx="2" ry="2" fill="#182735" stroke="#182735" stroke-width="0"/>
+<polyline points="88.00,136.20 79.00,115.08" fill="none" stroke="#182735" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="88.00,136.20 79.00,115.08" fill="none" stroke="#E1D2AA" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M74.0 108.08000000000001L71.0 46.08000000000001L79.0 25.080000000000013L87.0 46.08000000000001L84.0 108.08000000000001Z" fill="#ACD7D7" stroke="#182735" stroke-width="3"/>
+<path d="M79.0 31.080000000000013V107.08000000000001H83.0L85.0 47.08000000000001Z" fill="#63758A"/>
+<path d="M67.0 110.08000000000001H91.0M79.0 113.08000000000001V134.08" fill="none" stroke="#C89C54" stroke-width="6" stroke-linecap="round"/>
+<ellipse cx="79.00" cy="118.08" rx="7" ry="9" fill="#E1B78D" stroke="#182735" stroke-width="3"/>
+<polyline points="158.00,84.42 169.00,127.78 167.00,148.14" fill="none" stroke="#182735" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="158.00,84.42 169.00,127.78" fill="none" stroke="#E1D2AA" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="167.00" cy="146.14" rx="7" ry="10" fill="#E1B78D" stroke="#182735" stroke-width="3"/>
+</g>
+</svg>

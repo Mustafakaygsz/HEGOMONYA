@@ -1,0 +1,167 @@
+{
+  "frameSize": 256,
+  "stride": 260,
+  "padding": 2,
+  "columns": 4,
+  "rowsPerPage": 2,
+  "pivotX": 0.5,
+  "pivotY": 0.25,
+  "clips": [
+    {
+      "tier": 1,
+      "motion": 0,
+      "frameCount": 1,
+      "fps": 12,
+      "loop": true,
+      "width": 1040,
+      "height": 520,
+      "sheet": "Transport",
+      "pages": [
+        "Transport"
+      ]
+    },
+    {
+      "tier": 1,
+      "motion": 1,
+      "frameCount": 1,
+      "fps": 12,
+      "loop": true,
+      "width": 1040,
+      "height": 520,
+      "sheet": "Transport",
+      "pages": [
+        "Transport"
+      ]
+    },
+    {
+      "tier": 1,
+      "motion": 2,
+      "frameCount": 1,
+      "fps": 12,
+      "loop": false,
+      "width": 1040,
+      "height": 520,
+      "sheet": "Transport",
+      "pages": [
+        "Transport"
+      ]
+    },
+    {
+      "tier": 1,
+      "motion": 3,
+      "frameCount": 1,
+      "fps": 12,
+      "loop": false,
+      "width": 1040,
+      "height": 520,
+      "sheet": "Transport",
+      "pages": [
+        "Transport"
+      ]
+    },
+    {
+      "tier": 2,
+      "motion": 0,
+      "frameCount": 1,
+      "fps": 12,
+      "loop": true,
+      "width": 1040,
+      "height": 520,
+      "sheet": "Transport",
+      "pages": [
+        "Transport"
+      ]
+    },
+    {
+      "tier": 2,
+      "motion": 1,
+      "frameCount": 1,
+      "fps": 12,
+      "loop": true,
+      "width": 1040,
+      "height": 520,
+      "sheet": "Transport",
+      "pages": [
+        "Transport"
+      ]
+    },
+    {
+      "tier": 2,
+      "motion": 2,
+      "frameCount": 1,
+      "fps": 12,
+      "loop": false,
+      "width": 1040,
+      "height": 520,
+      "sheet": "Transport",
+      "pages": [
+        "Transport"
+      ]
+    },
+    {
+      "tier": 2,
+      "motion": 3,
+      "frameCount": 1,
+      "fps": 12,
+      "loop": false,
+      "width": 1040,
+      "height": 520,
+      "sheet": "Transport",
+      "pages": [
+        "Transport"
+      ]
+    },
+    {
+      "tier": 3,
+      "motion": 0,
+      "frameCount": 1,
+      "fps": 12,
+      "loop": true,
+      "width": 1040,
+      "height": 520,
+      "sheet": "Transport",
+      "pages": [
+        "Transport"
+      ]
+    },
+    {
+      "tier": 3,
+      "motion": 1,
+      "frameCount": 1,
+      "fps": 12,
+      "loop": true,
+      "width": 1040,
+      "height": 520,
+      "sheet": "Transport",
+      "pages": [
+        "Transport"
+      ]
+    },
+    {
+      "tier": 3,
+      "motion": 2,
+      "frameCount": 1,
+      "fps": 12,
+      "loop": false,
+      "width": 1040,
+      "height": 520,
+      "sheet": "Transport",
+      "pages": [
+        "Transport"
+      ]
+    },
+    {
+      "tier": 3,
+      "motion": 3,
+      "frameCount": 1,
+      "fps": 12,
+      "loop": false,
+      "width": 1040,
+      "height": 520,
+      "sheet": "Transport",
+      "pages": [
+        "Transport"
+      ]
+    }
+  ]
+}

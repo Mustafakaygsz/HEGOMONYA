@@ -1,0 +1,1617 @@
+{
+  "regions": [
+    {
+      "id": "canada-west",
+      "provinceIds": [
+        "map_land_06555",
+        "map_land_06304",
+        "map_land_07069"
+      ],
+      "fallbackU": [
+        0.1325611,
+        0.1746437,
+        0.1471164
+      ],
+      "fallbackV": [
+        0.8865899,
+        0.9246915,
+        0.9317573
+      ],
+      "width": 0.03213,
+      "height": 0.05076,
+      "travelSeconds": 14.0,
+      "weatherSeconds": 28,
+      "fadeSeconds": 7,
+      "phaseSeconds": 9,
+      "weatherCycle": [
+        "snow",
+        "snow",
+        "snow",
+        "snow",
+        "clear"
+      ],
+      "areaMinU": 0,
+      "areaMinV": 0.87,
+      "areaMaxU": 0.21,
+      "areaMaxV": 1,
+      "areaPerCloud": 0.00296
+    },
+    {
+      "id": "canada-east",
+      "provinceIds": [
+        "map_land_07943",
+        "map_land_08413",
+        "map_land_02420"
+      ],
+      "fallbackU": [
+        0.2904905,
+        0.3004443,
+        0.2658979
+      ],
+      "fallbackV": [
+        0.8756893,
+        0.8878862,
+        0.9215217
+      ],
+      "width": 0.03213,
+      "height": 0.05076,
+      "travelSeconds": 16.5,
+      "weatherSeconds": 31,
+      "fadeSeconds": 7,
+      "phaseSeconds": 26,
+      "weatherCycle": [
+        "snow",
+        "snow",
+        "snow",
+        "snow",
+        "clear"
+      ],
+      "areaMinU": 0.21,
+      "areaMinV": 0.87,
+      "areaMaxU": 0.36,
+      "areaMaxV": 1,
+      "areaPerCloud": 0.00296
+    },
+    {
+      "id": "greenland",
+      "provinceIds": [
+        "map_land_06956",
+        "map_land_06641",
+        "map_land_04488"
+      ],
+      "fallbackU": [
+        0.388529,
+        0.4096335,
+        0.3684788
+      ],
+      "fallbackV": [
+        0.9651989,
+        0.9677958,
+        0.9738687
+      ],
+      "width": 0.03213,
+      "height": 0.05076,
+      "travelSeconds": 19.0,
+      "weatherSeconds": 34,
+      "fadeSeconds": 7,
+      "phaseSeconds": 43,
+      "weatherCycle": [
+        "snow",
+        "snow",
+        "snow",
+        "snow",
+        "clear"
+      ],
+      "areaMinU": 0.36,
+      "areaMinV": 0.87,
+      "areaMaxU": 0.48,
+      "areaMaxV": 1,
+      "areaPerCloud": 0.00296
+    },
+    {
+      "id": "scandinavia",
+      "provinceIds": [
+        "map_r20260921_no_013",
+        "map_r20260921_no_015",
+        "map_r20260921_no_005"
+      ],
+      "fallbackU": [
+        0.5294163,
+        0.5392473,
+        0.5424731
+      ],
+      "fallbackV": [
+        0.8974095,
+        0.9352385,
+        0.9438734
+      ],
+      "width": 0.03213,
+      "height": 0.05076,
+      "travelSeconds": 21.5,
+      "weatherSeconds": 37,
+      "fadeSeconds": 7,
+      "phaseSeconds": 60,
+      "weatherCycle": [
+        "snow",
+        "snow",
+        "snow",
+        "snow",
+        "clear"
+      ],
+      "areaMinU": 0.48,
+      "areaMinV": 0.87,
+      "areaMaxU": 0.6,
+      "areaMaxV": 1,
+      "areaPerCloud": 0.00296
+    },
+    {
+      "id": "russia-north-west",
+      "provinceIds": [
+        "map_land_08545",
+        "map_land_04779",
+        "map_land_07078"
+      ],
+      "fallbackU": [
+        0.6369432,
+        0.6963902,
+        0.6473886
+      ],
+      "fallbackV": [
+        0.8957648,
+        0.9204359,
+        0.9307155
+      ],
+      "width": 0.03213,
+      "height": 0.05076,
+      "travelSeconds": 24.0,
+      "weatherSeconds": 40,
+      "fadeSeconds": 7,
+      "phaseSeconds": 77,
+      "weatherCycle": [
+        "snow",
+        "snow",
+        "snow",
+        "snow",
+        "clear"
+      ],
+      "areaMinU": 0.6,
+      "areaMinV": 0.87,
+      "areaMaxU": 0.73,
+      "areaMaxV": 1,
+      "areaPerCloud": 0.00296
+    },
+    {
+      "id": "siberia-north",
+      "provinceIds": [
+        "map_land_08411",
+        "map_land_03089",
+        "map_land_08359"
+      ],
+      "fallbackU": [
+        0.793318,
+        0.8251152,
+        0.8091398
+      ],
+      "fallbackV": [
+        0.9261924,
+        0.9335938,
+        0.9648438
+      ],
+      "width": 0.03213,
+      "height": 0.05076,
+      "travelSeconds": 14.0,
+      "weatherSeconds": 43,
+      "fadeSeconds": 7,
+      "phaseSeconds": 94,
+      "weatherCycle": [
+        "snow",
+        "snow",
+        "snow",
+        "snow",
+        "clear"
+      ],
+      "areaMinU": 0.73,
+      "areaMinV": 0.87,
+      "areaMaxU": 0.88,
+      "areaMaxV": 1,
+      "areaPerCloud": 0.00296
+    },
+    {
+      "id": "russia-north-east",
+      "provinceIds": [
+        "map_land_06667",
+        "map_land_06769",
+        "map_land_07462"
+      ],
+      "fallbackU": [
+        0.9072965,
+        0.9647465,
+        0.9390937
+      ],
+      "fallbackV": [
+        0.8974095,
+        0.9027549,
+        0.9179688
+      ],
+      "width": 0.03213,
+      "height": 0.05076,
+      "travelSeconds": 16.5,
+      "weatherSeconds": 28,
+      "fadeSeconds": 7,
+      "phaseSeconds": 111,
+      "weatherCycle": [
+        "snow",
+        "snow",
+        "snow",
+        "snow",
+        "clear"
+      ],
+      "areaMinU": 0.88,
+      "areaMinV": 0.87,
+      "areaMaxU": 1,
+      "areaMaxV": 1,
+      "areaPerCloud": 0.00296
+    },
+    {
+      "id": "us-west",
+      "provinceIds": [
+        "map_land_08510",
+        "map_land_08286",
+        "map_land_04875"
+      ],
+      "fallbackU": [
+        0.1675204,
+        0.1999016,
+        0.1792083
+      ],
+      "fallbackV": [
+        0.7265822,
+        0.7395267,
+        0.7448935
+      ],
+      "width": 0.03213,
+      "height": 0.05076,
+      "travelSeconds": 19.0,
+      "weatherSeconds": 31,
+      "fadeSeconds": 7,
+      "phaseSeconds": 128,
+      "weatherCycle": [
+        "rain",
+        "clear",
+        "rain",
+        "rain",
+        "clear"
+      ],
+      "areaMinU": 0.12,
+      "areaMinV": 0.66,
+      "areaMaxU": 0.24,
+      "areaMaxV": 0.82,
+      "areaPerCloud": 0.0037
+    },
+    {
+      "id": "us-east",
+      "provinceIds": [
+        "map_land_05036",
+        "map_land_05814",
+        "map_land_08518"
+      ],
+      "fallbackU": [
+        0.2591296,
+        0.2867768,
+        0.2639099
+      ],
+      "fallbackV": [
+        0.7085841,
+        0.7511964,
+        0.7577268
+      ],
+      "width": 0.03213,
+      "height": 0.05076,
+      "travelSeconds": 21.5,
+      "weatherSeconds": 34,
+      "fadeSeconds": 7,
+      "phaseSeconds": 145,
+      "weatherCycle": [
+        "rain",
+        "clear",
+        "rain",
+        "rain",
+        "clear"
+      ],
+      "areaMinU": 0.24,
+      "areaMinV": 0.66,
+      "areaMaxU": 0.34,
+      "areaMaxV": 0.82,
+      "areaPerCloud": 0.0037
+    },
+    {
+      "id": "canada-south",
+      "provinceIds": [
+        "map_land_04744",
+        "map_land_04743",
+        "map_land_08029"
+      ],
+      "fallbackU": [
+        0.2221766,
+        0.2673716,
+        0.2360172
+      ],
+      "fallbackV": [
+        0.8186713,
+        0.8386609,
+        0.8667533
+      ],
+      "width": 0.03213,
+      "height": 0.05076,
+      "travelSeconds": 24.0,
+      "weatherSeconds": 37,
+      "fadeSeconds": 7,
+      "phaseSeconds": 162,
+      "weatherCycle": [
+        "rain",
+        "clear",
+        "rain",
+        "rain",
+        "clear"
+      ],
+      "areaMinU": 0.08,
+      "areaMinV": 0.8,
+      "areaMaxU": 0.34,
+      "areaMaxV": 0.87,
+      "areaPerCloud": 0.0037
+    },
+    {
+      "id": "europe-west",
+      "provinceIds": [
+        "map_r20260921_fr_004",
+        "map_r20260921_fr_005",
+        "map_r20260921_fr_041"
+      ],
+      "fallbackU": [
+        0.4991551,
+        0.5205069,
+        0.4963902
+      ],
+      "fallbackV": [
+        0.7761102,
+        0.8048931,
+        0.8094161
+      ],
+      "width": 0.03213,
+      "height": 0.05076,
+      "travelSeconds": 14.0,
+      "weatherSeconds": 40,
+      "fadeSeconds": 7,
+      "phaseSeconds": 179,
+      "weatherCycle": [
+        "rain",
+        "clear",
+        "rain",
+        "rain",
+        "clear"
+      ],
+      "areaMinU": 0.47,
+      "areaMinV": 0.72,
+      "areaMaxU": 0.54,
+      "areaMaxV": 0.87,
+      "areaPerCloud": 0.0037
+    },
+    {
+      "id": "europe-east",
+      "provinceIds": [
+        "map_r20260921_ua_014",
+        "map_r20260921_ua_005",
+        "map_r20260921_ua_011"
+      ],
+      "fallbackU": [
+        0.5639785,
+        0.6006912,
+        0.5735023
+      ],
+      "fallbackV": [
+        0.8044819,
+        0.8139391,
+        0.8213405
+      ],
+      "width": 0.03213,
+      "height": 0.05076,
+      "travelSeconds": 16.5,
+      "weatherSeconds": 43,
+      "fadeSeconds": 7,
+      "phaseSeconds": 196,
+      "weatherCycle": [
+        "rain",
+        "clear",
+        "rain",
+        "rain",
+        "clear"
+      ],
+      "areaMinU": 0.54,
+      "areaMinV": 0.76,
+      "areaMaxU": 0.63,
+      "areaMaxV": 0.87,
+      "areaPerCloud": 0.0037
+    },
+    {
+      "id": "anatolia",
+      "provinceIds": [
+        "map_land_06077",
+        "map_land_06831",
+        "map_land_04973"
+      ],
+      "fallbackU": [
+        0.5770353,
+        0.6154378,
+        0.5902458
+      ],
+      "fallbackV": [
+        0.7267681,
+        0.7456826,
+        0.748972
+      ],
+      "width": 0.03213,
+      "height": 0.05076,
+      "travelSeconds": 19.0,
+      "weatherSeconds": 28,
+      "fadeSeconds": 7,
+      "phaseSeconds": 213,
+      "weatherCycle": [
+        "rain",
+        "clear",
+        "rain",
+        "rain",
+        "clear"
+      ],
+      "areaMinU": 0.56,
+      "areaMinV": 0.71,
+      "areaMaxU": 0.63,
+      "areaMaxV": 0.77,
+      "areaPerCloud": 0.0037
+    },
+    {
+      "id": "russia-south",
+      "provinceIds": [
+        "map_land_08172",
+        "map_land_08256",
+        "map_land_06025"
+      ],
+      "fallbackU": [
+        0.7392473,
+        0.7811828,
+        0.7610599
+      ],
+      "fallbackV": [
+        0.8349095,
+        0.8546464,
+        0.8567023
+      ],
+      "width": 0.03213,
+      "height": 0.05076,
+      "travelSeconds": 21.5,
+      "weatherSeconds": 31,
+      "fadeSeconds": 7,
+      "phaseSeconds": 230,
+      "weatherCycle": [
+        "rain",
+        "clear",
+        "rain",
+        "rain",
+        "clear"
+      ],
+      "areaMinU": 0.63,
+      "areaMinV": 0.82,
+      "areaMaxU": 1,
+      "areaMaxV": 0.87,
+      "areaPerCloud": 0.0037
+    },
+    {
+      "id": "india",
+      "provinceIds": [
+        "map_land_05850",
+        "map_land_06705",
+        "map_land_08033"
+      ],
+      "fallbackU": [
+        0.7098087,
+        0.74452,
+        0.7197685
+      ],
+      "fallbackV": [
+        0.5960587,
+        0.6223174,
+        0.6318327
+      ],
+      "width": 0.03213,
+      "height": 0.05076,
+      "travelSeconds": 24.0,
+      "weatherSeconds": 34,
+      "fadeSeconds": 7,
+      "phaseSeconds": 247,
+      "weatherCycle": [
+        "rain",
+        "clear",
+        "rain",
+        "rain",
+        "clear"
+      ],
+      "areaMinU": 0.69,
+      "areaMinV": 0.53,
+      "areaMaxU": 0.77,
+      "areaMaxV": 0.69,
+      "areaPerCloud": 0.0037
+    },
+    {
+      "id": "china-south",
+      "provinceIds": [
+        "map_land_06819",
+        "map_land_08533",
+        "map_land_07038"
+      ],
+      "fallbackU": [
+        0.7924092,
+        0.8322675,
+        0.8000087
+      ],
+      "fallbackV": [
+        0.6503421,
+        0.6647834,
+        0.6820257
+      ],
+      "width": 0.03213,
+      "height": 0.05076,
+      "travelSeconds": 14.0,
+      "weatherSeconds": 37,
+      "fadeSeconds": 7,
+      "phaseSeconds": 264,
+      "weatherCycle": [
+        "rain",
+        "clear",
+        "rain",
+        "rain",
+        "clear"
+      ],
+      "areaMinU": 0.77,
+      "areaMinV": 0.58,
+      "areaMaxU": 0.87,
+      "areaMaxV": 0.7,
+      "areaPerCloud": 0.0037
+    },
+    {
+      "id": "southeast-asia",
+      "provinceIds": [
+        "map_sea_04172__part_02",
+        "map_land_06097",
+        "map_land_05616"
+      ],
+      "fallbackU": [
+        0.7750943,
+        0.7906342,
+        0.7880532
+      ],
+      "fallbackV": [
+        0.519829,
+        0.5575242,
+        0.5706511
+      ],
+      "width": 0.03213,
+      "height": 0.05076,
+      "travelSeconds": 16.5,
+      "weatherSeconds": 40,
+      "fadeSeconds": 7,
+      "phaseSeconds": 281,
+      "weatherCycle": [
+        "rain",
+        "clear",
+        "rain",
+        "rain",
+        "clear"
+      ],
+      "areaMinU": 0.76,
+      "areaMinV": 0.46,
+      "areaMaxU": 0.86,
+      "areaMaxV": 0.58,
+      "areaPerCloud": 0.0037
+    },
+    {
+      "id": "indonesia",
+      "provinceIds": [
+        "map_r20260921_id_012",
+        "map_r20260921_id_016",
+        "map_r20260921_id_005"
+      ],
+      "fallbackU": [
+        0.8171275,
+        0.8595238,
+        0.8223502
+      ],
+      "fallbackV": [
+        0.4286595,
+        0.420847,
+        0.447574
+      ],
+      "width": 0.03213,
+      "height": 0.05076,
+      "travelSeconds": 19.0,
+      "weatherSeconds": 43,
+      "fadeSeconds": 7,
+      "phaseSeconds": 298,
+      "weatherCycle": [
+        "rain",
+        "clear",
+        "rain",
+        "rain",
+        "clear"
+      ],
+      "areaMinU": 0.76,
+      "areaMinV": 0.35,
+      "areaMaxU": 0.93,
+      "areaMaxV": 0.46,
+      "areaPerCloud": 0.0037
+    },
+    {
+      "id": "africa-west",
+      "provinceIds": [
+        "map_land_07119",
+        "map_land_06728",
+        "map_land_07129"
+      ],
+      "fallbackU": [
+        0.5105827,
+        0.5344761,
+        0.5250567
+      ],
+      "fallbackV": [
+        0.5007179,
+        0.5315679,
+        0.5245051
+      ],
+      "width": 0.03213,
+      "height": 0.05076,
+      "travelSeconds": 21.5,
+      "weatherSeconds": 28,
+      "fadeSeconds": 7,
+      "phaseSeconds": 315,
+      "weatherCycle": [
+        "rain",
+        "clear",
+        "rain",
+        "rain",
+        "clear"
+      ],
+      "areaMinU": 0.48,
+      "areaMinV": 0.45,
+      "areaMaxU": 0.59,
+      "areaMaxV": 0.57,
+      "areaPerCloud": 0.0037
+    },
+    {
+      "id": "africa-central",
+      "provinceIds": [
+        "map_land_06749",
+        "map_land_07850",
+        "map_land_05842"
+      ],
+      "fallbackU": [
+        0.5583735,
+        0.5774216,
+        0.562969
+      ],
+      "fallbackV": [
+        0.4161125,
+        0.4412552,
+        0.4606266
+      ],
+      "width": 0.03213,
+      "height": 0.05076,
+      "travelSeconds": 24.0,
+      "weatherSeconds": 31,
+      "fadeSeconds": 7,
+      "phaseSeconds": 332,
+      "weatherCycle": [
+        "rain",
+        "clear",
+        "rain",
+        "rain",
+        "clear"
+      ],
+      "areaMinU": 0.52,
+      "areaMinV": 0.32,
+      "areaMaxU": 0.64,
+      "areaMaxV": 0.46,
+      "areaPerCloud": 0.0037
+    },
+    {
+      "id": "africa-south",
+      "provinceIds": [
+        "map_land_05919",
+        "map_land_08080",
+        "map_land_07691"
+      ],
+      "fallbackU": [
+        0.5565262,
+        0.5851429,
+        0.5801444
+      ],
+      "fallbackV": [
+        0.2513482,
+        0.2675322,
+        0.2707
+      ],
+      "width": 0.03213,
+      "height": 0.05076,
+      "travelSeconds": 14.0,
+      "weatherSeconds": 34,
+      "fadeSeconds": 7,
+      "phaseSeconds": 349,
+      "weatherCycle": [
+        "rain",
+        "clear",
+        "rain",
+        "rain",
+        "clear"
+      ],
+      "areaMinU": 0.54,
+      "areaMinV": 0.22,
+      "areaMaxU": 0.64,
+      "areaMaxV": 0.34,
+      "areaPerCloud": 0.0037
+    },
+    {
+      "id": "brazil",
+      "provinceIds": [
+        "map_r20260921_br_030",
+        "map_r20260921_br_016",
+        "map_r20260921_br_012"
+      ],
+      "fallbackU": [
+        0.3327957,
+        0.366129,
+        0.346467
+      ],
+      "fallbackV": [
+        0.3562911,
+        0.3669819,
+        0.3653372
+      ],
+      "width": 0.03213,
+      "height": 0.05076,
+      "travelSeconds": 16.5,
+      "weatherSeconds": 37,
+      "fadeSeconds": 7,
+      "phaseSeconds": 366,
+      "weatherCycle": [
+        "rain",
+        "clear",
+        "rain",
+        "rain",
+        "clear"
+      ],
+      "areaMinU": 0.3,
+      "areaMinV": 0.25,
+      "areaMaxU": 0.43,
+      "areaMaxV": 0.49,
+      "areaPerCloud": 0.0037
+    },
+    {
+      "id": "andes",
+      "provinceIds": [
+        "map_land_08021",
+        "map_land_08295",
+        "map_land_04896"
+      ],
+      "fallbackU": [
+        0.2926757,
+        0.2898219,
+        0.2801276
+      ],
+      "fallbackV": [
+        0.3663114,
+        0.4052038,
+        0.4002589
+      ],
+      "width": 0.03213,
+      "height": 0.05076,
+      "travelSeconds": 19.0,
+      "weatherSeconds": 40,
+      "fadeSeconds": 7,
+      "phaseSeconds": 383,
+      "weatherCycle": [
+        "rain",
+        "clear",
+        "rain",
+        "rain",
+        "clear"
+      ],
+      "areaMinU": 0.25,
+      "areaMinV": 0.3,
+      "areaMaxU": 0.31,
+      "areaMaxV": 0.52,
+      "areaPerCloud": 0.0037
+    },
+    {
+      "id": "argentina",
+      "provinceIds": [
+        "map_land_04542",
+        "map_land_05790",
+        "map_land_07816"
+      ],
+      "fallbackU": [
+        0.3143503,
+        0.3258352,
+        0.3095475
+      ],
+      "fallbackV": [
+        0.1507862,
+        0.2037648,
+        0.2021244
+      ],
+      "width": 0.03213,
+      "height": 0.05076,
+      "travelSeconds": 21.5,
+      "weatherSeconds": 43,
+      "fadeSeconds": 7,
+      "phaseSeconds": 400,
+      "weatherCycle": [
+        "rain",
+        "clear",
+        "rain",
+        "rain",
+        "clear"
+      ],
+      "areaMinU": 0.29,
+      "areaMinV": 0.06,
+      "areaMaxU": 0.37,
+      "areaMaxV": 0.27,
+      "areaPerCloud": 0.0037
+    },
+    {
+      "id": "australia",
+      "provinceIds": [
+        "map_land_04879",
+        "map_land_07694",
+        "map_land_08110"
+      ],
+      "fallbackU": [
+        0.8538731,
+        0.9051903,
+        0.8861361
+      ],
+      "fallbackV": [
+        0.2545439,
+        0.2786618,
+        0.3019859
+      ],
+      "width": 0.03213,
+      "height": 0.05076,
+      "travelSeconds": 24.0,
+      "weatherSeconds": 28,
+      "fadeSeconds": 7,
+      "phaseSeconds": 417,
+      "weatherCycle": [
+        "rain",
+        "clear",
+        "rain",
+        "rain",
+        "clear"
+      ],
+      "areaMinU": 0.81,
+      "areaMinV": 0.2,
+      "areaMaxU": 0.96,
+      "areaMaxV": 0.4,
+      "areaPerCloud": 0.0037
+    },
+    {
+      "id": "mexico",
+      "provinceIds": [
+        "map_land_06939",
+        "map_land_07714",
+        "map_land_05390"
+      ],
+      "fallbackU": [
+        0.209623,
+        0.2277085,
+        0.2066339
+      ],
+      "fallbackV": [
+        0.5927696,
+        0.6291364,
+        0.6311688
+      ],
+      "width": 0.0401625,
+      "height": 0.03996,
+      "travelSeconds": 14.0,
+      "weatherSeconds": 31,
+      "fadeSeconds": 7,
+      "phaseSeconds": 434,
+      "weatherCycle": [
+        "dust",
+        "clear",
+        "dust",
+        "dust",
+        "clear"
+      ],
+      "areaMinU": 0.17,
+      "areaMinV": 0.59,
+      "areaMaxU": 0.26,
+      "areaMaxV": 0.66,
+      "areaPerCloud": 0.00444
+    },
+    {
+      "id": "sahara-west",
+      "provinceIds": [
+        "map_r20260921_dz_003",
+        "map_r20260921_dz_022",
+        "map_r20260921_dz_004"
+      ],
+      "fallbackU": [
+        0.4831797,
+        0.5092934,
+        0.4925499
+      ],
+      "fallbackV": [
+        0.6486431,
+        0.6428865,
+        0.6696135
+      ],
+      "width": 0.0401625,
+      "height": 0.03996,
+      "travelSeconds": 16.5,
+      "weatherSeconds": 34,
+      "fadeSeconds": 5,
+      "phaseSeconds": 451,
+      "weatherCycle": [
+        "dust",
+        "dust",
+        "clear",
+        "dust",
+        "dust",
+        "clear"
+      ],
+      "areaMinU": 0.45,
+      "areaMinV": 0.57,
+      "areaMaxU": 0.52,
+      "areaMaxV": 0.71,
+      "areaPerCloud": 0.00245
+    },
+    {
+      "id": "sahara-central",
+      "provinceIds": [
+        "map_land_04419",
+        "map_land_06734",
+        "map_land_06301"
+      ],
+      "fallbackU": [
+        0.5329207,
+        0.5675209,
+        0.5432988
+      ],
+      "fallbackV": [
+        0.6447933,
+        0.6565408,
+        0.6755722
+      ],
+      "width": 0.0401625,
+      "height": 0.03996,
+      "travelSeconds": 19.0,
+      "weatherSeconds": 37,
+      "fadeSeconds": 5,
+      "phaseSeconds": 468,
+      "weatherCycle": [
+        "dust",
+        "dust",
+        "clear",
+        "dust",
+        "dust",
+        "clear"
+      ],
+      "areaMinU": 0.52,
+      "areaMinV": 0.57,
+      "areaMaxU": 0.58,
+      "areaMaxV": 0.71,
+      "areaPerCloud": 0.0021
+    },
+    {
+      "id": "sahara-east",
+      "provinceIds": [
+        "map_land_05756",
+        "map_land_07591",
+        "map_land_04422"
+      ],
+      "fallbackU": [
+        0.5870672,
+        0.594053,
+        0.5939984
+      ],
+      "fallbackV": [
+        0.6368765,
+        0.6591845,
+        0.6705556
+      ],
+      "width": 0.0401625,
+      "height": 0.03996,
+      "travelSeconds": 21.5,
+      "weatherSeconds": 40,
+      "fadeSeconds": 5,
+      "phaseSeconds": 485,
+      "weatherCycle": [
+        "dust",
+        "dust",
+        "clear",
+        "dust",
+        "dust",
+        "clear"
+      ],
+      "areaMinU": 0.58,
+      "areaMinV": 0.57,
+      "areaMaxU": 0.62,
+      "areaMaxV": 0.71,
+      "areaPerCloud": 0.0014
+    },
+    {
+      "id": "arabia",
+      "provinceIds": [
+        "map_r20260921_sa_023",
+        "map_r20260921_sa_006",
+        "map_r20260921_sa_017"
+      ],
+      "fallbackU": [
+        0.6241935,
+        0.6367896,
+        0.6332565
+      ],
+      "fallbackV": [
+        0.6243832,
+        0.6412418,
+        0.650699
+      ],
+      "width": 0.0401625,
+      "height": 0.03996,
+      "travelSeconds": 24.0,
+      "weatherSeconds": 43,
+      "fadeSeconds": 7,
+      "phaseSeconds": 502,
+      "weatherCycle": [
+        "dust",
+        "clear",
+        "dust",
+        "dust",
+        "clear"
+      ],
+      "areaMinU": 0.61,
+      "areaMinV": 0.56,
+      "areaMaxU": 0.68,
+      "areaMaxV": 0.69,
+      "areaPerCloud": 0.00444
+    },
+    {
+      "id": "central-asia",
+      "provinceIds": [
+        "map_land_05466",
+        "map_land_04839",
+        "map_land_05328"
+      ],
+      "fallbackU": [
+        0.6739278,
+        0.7045504,
+        0.6947035
+      ],
+      "fallbackV": [
+        0.7763203,
+        0.8069978,
+        0.8294787
+      ],
+      "width": 0.0401625,
+      "height": 0.03996,
+      "travelSeconds": 14.0,
+      "weatherSeconds": 28,
+      "fadeSeconds": 7,
+      "phaseSeconds": 519,
+      "weatherCycle": [
+        "dust",
+        "clear",
+        "dust",
+        "dust",
+        "clear"
+      ],
+      "areaMinU": 0.63,
+      "areaMinV": 0.74,
+      "areaMaxU": 0.77,
+      "areaMaxV": 0.82,
+      "areaPerCloud": 0.00444
+    },
+    {
+      "id": "china-north",
+      "provinceIds": [
+        "map_land_04978",
+        "map_land_05067",
+        "map_land_07785"
+      ],
+      "fallbackU": [
+        0.7533477,
+        0.8111211,
+        0.7441348
+      ],
+      "fallbackV": [
+        0.7552089,
+        0.7660606,
+        0.7872347
+      ],
+      "width": 0.0401625,
+      "height": 0.03996,
+      "travelSeconds": 16.5,
+      "weatherSeconds": 31,
+      "fadeSeconds": 7,
+      "phaseSeconds": 536,
+      "weatherCycle": [
+        "dust",
+        "clear",
+        "dust",
+        "dust",
+        "clear"
+      ],
+      "areaMinU": 0.72,
+      "areaMinV": 0.7,
+      "areaMaxU": 0.87,
+      "areaMaxV": 0.79,
+      "areaPerCloud": 0.00444
+    }
+  ],
+  "birdRoutes": [
+    {
+      "id": "anatolia-pair",
+      "provinceIds": [
+        "map_land_06077",
+        "map_land_06831"
+      ],
+      "fallbackU": [
+        0.5770353,
+        0.6154378
+      ],
+      "fallbackV": [
+        0.7267681,
+        0.7456826
+      ],
+      "species": "eagle",
+      "count": 2,
+      "circuitSeconds": 24.33,
+      "phaseSeconds": 0.0
+    },
+    {
+      "id": "arabia-pair",
+      "provinceIds": [
+        "map_r20260921_sa_023",
+        "map_r20260921_sa_008"
+      ],
+      "fallbackU": [
+        0.6241935,
+        0.6271121
+      ],
+      "fallbackV": [
+        0.6243832,
+        0.6527549
+      ],
+      "species": "eagle",
+      "count": 1,
+      "circuitSeconds": 16.21,
+      "phaseSeconds": 1.7
+    },
+    {
+      "id": "iran-pair",
+      "provinceIds": [
+        "map_land_05541",
+        "map_land_08473"
+      ],
+      "fallbackU": [
+        0.6423845,
+        0.6618155
+      ],
+      "fallbackV": [
+        0.6956123,
+        0.717378
+      ],
+      "species": "eagle",
+      "count": 1,
+      "circuitSeconds": 16.58,
+      "phaseSeconds": 3.4
+    },
+    {
+      "id": "europe-west-pair",
+      "provinceIds": [
+        "map_r20260921_fr_004",
+        "map_r20260921_fr_028"
+      ],
+      "fallbackU": [
+        0.4991551,
+        0.519278
+      ],
+      "fallbackV": [
+        0.7761102,
+        0.7991365
+      ],
+      "species": "eagle",
+      "count": 1,
+      "circuitSeconds": 17.38,
+      "phaseSeconds": 5.1
+    },
+    {
+      "id": "europe-east-pair",
+      "provinceIds": [
+        "map_r20260921_ua_014",
+        "map_r20260921_ua_018"
+      ],
+      "fallbackU": [
+        0.5639785,
+        0.5965438
+      ],
+      "fallbackV": [
+        0.8044819,
+        0.8118832
+      ],
+      "species": "eagle",
+      "count": 1,
+      "circuitSeconds": 18.98,
+      "phaseSeconds": 6.8
+    },
+    {
+      "id": "scandinavia-pair",
+      "provinceIds": [
+        "map_r20260921_no_006",
+        "map_r20260921_no_020"
+      ],
+      "fallbackU": [
+        0.5206605,
+        0.5304916
+      ],
+      "fallbackV": [
+        0.8768503,
+        0.9064556
+      ],
+      "species": "eagle",
+      "count": 1,
+      "circuitSeconds": 17.73,
+      "phaseSeconds": 8.5
+    },
+    {
+      "id": "russia-pair",
+      "provinceIds": [
+        "map_land_07247",
+        "map_land_05639"
+      ],
+      "fallbackU": [
+        0.6993088,
+        0.7413978
+      ],
+      "fallbackV": [
+        0.860403,
+        0.8826069
+      ],
+      "species": "eagle",
+      "count": 1,
+      "circuitSeconds": 27.05,
+      "phaseSeconds": 10.2
+    },
+    {
+      "id": "canada-west-pair",
+      "provinceIds": [
+        "map_land_07159",
+        "map_land_05146"
+      ],
+      "fallbackU": [
+        0.1487494,
+        0.2064478
+      ],
+      "fallbackV": [
+        0.8363054,
+        0.865614
+      ],
+      "species": "eagle",
+      "count": 1,
+      "circuitSeconds": 36.79,
+      "phaseSeconds": 11.9
+    },
+    {
+      "id": "canada-east-pair",
+      "provinceIds": [
+        "map_land_04743",
+        "map_land_07971"
+      ],
+      "fallbackU": [
+        0.2673716,
+        0.3075289
+      ],
+      "fallbackV": [
+        0.8386609,
+        0.8535199
+      ],
+      "species": "eagle",
+      "count": 1,
+      "circuitSeconds": 24.34,
+      "phaseSeconds": 13.6
+    },
+    {
+      "id": "us-west-pair",
+      "provinceIds": [
+        "map_land_08510",
+        "map_land_08286"
+      ],
+      "fallbackU": [
+        0.1675204,
+        0.1999016
+      ],
+      "fallbackV": [
+        0.7265822,
+        0.7395267
+      ],
+      "species": "eagle",
+      "count": 1,
+      "circuitSeconds": 19.82,
+      "phaseSeconds": 15.3
+    },
+    {
+      "id": "us-east-pair",
+      "provinceIds": [
+        "map_land_04876",
+        "map_land_05814"
+      ],
+      "fallbackU": [
+        0.2683143,
+        0.2867768
+      ],
+      "fallbackV": [
+        0.7301053,
+        0.7511964
+      ],
+      "species": "eagle",
+      "count": 1,
+      "circuitSeconds": 15.93,
+      "phaseSeconds": 17.0
+    },
+    {
+      "id": "mexico-pair",
+      "provinceIds": [
+        "map_land_06220",
+        "map_land_06303"
+      ],
+      "fallbackU": [
+        0.2069534,
+        0.2206398
+      ],
+      "fallbackV": [
+        0.6161466,
+        0.6462135
+      ],
+      "species": "eagle",
+      "count": 1,
+      "circuitSeconds": 18.78,
+      "phaseSeconds": 18.7
+    },
+    {
+      "id": "brazil-pair",
+      "provinceIds": [
+        "map_r20260921_br_020",
+        "map_r20260921_br_024"
+      ],
+      "fallbackU": [
+        0.3229647,
+        0.359831
+      ],
+      "fallbackV": [
+        0.3854852,
+        0.3986431
+      ],
+      "species": "eagle",
+      "count": 1,
+      "circuitSeconds": 22.25,
+      "phaseSeconds": 20.4
+    },
+    {
+      "id": "andes-pair",
+      "provinceIds": [
+        "map_land_08021",
+        "map_land_08295"
+      ],
+      "fallbackU": [
+        0.2926757,
+        0.2898219
+      ],
+      "fallbackV": [
+        0.3663114,
+        0.4052038
+      ],
+      "species": "eagle",
+      "count": 1,
+      "circuitSeconds": 22.17,
+      "phaseSeconds": 22.1
+    },
+    {
+      "id": "argentina-pair",
+      "provinceIds": [
+        "map_land_04553",
+        "map_land_05790"
+      ],
+      "fallbackU": [
+        0.3209341,
+        0.3258352
+      ],
+      "fallbackV": [
+        0.2513519,
+        0.2037648
+      ],
+      "species": "eagle",
+      "count": 1,
+      "circuitSeconds": 27.19,
+      "phaseSeconds": 23.8
+    },
+    {
+      "id": "africa-west-pair",
+      "provinceIds": [
+        "map_land_07119",
+        "map_land_06728"
+      ],
+      "fallbackU": [
+        0.5105827,
+        0.5344761
+      ],
+      "fallbackV": [
+        0.5007179,
+        0.5315679
+      ],
+      "species": "eagle",
+      "count": 1,
+      "circuitSeconds": 22.18,
+      "phaseSeconds": 25.5
+    },
+    {
+      "id": "africa-central-pair",
+      "provinceIds": [
+        "map_land_06749",
+        "map_land_07850"
+      ],
+      "fallbackU": [
+        0.5583735,
+        0.5774216
+      ],
+      "fallbackV": [
+        0.4161125,
+        0.4412552
+      ],
+      "species": "eagle",
+      "count": 1,
+      "circuitSeconds": 17.93,
+      "phaseSeconds": 27.2
+    },
+    {
+      "id": "africa-south-pair",
+      "provinceIds": [
+        "map_land_05919",
+        "map_land_08080"
+      ],
+      "fallbackU": [
+        0.5565262,
+        0.5851429
+      ],
+      "fallbackV": [
+        0.2513482,
+        0.2675322
+      ],
+      "species": "eagle",
+      "count": 1,
+      "circuitSeconds": 18.69,
+      "phaseSeconds": 28.9
+    },
+    {
+      "id": "india-pair",
+      "provinceIds": [
+        "map_land_04972",
+        "map_land_07097"
+      ],
+      "fallbackU": [
+        0.7178081,
+        0.7529929
+      ],
+      "fallbackV": [
+        0.6016868,
+        0.6312384
+      ],
+      "species": "eagle",
+      "count": 1,
+      "circuitSeconds": 26.12,
+      "phaseSeconds": 30.6
+    },
+    {
+      "id": "china-pair",
+      "provinceIds": [
+        "map_land_06108",
+        "map_land_08170"
+      ],
+      "fallbackU": [
+        0.7866035,
+        0.8316191
+      ],
+      "fallbackV": [
+        0.6903527,
+        0.7116585
+      ],
+      "species": "eagle",
+      "count": 1,
+      "circuitSeconds": 28.31,
+      "phaseSeconds": 32.3
+    },
+    {
+      "id": "australia-pair",
+      "provinceIds": [
+        "map_land_08340",
+        "map_land_06908"
+      ],
+      "fallbackU": [
+        0.8584533,
+        0.9013484
+      ],
+      "fallbackV": [
+        0.2894257,
+        0.3155589
+      ],
+      "species": "eagle",
+      "count": 1,
+      "circuitSeconds": 28.55,
+      "phaseSeconds": 34.0
+    },
+    {
+      "id": "mediterranean-pair",
+      "provinceIds": [
+        "map_sea_00158",
+        "map_sea_00398"
+      ],
+      "fallbackU": [
+        0.5534568,
+        0.5869972
+      ],
+      "fallbackV": [
+        0.6865507,
+        0.7111444
+      ],
+      "species": "gull",
+      "count": 1,
+      "circuitSeconds": 23.64,
+      "phaseSeconds": 35.7
+    },
+    {
+      "id": "gulf-pair",
+      "provinceIds": [
+        "map_sea_02814",
+        "map_sea_04066"
+      ],
+      "fallbackU": [
+        0.6669033,
+        0.7001651
+      ],
+      "fallbackV": [
+        0.6070436,
+        0.5979993
+      ],
+      "species": "gull",
+      "count": 1,
+      "circuitSeconds": 19.59,
+      "phaseSeconds": 37.4
+    },
+    {
+      "id": "japan-coast-pair",
+      "provinceIds": [
+        "map_sea_02727",
+        "map_sea_02612"
+      ],
+      "fallbackU": [
+        0.8812578,
+        0.9093706
+      ],
+      "fallbackV": [
+        0.6939923,
+        0.7077749
+      ],
+      "species": "gull",
+      "count": 1,
+      "circuitSeconds": 17.8,
+      "phaseSeconds": 39.1
+    }
+  ]
+}

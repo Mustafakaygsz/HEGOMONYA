@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="480" viewBox="0 0 112 480">
+  <title>Colony Era - Menu seridi</title>
+  <path d="M12 2H100L110 12V468L100 478H12L2 468V12Z" fill="#101B2A" stroke="#526980" stroke-width="1.2"/>
+  <path d="M14 8H98L104 14V466L98 472H14L8 466V14Z" fill="#162235" stroke="#2C3D51" stroke-width="0.8"/>
+  <path d="M2 34V13L13 2M99 2L110 13V34M2 446V467L13 478M99 478L110 467V446" fill="none" stroke="#D8C68F" stroke-width="1.2"/>
+  <path d="M27 13H47M65 13H85M27 467H47M65 467H85" fill="none" stroke="#526980" stroke-width="0.8"/>
+  <path d="M52 13L56 9L60 13L56 17ZM52 467L56 463L60 467L56 471Z" fill="none" stroke="#B59A5D" stroke-width="1"/>
+</svg>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+<title>Barış — fildişi güvercin ve zeytin dalı</title>
+<desc>Hegemonya material icon. Transparent canvas; atlas-free solid vector colors.</desc>
+<path d="M31 172Q67 192 99 168Q76 120 46 78Q67 94 105 111Q94 80 106 42Q121 100 153 128Q167 105 184 117L202 129L222 134L202 141Q185 174 160 187Q98 223 35 213Z" fill="#E1D2AA" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M54 118Q110 174 158 147Q139 184 99 169" fill="#ACBFCA" stroke="#899B9A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M51 187Q78 195 98 186M62 201Q85 205 109 192M83 143Q117 169 142 160" fill="none" stroke="#EEEFE0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="186" cy="129" rx="3" ry="3" fill="#182735" stroke="none" stroke-width="3"/>
+<polygon points="203,131 219,136 201,140" fill="#EABF4F" stroke="#182735" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M209 160Q215 122 210 72" fill="none" stroke="#A2B570" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M209 86Q182 79 190 60Q208 62 209 86Z" fill="#699566" stroke="#182735" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M212 102Q239 95 231 76Q213 78 212 102Z" fill="#699566" stroke="#182735" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M212 122Q185 115 193 96Q211 98 212 122Z" fill="#699566" stroke="#182735" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M211 70Q238 63 230 44Q212 46 211 70Z" fill="#699566" stroke="#182735" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+</svg>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+<title>Birinci seviye gemi — ahşap tekne ve keten yelken</title>
+<desc>Hegemonya material icon. Transparent canvas; atlas-free solid vector colors.</desc>
+<path d="M49 178L69 72M118 181L121 36M189 183L121 42" fill="none" stroke="#BDB596" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M119 184V36M66 180V75" fill="none" stroke="#A36639" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M112 53Q91 91 79 151L111 151Z" fill="#E1D2AA" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M127 52Q165 97 177 151L128 151Z" fill="#E1D2AA" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M61 89L28 166L61 166Z" fill="#427C98" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M136 76Q150 108 156 142M104 81L90 142" fill="none" stroke="#AC9F7D" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M29 180L203 180L224 167L209 199L183 216H59L40 202Z" fill="#A36639" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M44 197H202M61 208H189" fill="none" stroke="#D8AD71" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="translate(120 42) scale(0.5)">
+<path d="M0 0V-42" fill="none" stroke="#A36639" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M1 -42Q17 -48 31 -38L29 -17Q16 -27 1 -21Z" fill="#BB4850" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 -40Q17 -42 25 -37" fill="none" stroke="#ECD3AC" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<path d="M28 230Q40 240 53 230T79 230T105 230T131 230T157 230T183 230T209 230T232 230" fill="none" stroke="#609CAC" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M49 241Q62 250 75 241M161 241Q175 250 190 241" fill="none" stroke="#ACD7D7" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+</svg>

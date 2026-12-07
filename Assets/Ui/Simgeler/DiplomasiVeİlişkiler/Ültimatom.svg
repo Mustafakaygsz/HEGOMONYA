@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+<title>Ültimatom — çelik kılıçlar, deri kabza ve yakut</title>
+<desc>Hegemonya material icon. Transparent canvas; atlas-free solid vector colors.</desc>
+<g transform="translate(126 133) rotate(43)">
+<polygon points="0,-98 -12,-72 -9,35 9,35 12,-72" fill="#ACBFCA" stroke="#182735" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="0,-98 0,33 9,33 12,-72" fill="#7695A5" stroke="none" stroke-width="3" stroke-linejoin="round"/>
+<path d="M-4 -68V25" fill="none" stroke="#F8F5DB" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-29 28Q0 39 29 28L30 40Q0 48 -30 40Z" fill="#EABF4F" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="-6" y="45" width="12" height="37" rx="2" fill="#422D27" stroke="#182735" stroke-width="3"/>
+<path d="M-5 51L5 56M-5 62L5 67M-5 73L5 78" fill="none" stroke="#BFA174" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="0" cy="88" rx="9" ry="9" fill="#EABF4F" stroke="#182735" stroke-width="3"/>
+</g>
+<g transform="translate(130 133) rotate(-43)">
+<polygon points="0,-98 -12,-72 -9,35 9,35 12,-72" fill="#ACBFCA" stroke="#182735" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="0,-98 0,33 9,33 12,-72" fill="#7695A5" stroke="none" stroke-width="3" stroke-linejoin="round"/>
+<path d="M-4 -68V25" fill="none" stroke="#F8F5DB" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-29 28Q0 39 29 28L30 40Q0 48 -30 40Z" fill="#EABF4F" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="-6" y="45" width="12" height="37" rx="2" fill="#422D27" stroke="#182735" stroke-width="3"/>
+<path d="M-5 51L5 56M-5 62L5 67M-5 73L5 78" fill="none" stroke="#BFA174" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="0" cy="88" rx="9" ry="9" fill="#EABF4F" stroke="#182735" stroke-width="3"/>
+</g>
+<polygon points="128,144 135.7,155 128,166 120.3,155" fill="#BB4850" stroke="#374C61" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="128,144 128,155 120.3,155" fill="#F0FDF3" stroke="none" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="128,155 135.7,155 128,166" fill="#8E3049" stroke="none" stroke-width="3" stroke-linejoin="round"/>
+</svg>

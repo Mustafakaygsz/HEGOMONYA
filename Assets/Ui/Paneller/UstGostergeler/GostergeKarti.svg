@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="204" height="88" viewBox="0 0 204 88">
+<title>Colony Era - GostergeKarti</title>
+  <path d="M10 2H194L202 10V78L194 86H10L2 78V10Z" fill="#142233" stroke="#6C6758" stroke-width="1.5"/>
+  <path d="M12 7H192L197 12V76L192 81H12L7 76V12Z" fill="#1B2D40" stroke="#334951" stroke-width="0.8"/>
+  <path d="M2 24V10L10 2H31M173 2H194L202 10V24M2 64V78L10 86H31M173 86H194L202 78V64" stroke="#C89C54" stroke-width="1.6" fill="none"/>
+  <path d="M13 8H191" stroke="#D8C68F" stroke-opacity="0.17" fill="none" stroke-width="0.8"/>
+  <circle cx="10" cy="11" r="1.2" fill="#D8C68F"/><circle cx="194" cy="77" r="1.2" fill="#A58950"/>
+</svg>

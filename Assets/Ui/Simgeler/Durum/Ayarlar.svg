@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+  <title>Ayarlar</title>
+  <desc>Altın çerçeveli koyu lacivert zemin üzerinde üç dikey sürgü. HEGOMONYA arayüzüne uygun mat gri raylar ve eskitme altın tutamaçlar.</desc>
+  <path d="M24 4H232L252 24V232L232 252H24L4 232V24Z" fill="#162235" stroke="#D8C68F" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M27 12H229L244 27V229L229 244H27L12 229V27Z" fill="#192A3B" stroke="#63716F" stroke-width="1.5"/>
+  <path d="M29 18H227L238 29V76H18V29Z" fill="#203447"/>
+  <path d="M18 185H238V227L227 238H29L18 227Z" fill="#142131"/>
+  <g transform="translate(30.72 30.72) scale(0.76)">
+  <g fill="#B8BCAE" stroke="#182735" stroke-width="2" stroke-linejoin="round">
+    <path d="M44 16H54V55H44Z M44 99H54V240H44Z"/>
+    <path d="M123 16H133V191H123Z M123 235H133V240H123Z"/>
+    <path d="M202 16H212V103H202Z M202 147H212V240H202Z"/>
+  </g>
+  <g fill="#D8C68F">
+    <path d="M46 18H48V53H46Z M46 101H48V238H46Z"/>
+    <path d="M125 18H127V189H125Z M125 237H127V240H125Z"/>
+    <path d="M204 18H206V101H204Z M204 149H206V238H204Z"/>
+  </g>
+  <g stroke-linejoin="round">
+    <path d="M24 64H74L79 69V85L74 90H24L19 85V69Z M103 200H153L158 205V221L153 226H103L98 221V205Z M182 112H232L237 117V133L232 138H182L177 133V117Z" fill="#162235" stroke="#182735" stroke-width="6"/>
+    <path d="M24 64H74L79 69V85L74 90H24L19 85V69Z M103 200H153L158 205V221L153 226H103L98 221V205Z M182 112H232L237 117V133L232 138H182L177 133V117Z" fill="#B59A5D" stroke="#D8C68F" stroke-width="2.5"/>
+    <path d="M26 69H72L75 72H23Z M105 205H151L154 208H102Z M184 117H230L233 120H181Z" fill="#E5D6A5"/>
+    <path d="M25 85H73 M104 221H152 M183 133H231" fill="none" stroke="#63716F" stroke-width="1.5"/>
+  </g>
+  </g>
+</svg>

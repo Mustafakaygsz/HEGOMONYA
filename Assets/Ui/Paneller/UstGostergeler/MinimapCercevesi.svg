@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="144" viewBox="0 0 300 144">
+<title>Colony Era - MinimapCercevesi</title>
+  <path d="M10 2H290L298 10V134L290 142H10L2 134V10Z" fill="#142233" stroke="#6C6758" stroke-width="1.5"/>
+  <path d="M12 7H288L293 12V132L288 137H12L7 132V12Z" fill="#1B2D40" stroke="#334951" stroke-width="0.8"/>
+  <path d="M2 24V10L10 2H31M269 2H290L298 10V24M2 120V134L10 142H31M269 142H290L298 134V120" stroke="#C89C54" stroke-width="1.6" fill="none"/>
+  <path d="M13 8H287" stroke="#D8C68F" stroke-opacity="0.17" fill="none" stroke-width="0.8"/>
+  <circle cx="10" cy="11" r="1.2" fill="#D8C68F"/><circle cx="290" cy="133" r="1.2" fill="#A58950"/>
+</svg>

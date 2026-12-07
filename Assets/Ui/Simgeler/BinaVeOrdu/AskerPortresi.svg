@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Asker portresi</title>
+  <desc>Hegemonya paletinde sade Orta Çağ piyadesi: demir miğfer, krem tunik ve deri kayış. Şeffaf arka plan.</desc>
+  <!-- Kumaş tunik ve deri kayış. -->
+  <path d="M102 166H154L195 183Q216 193 220 219L222 236H34L36 219Q40 193 61 183Z" fill="#E1D2AA" stroke="#182735" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M154 169L195 186Q214 197 217 221L218 233H156L147 185Z" fill="#BAAC89"/>
+  <path d="M105 151H151V173L128 192L105 173Z" fill="#CA9068" stroke="#182735" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M102 164L128 185L154 164L163 180L143 201L128 191L113 201L93 180Z" fill="#63758A" stroke="#182735" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M66 184L80 178L126 236H105Z" fill="#422D27" stroke="#182735" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M82 200L94 191L108 209L96 218Z" fill="#C89C54" stroke="#182735" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M89 201L94 198L101 208L96 211Z" fill="#422D27"/>
+  <!-- Açık yüz ve sade ifade. -->
+  <path d="M88 89H168L164 129Q160 151 128 165Q96 151 92 129Z" fill="#E1B78D" stroke="#182735" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M144 93H165L161 128Q157 148 128 161V147L142 138Z" fill="#CA9068"/>
+  <path d="M102 111H113M143 111H154" fill="none" stroke="#182735" stroke-width="6" stroke-linecap="round"/>
+  <path d="M120 142H136" fill="none" stroke="#422D27" stroke-width="4" stroke-linecap="round"/>
+  <!-- Demir miğfer ve burun koruması. -->
+  <path d="M77 89L82 65Q88 32 128 22Q168 32 174 65L179 89Z" fill="#63758A" stroke="#182735" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M128 26Q164 36 170 66L174 87H128Z" fill="#344C5B"/>
+  <path d="M97 66Q103 46 117 41" fill="none" stroke="#ACD7D7" stroke-width="5" stroke-linecap="round"/>
+  <path d="M73 84Q128 75 183 84L180 99Q160 96 136 95V126L128 132L120 126V95Q96 96 76 99Z" fill="#63758A" stroke="#182735" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M128 85V121" fill="none" stroke="#ACD7D7" stroke-width="4" stroke-linecap="round"/>
+</svg>

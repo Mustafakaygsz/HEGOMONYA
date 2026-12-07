@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+  <title>Diplomasi Puanı — Beyaz Güvercin</title>
+  <desc>Diplomasi için uçan beyaz güvercin. Sade siluet, lacivert kontur, hafif çelik gölge ve saydam arka plan; küçük UI boyutları için.</desc>
+  <path d="M212 91C205 79 190 76 179 84C169 91 167 101 161 111C142 74 109 44 73 30C75 71 92 102 118 126C103 137 88 142 74 143L27 164L45 175L30 204L76 178C98 193 125 193 146 182C165 172 174 154 190 144C205 136 216 124 216 109L232 101Z" fill="#FFFDF3" stroke="#182735" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M42 193L77 166C101 180 125 179 146 168C167 156 178 144 191 139C177 148 164 169 144 179C122 190 98 187 76 178Z" fill="#ACBFCA"/>
+  <path d="M85 76C98 109 122 132 147 137" fill="none" stroke="#ACBFCA" stroke-width="6" stroke-linecap="round"/>
+  <path d="M215 96L232 101L216 106Z" fill="#EABF4F" stroke="#182735" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="197" cy="99" r="4" fill="#182735"/>
+</svg>

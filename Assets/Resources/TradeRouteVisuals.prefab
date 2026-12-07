@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &810566569444607626
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1150080133019222524}
+  - component: {fileID: 7575454458648336841}
+  m_Layer: 0
+  m_Name: TradeRouteVisuals
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1150080133019222524
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 810566569444607626}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7575454458648336841
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 810566569444607626}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d4239865c13647ea95801a4de08199ce, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  caravanSprites:
+  - {fileID: 3286163911610860551, guid: 8609703a551e46bf9822554bb4490d88, type: 3}
+  - {fileID: 3286163911610860551, guid: 9d9e2c8723184067a62bccd2386d2037, type: 3}
+  - {fileID: 3286163911610860551, guid: 9f601c69f96d4b128085685c6b44ce9c, type: 3}
+  - {fileID: 3286163911610860551, guid: 75b146c8ff344a659d260c2090675a91, type: 3}
+  - {fileID: 3286163911610860551, guid: 387ebb8811fc4e5c869aaf4841150805, type: 3}
+  - {fileID: 3286163911610860551, guid: c093c9655f064632b066c0c3357e9647, type: 3}
+  - {fileID: 3286163911610860551, guid: 80b5081a361944189f3a9d3ac5586ae0, type: 3}
+  - {fileID: 3286163911610860551, guid: e3dd092568da4796b340fb02a70dba72, type: 3}
+  shipSprites:
+  - {fileID: 3286163911610860551, guid: 3029cc6634de43dc8093a4900e1ec2a9, type: 3}
+  - {fileID: 3286163911610860551, guid: 5a14113fa1fc46efb7be6b90e063b90c, type: 3}
+  - {fileID: 3286163911610860551, guid: 5bbdcbfb8209464b805e75b4d603a4a3, type: 3}
+  - {fileID: 3286163911610860551, guid: f29696ca0de44ace9f70309d7eeb246c, type: 3}
+  - {fileID: 3286163911610860551, guid: 91cc686047f64977be48ba1e8f9b2b7e, type: 3}
+  - {fileID: 3286163911610860551, guid: 0b43261ed17a47268c889cf029d397fa, type: 3}
+  - {fileID: 3286163911610860551, guid: 408f9779500d44848b3330f23caf03cc, type: 3}
+  - {fileID: 3286163911610860551, guid: aafe80c3ecba4ec5b349e075acf81e79, type: 3}
+  sharedSpriteMaterial: {fileID: 2100000, guid: 73ddb2958e9cd451c82f37c26efa5eb0, type: 2}
+  sharedRouteMaterial: {fileID: 2100000, guid: 199baeee2b5e3e64a846a42e8950d90f, type: 2}
+  caravanSpeed: 0.12
+  shipSpeed: 0.2
+  stopDuration: 2
+  turnTransitionMultiplier: 0.4
+  turnRecoveryDuration: 0.6
+  directionDegreesPerSecond: 360
+  iconWorldSize: 0.36
+  caravanBounceHeight: 0.003
+  routeLineWidth: 0.012
+  seaRouteColor: {r: 0.388, g: 0.459, b: 0.541, a: 0.65}
+  landRouteColor: {r: 0.784, g: 0.612, b: 0.329, a: 0.65}
+  planeOffset: 0.08
+  sortingOrder: -100
+  searchStepsPerFrame: 128

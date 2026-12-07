@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="184" height="260" viewBox="0 0 184 260">
+  <title>Hegemonya — harita modları açılır paneli</title>
+  <desc>Üst çubukla birleşen kısa geçişli omuzlar ve 6–7 kısa düğmeye uygun geniş, uzun gövde. Üst birleşim açık bırakılmıştır.</desc>
+  <path d="M4 0H180C177 8 173 16 168 21C163 26 160 29 160 35V260H24V35C24 29 21 26 16 21C11 16 7 8 4 0Z" fill="#111927"/>
+  <path d="M9 0H175C172 8 168 14 164 18C159 23 156 27 156 34V254H28V34C28 27 25 23 20 18C16 14 12 8 9 0Z" fill="#162235"/>
+  <path d="M4 0C7 8 11 16 16 21C21 26 24 29 24 35V259.25H160V35C160 29 163 26 168 21C173 16 177 8 180 0" fill="none" stroke="#9F814E" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M9 0C12 8 16 14 20 18C25 23 28 27 28 34V253.5H156V34C156 27 159 23 164 18C168 14 172 8 175 0" fill="none" stroke="#405872" stroke-width="0.7" stroke-linejoin="round"/>
+</svg>

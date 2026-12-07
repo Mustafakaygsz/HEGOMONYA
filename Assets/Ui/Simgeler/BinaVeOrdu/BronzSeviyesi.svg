@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+<title>Bronz yıldız — lacivert kontur ve sıcak metal</title>
+<desc>Hegemonya material icon. Transparent canvas; atlas-free solid vector colors.</desc>
+<polygon points="128.00,25.00 157.98,91.74 230.71,99.63 176.50,148.76 191.48,220.37 128.00,184.00 64.52,220.37 79.50,148.76 25.29,99.63 98.02,91.74" fill="#79523A" stroke="#182735" stroke-width="4" stroke-linejoin="round"/>
+<polygon points="128.00,20.00 157.98,86.74 230.71,94.63 176.50,143.76 191.48,215.37 128.00,179.00 64.52,215.37 79.50,143.76 25.29,94.63 98.02,86.74" fill="#A76E45" stroke="#182735" stroke-width="5" stroke-linejoin="round"/>
+<polygon points="128.00,34.00 153.86,92.40 128.00,128.00" fill="#E2B78B" stroke="none" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="153.86,92.40 217.40,98.95 128.00,128.00" fill="#C38C5B" stroke="none" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="217.40,98.95 169.85,141.60 128.00,128.00" fill="#A06B47" stroke="none" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="169.85,141.60 183.25,204.05 128.00,128.00" fill="#79523A" stroke="none" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="183.25,204.05 128.00,172.00 128.00,128.00" fill="#A06B47" stroke="none" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="128.00,172.00 72.75,204.05 128.00,128.00" fill="#C38C5B" stroke="none" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="72.75,204.05 86.15,141.60 128.00,128.00" fill="#C38C5B" stroke="none" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="86.15,141.60 38.60,98.95 128.00,128.00" fill="#E2B78B" stroke="none" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="38.60,98.95 102.14,92.40 128.00,128.00" fill="#E2B78B" stroke="none" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="102.14,92.40 128.00,34.00 128.00,128.00" fill="#F0CFA4" stroke="none" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="128.00,34.00 153.86,92.40 217.40,98.95 169.85,141.60 183.25,204.05 128.00,172.00 72.75,204.05 86.15,141.60 38.60,98.95 102.14,92.40" fill="none" stroke="#F0CFA4" stroke-width="1.3" stroke-linejoin="round"/>
+</svg>

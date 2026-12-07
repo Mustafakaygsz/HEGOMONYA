@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="32" viewBox="0 0 480 32">
+  <title>Ana Menü — Kaydırıcı Yolu</title>
+  <rect x="1" y="1" width="478" height="30" rx="6" fill="#101928" stroke="#526980" stroke-width="2"/>
+  <path d="M8 10H472" stroke="#263A50" stroke-width="2"/>
+</svg>

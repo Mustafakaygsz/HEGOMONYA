@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="100" viewBox="0 0 88 100">
+  <title>Ayarlar</title>
+  <rect x="1.5" y="1.5" width="85" height="97" rx="6" fill="#203247" stroke="#3A5066" stroke-width="1"/>
+  <path d="M8 3H80" stroke="#8296A6" stroke-opacity="0.18" stroke-width="1"/>
+  <path d="M14 73H74" stroke="#40566C" stroke-width="0.7"/>
+  <g transform="translate(14 8) scale(0.94)" fill="none" stroke="#D8C68F" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M17 12V22M17 32V53M32 12V39M32 49V53M47 12V28M47 38V53"/><path d="M11 22H23V32H11ZM26 39H38V49H26ZM41 28H53V38H41Z" fill="#203247"/></g>
+  <path d="M1.5 35V55" stroke="#B59A5D" stroke-width="1.3"/>
+
+</svg>

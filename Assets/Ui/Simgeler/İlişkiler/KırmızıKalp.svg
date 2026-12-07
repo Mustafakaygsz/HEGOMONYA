@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Kırmızı kalp</title>
+  <desc>Adapted from the user-supplied SVG reference. Transparent canvas; solid vector colors.</desc>
+  <path d="M480.25 156.355c0 161.24-224.25 324.43-224.25 324.43S31.75 317.595 31.75 156.355c0-91.41 70.63-125.13 107.77-125.13 77.65 0 116.48 65.72 116.48 65.72s38.83-65.73 116.48-65.73c37.14.01 107.77 33.72 107.77 125.14Z" fill="#BB4850" stroke="#182735" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M76 169C70 114 98 79 137 79" fill="none" stroke="#EF9678" stroke-width="17" stroke-linecap="round"/>
+  <path d="M419 218C390 291 328 363 256 423" fill="none" stroke="#722E43" stroke-width="17" stroke-linecap="round"/>
+</svg>

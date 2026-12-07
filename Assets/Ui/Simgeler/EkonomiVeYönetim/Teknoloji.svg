@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+<title>Teknoloji — çelik dişli, pirinç halka ve ahşap çekiç</title>
+<desc>Hegemonya material icon. Transparent canvas; atlas-free solid vector colors.</desc>
+<polygon points="128.00,22.00 141.84,22.91 152.07,38.17 163.59,42.08 181.00,36.20 192.53,43.90 193.76,62.24 201.78,71.39 219.80,75.00 225.93,87.44 217.83,103.93 220.20,115.86 234.00,128.00 233.09,141.84 217.83,152.07 213.92,163.59 219.80,181.00 212.10,192.53 193.76,193.76 184.61,201.78 181.00,219.80 168.56,225.93 152.07,217.83 140.14,220.20 128.00,234.00 114.16,233.09 103.93,217.83 92.41,213.92 75.00,219.80 63.47,212.10 62.24,193.76 54.22,184.61 36.20,181.00 30.07,168.56 38.17,152.07 35.80,140.14 22.00,128.00 22.91,114.16 38.17,103.93 42.08,92.41 36.20,75.00 43.90,63.47 62.24,62.24 71.39,54.22 75.00,36.20 87.44,30.07 103.93,38.17 115.86,35.80" fill="#ACBFCA" stroke="#182735" stroke-width="3" stroke-linejoin="round"/>
+<ellipse cx="128" cy="128" rx="81" ry="81" fill="#EABF4F" stroke="#182735" stroke-width="3"/>
+<ellipse cx="128" cy="128" rx="69" ry="69" fill="#427C98" stroke="#182735" stroke-width="2"/>
+<path d="M83 172L139 101L152 112L97 184Z" fill="#A36639" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M115 90L143 62L188 105L168 127L139 101L124 107Z" fill="#ACBFCA" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<polygon points="143,62 152,81 177,107 188,105" fill="#EABF4F" stroke="none" stroke-width="3" stroke-linejoin="round"/>
+<path d="M91 170L137 113M126 87L143 72" fill="none" stroke="#E4C59B" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="128" cy="52" rx="3" ry="3" fill="#F0D187" stroke="#715736" stroke-width="1"/>
+<ellipse cx="204" cy="128" rx="3" ry="3" fill="#F0D187" stroke="#715736" stroke-width="1"/>
+<ellipse cx="128" cy="204" rx="3" ry="3" fill="#F0D187" stroke="#715736" stroke-width="1"/>
+<ellipse cx="52" cy="128" rx="3" ry="3" fill="#F0D187" stroke="#715736" stroke-width="1"/>
+<path d="M167 87Q174 86 174 80Q175 87 181 87Q174 88 174 94Q173 87 167 87Z" fill="#FFF4C6" stroke="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+</svg>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+<title>Kesilmiş elmas — kristal yüzeyler ve ışık kırılması</title>
+<desc>Hegemonya material icon. Transparent canvas; atlas-free solid vector colors.</desc>
+<polygon points="128.00,25.00 157.98,91.74 230.71,99.63 176.50,148.76 191.48,220.37 128.00,184.00 64.52,220.37 79.50,148.76 25.29,99.63 98.02,91.74" fill="#344C5B" stroke="#182735" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="128.00,20.00 157.98,86.74 230.71,94.63 176.50,143.76 191.48,215.37 128.00,179.00 64.52,215.37 79.50,143.76 25.29,94.63 98.02,86.74" fill="#C6FAF2" stroke="#182735" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="128.00,20.00 157.98,86.74 148.00,122.00 128.00,106.00" fill="#EDFFF9" stroke="#44728D" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="157.98,86.74 230.71,94.63 148.00,122.00 128.00,106.00" fill="#91DAE5" stroke="#44728D" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="230.71,94.63 176.50,143.76 140.00,146.00 148.00,122.00" fill="#E0FBF4" stroke="#44728D" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="176.50,143.76 191.48,215.37 140.00,146.00 148.00,122.00" fill="#648BB9" stroke="#44728D" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="191.48,215.37 128.00,179.00 116.00,146.00 140.00,146.00" fill="#BFEFF0" stroke="#44728D" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="128.00,179.00 64.52,215.37 116.00,146.00 140.00,146.00" fill="#6394B5" stroke="#44728D" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="64.52,215.37 79.50,143.76 108.00,122.00 116.00,146.00" fill="#D5FCF1" stroke="#44728D" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="79.50,143.76 25.29,94.63 108.00,122.00 116.00,146.00" fill="#83BBD4" stroke="#44728D" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="25.29,94.63 98.02,86.74 128.00,106.00 108.00,122.00" fill="#F8FFF8" stroke="#44728D" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="98.02,86.74 128.00,20.00 128.00,106.00 108.00,122.00" fill="#6DACC8" stroke="#44728D" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="128.00,106.00 148.00,122.00 140.00,146.00 116.00,146.00 108.00,122.00" fill="#E2FFF4" stroke="#7CBCD0" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M128 20L128 105L64 95M148 122L231 94M140 146L191 215M116 146L64 215" fill="none" stroke="#F4FFF9" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M117 36Q127 35 127 26Q128 36 137 36Q127 37 127 46Q126 36 117 36Z" fill="#FFFFFF" stroke="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M198 96Q205 95 205 89Q206 96 212 96Q205 97 205 103Q204 96 198 96Z" fill="#FFFFFF" stroke="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+</svg>

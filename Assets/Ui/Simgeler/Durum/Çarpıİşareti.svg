@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="96" viewBox="0 0 112 96">
+  <title>Hegemonya — iptal butonu</title>
+  <desc>Flat navy button with gold border and muted red cancellation mark. Solid vector fills only.</desc>
+  <path d="M12 2H100L110 12V84L100 94H12L2 84V12Z" fill="#1B2A40" stroke="#C89C54" stroke-width="2"/>
+  <path d="M16 9H96L103 16V80L96 87H16L9 80V16Z" fill="none" stroke="#34455A" stroke-width="1.5"/>
+  <path d="M36 22L56 42L76 22L84 30L64 50L84 70L76 78L56 58L36 78L28 70L48 50L28 30Z" fill="#CD8585"/>
+</svg>

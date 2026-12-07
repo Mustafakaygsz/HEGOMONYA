@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64">
+  <title>Navy — compact anchor label badge</title>
+  <g fill="none" stroke="#1B2632" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="32" cy="12" r="6"/>
+    <path d="M32 20V55M21 28H43M12 37C12 49 21 55 32 56C43 55 52 49 52 37"/>
+  </g>
+  <g fill="none" stroke="#F3E6C8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="32" cy="12" r="6"/>
+    <path d="M32 20V55M21 28H43M12 37C12 49 21 55 32 56C43 55 52 49 52 37"/>
+  </g>
+  <path d="M6 42L12 32L20 41M44 41L52 32L58 42" fill="#F3E6C8" stroke="#1B2632" stroke-width="2" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Vilayet sayısı</title>
+  <desc>Dört komşu vilayetten oluşan harita. Şeffaf zemin; keten, mat altın ve çelik mavisi Hegemonya paleti.</desc>
+  <path d="M48 168L112 112L194 126L252 70L338 96L368 148L452 172L466 258L424 302L438 378L346 414L276 394L210 448L142 404L76 414L46 332L68 260Z" fill="#C89C54" stroke="#182735" stroke-width="20" stroke-linejoin="round"/>
+  <path d="M48 168L112 112L194 126L252 70L264 174L222 228L148 220L68 260Z" fill="#E1D2AA"/>
+  <path d="M252 70L338 96L368 148L452 172L466 258L374 242L306 266L264 174Z" fill="#AEA889"/>
+  <path d="M68 260L148 220L222 228L258 318L210 448L142 404L76 414L46 332Z" fill="#63758A"/>
+  <path d="M252 70L264 174L222 228L148 220L68 260M264 174L306 266L374 242L466 258M222 228L258 318L210 448" fill="none" stroke="#182735" stroke-width="18" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M48 168L112 112L194 126L252 70L338 96L368 148L452 172L466 258L424 302L438 378L346 414L276 394L210 448L142 404L76 414L46 332L68 260Z" fill="none" stroke="#182735" stroke-width="20" stroke-linejoin="round"/>
+</svg>
+

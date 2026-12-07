@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+<title>Saldırmazlık — çelik kenarlı mavi ve fildişi kalkan</title>
+<desc>Hegemonya material icon. Transparent canvas; atlas-free solid vector colors.</desc>
+<path d="M41 51Q128 69 215 51L203 146Q190 198 128 229Q65 198 53 146Z" fill="#ACBFCA" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M53 64Q128 80 202 64L192 144Q179 190 128 215Q76 190 65 144Z" fill="#427C98" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M128 72V215Q76 190 65 144L60 112H197L192 144H128V72Z" fill="#E1D2AA" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M53 64Q128 80 202 64" fill="none" stroke="#F4F0CE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="48" cy="59" rx="2.5" ry="2.5" fill="#E7E9D5" stroke="#715736" stroke-width="1"/>
+<ellipse cx="208" cy="59" rx="2.5" ry="2.5" fill="#E7E9D5" stroke="#715736" stroke-width="1"/>
+<ellipse cx="57" cy="120" rx="2.5" ry="2.5" fill="#E7E9D5" stroke="#715736" stroke-width="1"/>
+<ellipse cx="199" cy="120" rx="2.5" ry="2.5" fill="#E7E9D5" stroke="#715736" stroke-width="1"/>
+<ellipse cx="128" cy="221" rx="2.5" ry="2.5" fill="#E7E9D5" stroke="#715736" stroke-width="1"/>
+<path d="M154 163L168 151M148 161L158 151" fill="none" stroke="#AEC7CB" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+</svg>

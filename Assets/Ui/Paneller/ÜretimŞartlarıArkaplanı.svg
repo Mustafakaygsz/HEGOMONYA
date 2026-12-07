@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="200" viewBox="0 0 300 200">
+  <title>Üretim şartları — boş panel arka planı</title>
+  <desc>Empty navy panel matching the Hegemonya level buttons, with a thin brass border, chamfered corners and a small downward pointer. Transparent exterior; no text, icons, rows or internal dividers.</desc>
+  <path d="M12 2H288L298 12V174L288 184H164L150 198L136 184H12L2 174V12Z" fill="#243850" stroke="#C89C54" stroke-width="1.5" stroke-linejoin="round"/>
+</svg>

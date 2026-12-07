@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="84" viewBox="0 0 260 84">
+  <title>Hegemonya — üst harita modu yuvası</title>
+  <desc>Empty top-edge panel. Safe content area x32 y14 width186 height48. Swept left seam and curved right end match the economy panel.</desc>
+  <path d="M25 1H259L247 53C243 72 235 83 214 83H1L13 31Z" fill="#111927"/>
+  <path d="M30 7H251L241 52C237 69 230 76 212 76H10L20 33Z" fill="#162235"/>
+  <path d="M25 1H259L247 53C243 72 235 83 214 83H1L13 31Z" fill="none" stroke="#9F814E" stroke-width="2"/>
+  <path d="M33 9H248M18 75H212C229 75 236 68 240 51L246 23" fill="none" stroke="#405872" stroke-width="1"/>
+  <path d="M40 5H218M16 54L27 20" fill="none" stroke="#52647A" stroke-width="1"/>
+  <path d="M192 79H214C232 79 239 69 243 54" fill="none" stroke="#C89C54" stroke-width="1"/>
+</svg>

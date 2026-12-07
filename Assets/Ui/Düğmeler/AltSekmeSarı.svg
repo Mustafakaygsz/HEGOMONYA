@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="112" viewBox="0 0 400 112">
+  <!-- Neutral paleti. Ayni olcekte komsu sekme x314'e oturur; alt kenar aciktir. -->
+  <path d="M2 110L84 4H398L316 110Z" fill="#1B2A40"/>
+  <path d="M2 110L84 4H398L316 110" fill="none" stroke="#C89C54" stroke-width="3" stroke-linejoin="miter"/>
+  <path d="M21.81 104L89.89 16H373.55L305.48 104" fill="none" stroke="#34455A" stroke-width="2" stroke-linejoin="miter"/>
+  <path d="M100 26H354" stroke="#405872" stroke-width="1" opacity=".7"/>
+</svg>

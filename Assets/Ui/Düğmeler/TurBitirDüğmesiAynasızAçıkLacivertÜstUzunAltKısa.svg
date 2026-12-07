@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="112" viewBox="0 0 400 112">
+  <!-- Açık lacivert dolgu, altın dış çerçeve ve dolguya uyumlu mavi iç çizgiler: uzun kenar üstte, kısa kenar altta; dik kenar solda, eğimli kenar sağda; üst çizgiler kapalıdır. -->
+  <path d="M400 0L316 108H0V0Z" fill="#263B56"/>
+  <path d="M398 2L316 108H2V2Z" fill="none" stroke="#E5C782" stroke-width="3" stroke-linejoin="miter"/>
+  <path d="M378.19 8L310.11 96H14V8Z" fill="none" stroke="#58789C" stroke-width="2" stroke-linejoin="miter"/>
+  <path d="M300 86H26" stroke="#58789C" stroke-width="1" opacity=".7"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Ship NW</title>
+<path d="M117.39,125.51 L54.46,117.70 L70.72,156.51 L113.15,161.94 Z" fill="#63758A" stroke="#182735" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M54.46,117.70 L70.72,147.91 L82.04,176.87 L70.72,156.51 Z" fill="#63758A" stroke="#182735" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M210.73,173.03 L117.39,125.51 L113.15,161.94 L188.10,199.27 Z" fill="#63758A" stroke="#182735" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M70.72,147.91 L169.72,192.71 L159.82,212.85 L82.04,176.87 Z" fill="#63758A" stroke="#182735" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M169.72,192.71 L210.73,173.03 L188.10,199.27 L159.82,212.85 Z" fill="#63758A" stroke="#182735" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M169.72,192.71 L210.73,173.03 L117.39,125.51 L54.46,117.70 L70.72,147.91 Z" fill="#C89C54" stroke="#182735" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M159.11,175.44 L146.38,169.33 L160.53,162.54 L173.25,168.65 Z" fill="#AEA889" stroke="#182735" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M142.14,167.29 L129.41,161.18 L143.56,154.39 L156.28,160.50 Z" fill="#AEA889" stroke="#182735" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M169.01,187.69 L71.43,143.57 L55.17,114.04" fill="none" stroke="#182735" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M128.00,152.00 L128.00,28.00" fill="none" stroke="#182735" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M131.0,34.0 q17,-9 32,1 q-16,10 -32,7 Z" fill="#C89C54" stroke="#182735" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M92.35492065111677,55.94974746830583 L163.64507934888323,46.05025253169417 Q153.64507934888323,67.5 164.64507934888323,79.05025253169417 L91.35492065111677,88.94974746830583 Q82.35492065111677,67.5 92.35492065111677,55.94974746830583 Z" fill="#E1D2AA" stroke="#182735" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M128.00,54.00 L128.00,81.00" fill="none" stroke="#182735" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M83.44365081389596,94.94974746830583 L172.55634918610406,85.05025253169417 Q162.55634918610406,111.5 173.55634918610406,128.05025253169416 L82.44365081389596,137.94974746830584 Q73.44365081389596,111.5 83.44365081389596,94.94974746830583 Z" fill="#E1D2AA" stroke="#182735" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M128.00,93.00 L128.00,130.00" fill="none" stroke="#182735" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

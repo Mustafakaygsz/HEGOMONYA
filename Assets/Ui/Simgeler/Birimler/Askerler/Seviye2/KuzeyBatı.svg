@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Askerler 2 — NW</title>
+<g transform="translate(12 18) scale(.9)">
+<polygon points="101.84,86.33 79.21,83.27 65.07,101.77 67.19,134.29 78.50,154.97 98.30,121.22" fill="#A36639" stroke="#182735" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="96.18,92.11 78.50,89.97 69.31,103.39 70.72,130.21 77.80,144.67 93.35,120.70" fill="#422D27" stroke="#182735" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="83.45,105.30 72.85,121.75" fill="none" stroke="#A36639" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="138.61,144.55 139.88,192.01" fill="none" stroke="#182735" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="138.61,144.55 139.88,192.01" fill="none" stroke="#63758A" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="139.88,189.01 134.22,201.63" fill="none" stroke="#422D27" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="139.88,189.01 137.76,191.12" fill="none" stroke="#A36639" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="117.39,153.45 116.12,201.99" fill="none" stroke="#182735" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="117.39,153.45 116.12,201.99" fill="none" stroke="#63758A" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="116.12,198.99 110.46,211.61" fill="none" stroke="#422D27" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="116.12,198.99 114.00,201.10" fill="none" stroke="#A36639" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="156.28,74.47 112.44,92.88 97.59,155.02 114.56,149.52 120.93,137.03 125.17,145.06 147.09,134.23" fill="#344C5B" stroke="#182735" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="143.56,69.12 99.72,87.53 98.30,118.38 97.59,155.02 114.56,149.52 120.93,137.03 125.17,145.06 147.09,134.23 133.66,103.53" fill="#427C98" stroke="#182735" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="116.69,94.07 94.77,84.86 91.23,152.35 113.15,161.55" fill="#344C5B" stroke="#182735" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="134.36,104.64 96.18,120.67" fill="none" stroke="#422D27" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="113.86" cy="112.06" rx="5" ry="5" fill="#C89C54" stroke="#182735" stroke-width="2"/>
+<polyline points="148.51,75.39 149.21,102.15" fill="none" stroke="#182735" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="148.51,75.39 149.21,102.15" fill="none" stroke="#E1D2AA" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="128.00,84.00 128.00,65.00" fill="none" stroke="#CA9068" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="128.00" cy="51.00" rx="19" ry="24" fill="#422D27" stroke="#182735" stroke-width="3"/>
+<ellipse cx="129.41" cy="36.59" rx="20" ry="12" fill="#422D27" stroke="#182735" stroke-width="3"/>
+<ellipse cx="131.54" cy="51.48" rx="19" ry="19" fill="#422D27" stroke="#182735" stroke-width="3"/>
+<polyline points="140.73,33.00 130.83,33.16" fill="none" stroke="#A36639" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="149.21,117.15 145.68,83.32" fill="none" stroke="#182735" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="149.21,117.15 145.68,83.32" fill="none" stroke="#E1D2AA" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M140.6776695296637 76.32010608882047L137.6776695296637 14.320106088820467L145.6776695296637 -6.6798939111795335L153.6776695296637 14.320106088820467L150.6776695296637 76.32010608882047Z" fill="#ACD7D7" stroke="#182735" stroke-width="3"/>
+<path d="M145.6776695296637 -0.6798939111795335V75.32010608882047H149.6776695296637L151.6776695296637 15.320106088820467Z" fill="#63758A"/>
+<path d="M133.6776695296637 78.32010608882047H157.6776695296637M145.6776695296637 81.32010608882047V102.32010608882047" fill="none" stroke="#C89C54" stroke-width="6" stroke-linecap="round"/>
+<ellipse cx="145.68" cy="86.32" rx="7" ry="9" fill="#E1B78D" stroke="#182735" stroke-width="3"/>
+</g>
+</svg>

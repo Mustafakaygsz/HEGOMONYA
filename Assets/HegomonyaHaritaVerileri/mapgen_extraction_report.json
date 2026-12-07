@@ -1,0 +1,11 @@
+{
+  "id_map": "C:\\Users\\EXCALIBUR\\OneDrive\\Masaüstü\\rawdata\\qgisoutput\\HegomonyaMapV2.bmp",
+  "land_mask": "C:\\Users\\EXCALIBUR\\OneDrive\\Masaüstü\\rawdata\\qgisoutput\\LandMap_HOI4_6528x2432.png",
+  "width": 6528,
+  "height": 2432,
+  "unique_colors": 14112,
+  "land_provinces": 8574,
+  "sea_provinces": 5538,
+  "boundary_pairs": 31639,
+  "ambiguous_colors_fraction_25_75": 231
+}

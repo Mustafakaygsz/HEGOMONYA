@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="456" height="76" viewBox="0 0 456 76">
+<title>Dokuma ve pirinc islem dugmesi</title>
+  <path d="M7 2H449L454 7V69L449 74H7L2 69V7Z" fill="#302734" stroke="#755653" stroke-width="1.3"/>
+  <path d="M8 5H448M5 8V68" stroke="#D8C68F" stroke-opacity="0.3" stroke-width="0.8" fill="none"/>
+  <path d="M8 71H448L451 68V9" stroke="#0D1722" stroke-opacity="0.8" stroke-width="1.2" fill="none"/>
+  <path d="M11 3H23M433 3H445M11 73H23M433 73H445" stroke="#AD8D51" stroke-width="1.3" fill="none"/>
+  <circle cx="8" cy="9" r="1.1" fill="#D8C68F"/><circle cx="448" cy="67" r="1.1" fill="#A58950"/>
+</svg>

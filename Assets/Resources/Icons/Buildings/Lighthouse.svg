@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+<title>Deniz feneri — taş, boyalı şerit ve sıcak ışık</title>
+<desc>Hegemonya material icon. Transparent canvas; atlas-free solid vector colors.</desc>
+<polygon points="173,62 231,43 231,100 173,84" fill="#F3DE8C" stroke="none" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="72,219 95,99 143,99 166,219" fill="#E1D2AA" stroke="#182735" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="128,101 143,99 166,219 144,219" fill="#4F6268" stroke="#182735" stroke-width="3" stroke-linejoin="round"/>
+<path d="M87 144L91 122H147L152 144ZM78 192L82 171H158L162 192Z" fill="#BB4850" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="86" y="61" width="67" height="42" rx="2" fill="#ACBFCA" stroke="#182735" stroke-width="3"/>
+<rect x="94" y="68" width="51" height="26" rx="1" fill="#EABF4F" stroke="#182735" stroke-width="3"/>
+<path d="M109 68V94M130 68V94" fill="none" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<polygon points="79,61 119,29 162,61" fill="#427C98" stroke="#182735" stroke-width="3" stroke-linejoin="round"/>
+<ellipse cx="119" cy="29" rx="4" ry="4" fill="#EABF4F" stroke="#182735" stroke-width="3"/>
+<rect x="80" y="101" width="81" height="8" rx="2" fill="#344C5B" stroke="#182735" stroke-width="3"/>
+<path d="M113 218V186Q121.5 175 130 186V218Z" fill="#182735" stroke="#D7D4B9" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M116 133V124Q120.5 113 125 124V133Z" fill="#182735" stroke="#D7D4B9" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<polygon points="52,222 70,209 169,209 184,223" fill="#4F6268" stroke="#182735" stroke-width="3" stroke-linejoin="round"/>
+<path d="M28 225Q40 235 53 225T79 225T105 225T131 225T157 225T183 225T209 225T232 225" fill="none" stroke="#609CAC" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M49 236Q62 245 75 236M161 236Q175 245 190 236" fill="none" stroke="#ACD7D7" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M111 79Q119 78 119 71Q120 79 127 79Q119 80 119 87Q118 79 111 79Z" fill="#FFF4C6" stroke="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+</svg>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+<title>İsyan — sıkılı yumruk ve kırmızı kumaş bileklik</title>
+<desc>Hegemonya material icon. Transparent canvas; atlas-free solid vector colors.</desc>
+<path d="M63 168Q43 145 46 113L56 95V60Q57 42 76 43L83 46Q89 31 109 38Q124 24 143 37Q167 28 181 48L196 51Q208 55 208 73L205 135Q203 160 181 178V213H79V181Z" fill="#CA9068" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M83 47V99M111 41V91M142 40V92M177 47V109" fill="none" stroke="#864D3C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M58 95Q82 82 104 99L130 125L121 144Q102 149 88 134L75 123Q77 159 98 173" fill="#CA9068" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M132 123L192 114M126 141L195 130" fill="none" stroke="#A56147" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M77 177Q128 188 181 177V219Q132 230 77 216Z" fill="#BB4850" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M82 191Q132 199 177 191M85 213Q132 222 174 214" fill="none" stroke="#E19B77" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="121" y="190" width="23" height="22" rx="2" fill="#ACBFCA" stroke="#182735" stroke-width="3"/>
+<rect x="128" y="196" width="9" height="10" rx="1" fill="#BB4850" stroke="#182735" stroke-width="1"/>
+</svg>

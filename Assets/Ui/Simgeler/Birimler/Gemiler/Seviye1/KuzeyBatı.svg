@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Gemiler 1 — NW</title>
+<g transform="translate(12 18) scale(.9)">
+<polygon points="61.53,150.08 112.44,158.24 112.44,192.40 69.31,179.35" fill="#A36639" stroke="#182735" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="71.43,175.47 61.53,150.08 69.31,179.35 81.33,205.47" fill="#A36639" stroke="#182735" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="112.44,158.24 193.05,191.50 183.86,222.99 112.44,192.40" fill="#A36639" stroke="#182735" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="150.63,209.32 71.43,175.47 81.33,205.47 154.16,235.46" fill="#A36639" stroke="#182735" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="193.05,191.50 183.86,205.46 176.79,232.49 183.86,222.99" fill="#A36639" stroke="#182735" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="183.86,205.46 150.63,209.32 154.16,235.46 176.79,232.49" fill="#A36639" stroke="#182735" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="61.53,150.08 112.44,158.24 193.05,191.50 183.86,205.46 150.63,209.32 71.43,175.47" fill="#BAAC89" stroke="#182735" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="61.53,150.08 112.44,158.24" fill="none" stroke="#C89C54" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="71.43,175.47 61.53,150.08" fill="none" stroke="#C89C54" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="112.44,158.24 193.05,191.50" fill="none" stroke="#C89C54" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="150.63,209.32 71.43,175.47" fill="none" stroke="#C89C54" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="193.05,191.50 183.86,205.46" fill="none" stroke="#C89C54" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="183.86,205.46 150.63,209.32" fill="none" stroke="#C89C54" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="130.83,183.19 130.83,63.19" fill="none" stroke="#A36639" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="149.21,73.47 111.74,89.21" fill="none" stroke="#A36639" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="147.80,76.06 113.86,90.32 85.57,127.81 124.46,111.48" fill="#E1D2AA" stroke="#182735" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="126.59,87.78 104.67,118.95" fill="none" stroke="#BAAC89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="130.83,63.19 130.83,79.19 113.86,68.06 111.74,53.17" fill="#BB4850" stroke="#182735" stroke-width="2" stroke-linejoin="round"/>
+</g>
+</svg>

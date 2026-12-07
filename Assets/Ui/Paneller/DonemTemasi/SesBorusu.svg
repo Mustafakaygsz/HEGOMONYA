@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Ses - pirinc haber borusu</title>
+  <path d="M43 161Q79 169 115 132L162 85L198 133Q161 144 129 173Q91 205 48 192Z" fill="#C89C54" stroke="#182735" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M58 177Q94 181 124 151L164 110" fill="none" stroke="#F0D187" stroke-width="7"/>
+  <path d="M157 87L182 46Q190 35 203 46L236 103Q244 115 229 120L196 136Z" fill="#EABF4F" stroke="#182735" stroke-width="4" stroke-linejoin="round"/>
+  <ellipse cx="209" cy="82" rx="18" ry="41" transform="rotate(-28 209 82)" fill="#65462F" stroke="#D8C68F" stroke-width="6"/>
+  <ellipse cx="210" cy="83" rx="10" ry="29" transform="rotate(-28 210 83)" fill="#302B29"/>
+  <path d="M42 158L55 162L58 191L43 196L34 188L33 168Z" fill="#ACBFCA" stroke="#182735" stroke-width="4"/>
+  <path d="M124 143L138 155L127 172L111 160Z" fill="#BB4850" stroke="#182735" stroke-width="3"/>
+  <path d="M126 169Q145 202 118 224L137 216L145 225Q157 187 138 160" fill="#8E3B49" stroke="#182735" stroke-width="3"/>
+  <path d="M177 69L182 62M68 180Q83 181 94 175" fill="none" stroke="#FFF3CB" stroke-width="4" stroke-linecap="round"/>
+</svg>

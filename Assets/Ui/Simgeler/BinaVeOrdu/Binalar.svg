@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+  <title>Binalar — yerleşim yapıları simgesi</title>
+  <desc>Kale kulesi, ana yapı ve yan binalardan oluşan sade yerleşim simgesi. Hegemonya çelik mavisi, taş ve mat altın renk paleti.</desc>
+  <!-- Arka yapılar -->
+  <path d="M25 119L66 88L108 119V205H25Z" fill="#63758A" stroke="#182735" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M25 119L66 88L108 119" fill="none" stroke="#C89C54" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M42 137H59V158H42ZM73 137H91V158H73Z" fill="#162235" stroke="#182735" stroke-width="3"/>
+  <path d="M52 176H81V205H52Z" fill="#B2B4A6" stroke="#182735" stroke-width="4"/>
+  <path d="M149 122L190 91L231 122V205H149Z" fill="#63758A" stroke="#182735" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M149 122L190 91L231 122" fill="none" stroke="#C89C54" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M165 140H181V159H165ZM198 140H215V159H198Z" fill="#162235" stroke="#182735" stroke-width="3"/>
+  <!-- Ön orta kale / ana bina -->
+  <path d="M79 105V76H95V91H110V65H126V91H143V76H159V105L171 116V211H67V116Z" fill="#B2B4A6" stroke="#182735" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M67 116L85 100H153L171 116Z" fill="#63758A" stroke="#182735" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M85 100H153" fill="none" stroke="#C89C54" stroke-width="4" stroke-linecap="round"/>
+  <path d="M92 132H108V151H92ZM130 132H146V151H130Z" fill="#162235" stroke="#182735" stroke-width="3"/>
+  <path d="M109 174Q119 159 129 174V211H109Z" fill="#63758A" stroke="#182735" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M28 211H228" fill="none" stroke="#182735" stroke-width="8" stroke-linecap="round"/>
+  <path d="M37 218H219" fill="none" stroke="#C89C54" stroke-width="4" stroke-linecap="round"/>
+</svg>

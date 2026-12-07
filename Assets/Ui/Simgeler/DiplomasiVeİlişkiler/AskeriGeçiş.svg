@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+<title>Askerî geçiş — deri çizme, çelik zırh ve geçiş oku</title>
+<desc>Hegemonya material icon. Transparent canvas; atlas-free solid vector colors.</desc>
+<path d="M47 181L57 140L83 88Q96 59 140 41Q166 39 179 60L153 78Q134 94 131 122Q133 144 160 152Q189 163 210 192L218 216H73L39 197Z" fill="#422D27" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M57 139L82 89Q112 59 147 53L161 66Q115 91 117 127Q119 153 155 165L173 181L108 183Z" fill="#ACBFCA" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M59 143L109 187L94 199L48 164Z" fill="#EABF4F" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M143 177Q181 167 207 198H122Z" fill="#ACBFCA" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M43 193L81 213H217V225H77L36 204Z" fill="#A36639" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M115 93L141 99M107 107L133 113M103 122L129 128" fill="none" stroke="#E6CF99" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="68" cy="158" rx="2.5" ry="2.5" fill="#E2DBB8" stroke="#715736" stroke-width="1"/>
+<ellipse cx="85" cy="172" rx="2.5" ry="2.5" fill="#E2DBB8" stroke="#715736" stroke-width="1"/>
+<ellipse cx="149" cy="195" rx="2.5" ry="2.5" fill="#E2DBB8" stroke="#715736" stroke-width="1"/>
+<ellipse cx="187" cy="195" rx="2.5" ry="2.5" fill="#E2DBB8" stroke="#715736" stroke-width="1"/>
+<path d="M184 77H220L209 66M220 77L209 88" fill="none" stroke="#182735" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M184 77H220L209 66M220 77L209 88" fill="none" stroke="#91BFAA" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+</svg>

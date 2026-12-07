@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+<title>Ekonomi — taş hazine binası ve altın sikkeler</title>
+<desc>Hegemonya material icon. Transparent canvas; atlas-free solid vector colors.</desc>
+<rect x="41" y="199" width="174" height="14" rx="0" fill="#B2B4A6" stroke="#182735" stroke-width="3"/>
+<rect x="28" y="213" width="200" height="13" rx="0" fill="#4F6268" stroke="#182735" stroke-width="3"/>
+<rect x="43" y="90" width="170" height="13" rx="0" fill="#B2B4A6" stroke="#182735" stroke-width="3"/>
+<rect x="55" y="104" width="23" height="86" rx="2" fill="#B2B4A6" stroke="#182735" stroke-width="3"/>
+<path d="M62 111V182M70 111V182" fill="none" stroke="#E5E1C9" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="52" y="188" width="29" height="10" rx="0" fill="#B2B4A6" stroke="#182735" stroke-width="3"/>
+<rect x="52" y="105" width="29" height="8" rx="1" fill="#EABF4F" stroke="#182735" stroke-width="3"/>
+<rect x="94" y="104" width="23" height="86" rx="2" fill="#B2B4A6" stroke="#182735" stroke-width="3"/>
+<path d="M101 111V182M109 111V182" fill="none" stroke="#E5E1C9" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="91" y="188" width="29" height="10" rx="0" fill="#B2B4A6" stroke="#182735" stroke-width="3"/>
+<rect x="91" y="105" width="29" height="8" rx="1" fill="#EABF4F" stroke="#182735" stroke-width="3"/>
+<rect x="133" y="104" width="23" height="86" rx="2" fill="#B2B4A6" stroke="#182735" stroke-width="3"/>
+<path d="M140 111V182M148 111V182" fill="none" stroke="#E5E1C9" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="130" y="188" width="29" height="10" rx="0" fill="#B2B4A6" stroke="#182735" stroke-width="3"/>
+<rect x="130" y="105" width="29" height="8" rx="1" fill="#EABF4F" stroke="#182735" stroke-width="3"/>
+<rect x="172" y="104" width="23" height="86" rx="2" fill="#B2B4A6" stroke="#182735" stroke-width="3"/>
+<path d="M179 111V182M187 111V182" fill="none" stroke="#E5E1C9" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="169" y="188" width="29" height="10" rx="0" fill="#B2B4A6" stroke="#182735" stroke-width="3"/>
+<rect x="169" y="105" width="29" height="8" rx="1" fill="#EABF4F" stroke="#182735" stroke-width="3"/>
+<polygon points="27,87 128,31 229,87" fill="#B2B4A6" stroke="#182735" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="56,78 128,43 200,78" fill="#427C98" stroke="#182735" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="128" cy="66" rx="13" ry="13" fill="#EABF4F" stroke="#182735" stroke-width="2"/>
+<path d="M124 59V72M131 59V72M120 66H135" fill="none" stroke="#825923" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="202" cy="222" rx="18" ry="7.92" fill="#805020" stroke="#59452A" stroke-width="2"/>
+<ellipse cx="202" cy="218" rx="18" ry="7.92" fill="#EABF4F" stroke="#795429" stroke-width="2"/>
+<path d="M190.3 218Q202 211.16 213.7 218" fill="none" stroke="#FFF0A4" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="202" cy="215" rx="18" ry="7.92" fill="#805020" stroke="#59452A" stroke-width="2"/>
+<ellipse cx="202" cy="211" rx="18" ry="7.92" fill="#EABF4F" stroke="#795429" stroke-width="2"/>
+<path d="M190.3 211Q202 204.16 213.7 211" fill="none" stroke="#FFF0A4" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="202" cy="208" rx="18" ry="7.92" fill="#805020" stroke="#59452A" stroke-width="2"/>
+<ellipse cx="202" cy="204" rx="18" ry="7.92" fill="#EABF4F" stroke="#795429" stroke-width="2"/>
+<path d="M190.3 204Q202 197.16 213.7 204" fill="none" stroke="#FFF0A4" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="172" cy="228" rx="15" ry="6.6" fill="#805020" stroke="#59452A" stroke-width="2"/>
+<ellipse cx="172" cy="224" rx="15" ry="6.6" fill="#EABF4F" stroke="#795429" stroke-width="2"/>
+<path d="M162.25 224Q172 218.3 181.75 224" fill="none" stroke="#FFF0A4" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="172" cy="221" rx="15" ry="6.6" fill="#805020" stroke="#59452A" stroke-width="2"/>
+<ellipse cx="172" cy="217" rx="15" ry="6.6" fill="#EABF4F" stroke="#795429" stroke-width="2"/>
+<path d="M162.25 217Q172 211.3 181.75 217" fill="none" stroke="#FFF0A4" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+</svg>

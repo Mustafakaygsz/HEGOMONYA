@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+<title>Kilit — pirinç çerçeveli çelik asma kilit</title>
+<desc>Hegemonya strategy-game icon: forged steel shackle, chamfered brass frame, steel-blue inset and simple brass keyhole plate. Restrained flat material shading; transparent background.</desc>
+<g stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M78 115V77Q78 27 128 27Q178 27 178 77V115H158V77Q158 48 128 48Q98 48 98 77V115Z" fill="#ACBFCA"/>
+  <path d="M128 31Q174 31 174 77V111H165V77Q165 40 128 38Z" fill="#7E9AA9" stroke="none"/>
+  <path d="M85 88V77Q85 48 110 38" fill="none" stroke="#FFF4C6" stroke-width="3"/>
+  <path d="M67 105H189L201 117V219L189 232H67L55 219V117Z" fill="#BC8B52"/>
+  <path d="M67 105H189L201 117H189L183 113H73L63 123V213L55 219V117Z" fill="#F0D187" stroke="none"/>
+  <path d="M189 117H201V219L189 232H67L59 224H184L193 214V121Z" fill="#795429" stroke="none"/>
+  <path d="M76 119H180L187 126V210L180 217H76L69 210V126Z" fill="#427C98"/>
+  <path d="M177 122H180L184 127V209L179 214H77L73 210H168L177 201Z" fill="#315E76" stroke="none"/>
+  <path d="M75 141V128L79 125H168" fill="none" stroke="#ACBFCA" stroke-width="2"/>
+  <path d="M128 140Q151 140 151 163V185L143 196H113L105 185V163Q105 140 128 140Z" fill="#EABF4F" stroke-width="2.5"/>
+  <path d="M145 154Q148 158 148 164V184L141 193H116L112 189H136L142 181V164Z" fill="#BC8B52" stroke="none"/>
+  <path d="M128 151A10 10 0 0 1 135 168L139 184H117L121 168A10 10 0 0 1 128 151Z" fill="#182735" stroke-width="1.5"/>
+  <g fill="#F0D187" stroke="#795429" stroke-width="1.5">
+    <circle cx="64" cy="119" r="3"/>
+    <circle cx="192" cy="119" r="3"/>
+    <circle cx="64" cy="218" r="3"/>
+    <circle cx="192" cy="218" r="3"/>
+  </g>
+  <path d="M67 105H189L201 117V219L189 232H67L55 219V117Z" fill="none"/>
+</g>
+</svg>

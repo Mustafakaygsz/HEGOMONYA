@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+<title>Sadakat — kırmızı kalp, altın taç ve keten şerit</title>
+<desc>Hegemonya material icon. Transparent canvas; atlas-free solid vector colors.</desc>
+<path d="M128 225C114 207 37 161 36 121C33 71 90 58 128 103C161 58 220 72 221 117C225 158 145 210 128 225Z" fill="#BB4850" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M53 127C44 91 83 84 103 104" fill="none" stroke="#F1AF91" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M146 200Q198 157 206 132" fill="none" stroke="#7E3045" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="translate(64 -5) scale(.5)">
+<path d="M40 99L59 188Q128 217 197 188L216 99L175 139L154 75L128 139L102 75L81 139Z" fill="#EABF4F" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M40 99L61 163L82 163L102 75L81 139ZM154 75L173 164L193 164L216 99L175 139Z" fill="#805020" stroke="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M60 169Q128 195 196 169L197 190Q128 216 59 190Z" fill="#EABF4F" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M64 174Q128 198 192 174" fill="none" stroke="#FFF0A2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<polygon points="128,169 137.1,182 128,195 118.9,182" fill="#BB4850" stroke="#374C61" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="128,169 128,182 118.9,182" fill="#F0FDF3" stroke="none" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="128,182 137.1,182 128,195" fill="#8E3049" stroke="none" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="86,171 92.3,180 86,189 79.7,180" fill="#C6FAF2" stroke="#374C61" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="86,171 86,180 79.7,180" fill="#F0FDF3" stroke="none" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="86,180 92.3,180 86,189" fill="#6D9FB8" stroke="none" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="170,171 176.3,180 170,189 163.7,180" fill="#C6FAF2" stroke="#374C61" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="170,171 170,180 163.7,180" fill="#F0FDF3" stroke="none" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="170,180 176.3,180 170,189" fill="#6D9FB8" stroke="none" stroke-width="3" stroke-linejoin="round"/>
+<ellipse cx="65" cy="185" rx="2.5" ry="2.5" fill="#EAD79D" stroke="#715736" stroke-width="1"/>
+<ellipse cx="191" cy="185" rx="2.5" ry="2.5" fill="#EAD79D" stroke="#715736" stroke-width="1"/>
+<ellipse cx="105" cy="191" rx="2.5" ry="2.5" fill="#EAD79D" stroke="#715736" stroke-width="1"/>
+<ellipse cx="151" cy="191" rx="2.5" ry="2.5" fill="#EAD79D" stroke="#715736" stroke-width="1"/>
+<ellipse cx="40" cy="96" rx="6" ry="6" fill="#EABF4F" stroke="#182735" stroke-width="2"/>
+<ellipse cx="102" cy="72" rx="6" ry="6" fill="#EABF4F" stroke="#182735" stroke-width="2"/>
+<ellipse cx="154" cy="72" rx="6" ry="6" fill="#EABF4F" stroke="#182735" stroke-width="2"/>
+<ellipse cx="216" cy="96" rx="6" ry="6" fill="#EABF4F" stroke="#182735" stroke-width="2"/>
+<path d="M106 128Q113 127 113 121Q114 128 120 128Q113 129 113 135Q112 128 106 128Z" fill="#FFF4C6" stroke="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<path d="M66 178Q117 197 173 167L163 186L183 195Q124 223 74 196Z" fill="#E1D2AA" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M82 188Q123 203 159 186" fill="none" stroke="#805020" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+</svg>

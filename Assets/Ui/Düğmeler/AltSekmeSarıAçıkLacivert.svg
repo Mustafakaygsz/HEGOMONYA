@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="112" viewBox="0 0 400 112">
+  <!-- Sola eğimli açık lacivert alt sekme; dolgu alt sınıra kadar uzanır. -->
+  <path d="M400 112L316 4H0L84 112Z" fill="#263B56"/>
+  <path d="M398 110L316 4H2L84 110" fill="none" stroke="#C89C54" stroke-width="3" stroke-linejoin="miter"/>
+</svg>

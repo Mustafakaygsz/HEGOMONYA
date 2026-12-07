@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+<title>Liman — dövme çelik çapa ve kenevir halat</title>
+<desc>Hegemonya material icon. Transparent canvas; atlas-free solid vector colors.</desc>
+<path d="M125 72V184Q75 187 48 157L65 143L24 143L38 184L49 172Q78 217 128 229Q180 212 207 172L218 184L232 143H191L207 157Q181 186 139 184V72Z" fill="#ACBFCA" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="132" cy="49" rx="26" ry="26" fill="#ACBFCA" stroke="#182735" stroke-width="3"/>
+<ellipse cx="132" cy="49" rx="14" ry="14" fill="#182735" stroke="#718E9D" stroke-width="2"/>
+<rect x="80" y="92" width="102" height="13" rx="3" fill="#A36639" stroke="#182735" stroke-width="3"/>
+<ellipse cx="88" cy="98" rx="2.5" ry="2.5" fill="#EAD79D" stroke="#715736" stroke-width="1"/>
+<ellipse cx="172" cy="98" rx="2.5" ry="2.5" fill="#EAD79D" stroke="#715736" stroke-width="1"/>
+<path d="M132 83V195M54 166Q84 198 118 208" fill="none" stroke="#ECF3E9" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M149 48C194 60 152 112 115 128C88 142 110 174 151 174C183 174 177 201 160 211" fill="none" stroke="#554436" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M149 47C194 59 152 111 115 127C88 141 110 173 151 173C183 173 177 200 160 210" fill="none" stroke="#D2B17B" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M145 63L157 68M140 102L151 108M111 129L116 140M117 167L123 174M156 174L155 181" fill="none" stroke="#806740" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+</svg>

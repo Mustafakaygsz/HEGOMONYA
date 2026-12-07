@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 80 80">
+  <title>Aktif — yeşil tik</title>
+  <desc>Original sage-green confirmation silhouette with restrained painted-metal wear, broad edge shading and a few short scuffs. Native flat vector shapes; transparent background.</desc>
+  <g transform="translate(-14 -13.5)">
+    <path d="M29 48L44 63L79 28L87 36L44 79L21 56Z" fill="#78A86D"/>
+    <path d="M21 56L44 79L87 36L84 33L44 73L24 53Z" fill="#5B8054"/>
+    <path d="M29 48L44 63L79 28L81 30L44 67L27 50Z" fill="#9DBC87"/>
+    <path d="M33 55L38 60L37 62L32 57ZM60 48L64 44L66 44L62 49Z" fill="#86B078"/>
+    <path d="M48 66L52 62M69 42L73 38" fill="none" stroke="#B6CA98" stroke-width="1.1" stroke-linecap="round"/>
+    <path d="M56 57L59 54M34 63L37 66" fill="none" stroke="#65915C" stroke-width="1" stroke-linecap="round"/>
+  </g>
+</svg>

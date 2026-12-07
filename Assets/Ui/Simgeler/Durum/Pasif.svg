@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 80 80">
+  <title>Pasif — kırmızı çarpı</title>
+  <desc>Original muted-red cancellation silhouette with restrained painted-metal wear, broad edge shading and a few short scuffs. Native flat vector shapes; transparent background. Uniform scale matches the active mark's width.</desc>
+  <g transform="translate(-26 -18.928571) scale(1.178571)">
+    <path d="M36 22L56 42L76 22L84 30L64 50L84 70L76 78L56 58L36 78L28 70L48 50L28 30Z" fill="#CD8585"/>
+    <path d="M36 78L56 58L76 78L84 70L81 67L76 72L56 52L36 72L31 67L28 70Z" fill="#A96062"/>
+    <path d="M64 50L84 30L81 27L61 47Z" fill="#A96062"/>
+    <path d="M36 22L56 42L76 22L78 24L56 46L34 24ZM48 50L28 70L30 72L52 50Z" fill="#E1A3A0"/>
+    <path d="M69 34L73 30L74 31L70 35ZM65 59L70 64L69 66L64 61Z" fill="#BE7678"/>
+    <path d="M41 33L45 37M37 67L40 64M71 68L74 71" fill="none" stroke="#E7B5AC" stroke-width="1" stroke-linecap="round"/>
+    <path d="M48 45L51 48M42 64L45 61" fill="none" stroke="#BA7375" stroke-width="1" stroke-linecap="round"/>
+  </g>
+</svg>

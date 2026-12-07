@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+<title>AR-GE — erlenmayer</title>
+<desc>Hegemonya stylized research icon: simple steel-glass flask, blue liquid, three bubbles and a brass rim. Flat colors, restrained shading and transparent background.</desc>
+<g stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M106 34H150V102L217 196Q231 215 220 227Q214 234 202 234H54Q42 234 36 227Q25 215 39 196L106 102Z" fill="#ACBFCA"/>
+  <path d="M138 38H148V103L215 198Q226 214 217 224Q212 230 201 230H190Q211 222 201 203L138 106Z" fill="#7E9AA9" stroke="none"/>
+  <path d="M77 155Q128 147 179 155L207 198Q219 214 207 222Q204 224 198 224H58Q52 224 49 222Q37 214 49 198Z" fill="#427C98"/>
+  <path d="M175 158L205 199Q215 213 205 219Q202 221 196 221H60Q54 221 51 218Q101 220 147 216Q177 214 184 204Z" fill="#315E76" stroke="none"/>
+  <ellipse cx="128" cy="155" rx="51" ry="7" fill="#729EAE" stroke-width="2"/>
+  <g fill="#ACBFCA" stroke-width="2">
+    <circle cx="111" cy="180" r="8"/>
+    <circle cx="150" cy="197" r="11"/>
+    <circle cx="88" cy="207" r="6"/>
+  </g>
+  <path d="M114 48V104L55 187" fill="none" stroke="#FFF4C6" stroke-width="4"/>
+  <path d="M54 228H201" fill="none" stroke="#E4C59B" stroke-width="2"/>
+  <path d="M98 27H158V35Q128 45 98 35Z" fill="#EABF4F"/>
+  <ellipse cx="128" cy="27" rx="30" ry="9" fill="#F0D187"/>
+  <ellipse cx="128" cy="27" rx="20" ry="4" fill="#427C98" stroke-width="2"/>
+</g>
+</svg>

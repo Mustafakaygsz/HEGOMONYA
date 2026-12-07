@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+<title>Seviye — eski referanslarla uyumlu altın sürüm</title>
+<desc>Hegemonya material icon. Transparent canvas; atlas-free solid vector colors.</desc>
+<path d="M128 231Q22 205 43 108" fill="none" stroke="#9C742F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M80 215Q57 212 63 193Q77 195 80 215Z" fill="#EABF4F" stroke="#182735" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M72 201Q49 198 55 179Q69 181 72 201Z" fill="#EABF4F" stroke="#182735" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M64 187Q41 184 47 165Q61 167 64 187Z" fill="#EABF4F" stroke="#182735" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M56 173Q33 170 39 151Q53 153 56 173Z" fill="#EABF4F" stroke="#182735" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M48 159Q25 156 31 137Q45 139 48 159Z" fill="#EABF4F" stroke="#182735" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M40 145Q17 142 23 123Q37 125 40 145Z" fill="#EABF4F" stroke="#182735" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M128 231Q234 205 213 108" fill="none" stroke="#9C742F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M176 215Q199 212 193 193Q179 195 176 215Z" fill="#EABF4F" stroke="#182735" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M184 201Q207 198 201 179Q187 181 184 201Z" fill="#EABF4F" stroke="#182735" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M192 187Q215 184 209 165Q195 167 192 187Z" fill="#EABF4F" stroke="#182735" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M200 173Q223 170 217 151Q203 153 200 173Z" fill="#EABF4F" stroke="#182735" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M208 159Q231 156 225 137Q211 139 208 159Z" fill="#EABF4F" stroke="#182735" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M216 145Q239 142 233 123Q219 125 216 145Z" fill="#EABF4F" stroke="#182735" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<polygon points="128.00,25.00 157.98,91.74 230.71,99.63 176.50,148.76 191.48,220.37 128.00,184.00 64.52,220.37 79.50,148.76 25.29,99.63 98.02,91.74" fill="#805020" stroke="#182735" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="128.00,20.00 157.98,86.74 230.71,94.63 176.50,143.76 191.48,215.37 128.00,179.00 64.52,215.37 79.50,143.76 25.29,94.63 98.02,86.74" fill="#EABF4F" stroke="#182735" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="128.00,37.00 153.27,93.21 214.55,99.88 168.90,141.29 181.49,201.62 128.00,171.00 74.51,201.62 87.10,141.29 41.45,99.88 102.73,93.21" fill="#EABF4F" stroke="#F5DDA5" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="128.00,37.00 153.27,93.21 128.00,129.00" fill="#FFE999" stroke="none" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="153.27,93.21 214.55,99.88 128.00,129.00" fill="#A96C22" stroke="none" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="214.55,99.88 168.90,141.29 128.00,129.00" fill="#FFE999" stroke="none" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="168.90,141.29 181.49,201.62 128.00,129.00" fill="#A96C22" stroke="none" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="181.49,201.62 128.00,171.00 128.00,129.00" fill="#FFE999" stroke="none" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="128.00,171.00 74.51,201.62 128.00,129.00" fill="#A96C22" stroke="none" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="74.51,201.62 87.10,141.29 128.00,129.00" fill="#FFE999" stroke="none" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="87.10,141.29 41.45,99.88 128.00,129.00" fill="#A96C22" stroke="none" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="41.45,99.88 102.73,93.21 128.00,129.00" fill="#FFE999" stroke="none" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="102.73,93.21 128.00,37.00 128.00,129.00" fill="#A96C22" stroke="none" stroke-width="3" stroke-linejoin="round"/>
+<ellipse cx="128" cy="129" rx="20" ry="20" fill="#805020" stroke="#FFE995" stroke-width="2"/>
+<polygon points="128,113 139.2,129 128,145 116.8,129" fill="#BB4850" stroke="#374C61" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="128,113 128,129 116.8,129" fill="#F0FDF3" stroke="none" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="128,129 139.2,129 128,145" fill="#8E3049" stroke="none" stroke-width="3" stroke-linejoin="round"/>
+<ellipse cx="128.0" cy="92.0" rx="3" ry="3" fill="#FFEAB0" stroke="#875D22" stroke-width="1"/>
+<ellipse cx="163.18909110292068" cy="117.56637120812695" rx="3" ry="3" fill="#FFEAB0" stroke="#875D22" stroke-width="1"/>
+<ellipse cx="149.74805433482152" cy="158.93362879187305" rx="3" ry="3" fill="#FFEAB0" stroke="#875D22" stroke-width="1"/>
+<ellipse cx="106.2519456651785" cy="158.93362879187305" rx="3" ry="3" fill="#FFEAB0" stroke="#875D22" stroke-width="1"/>
+<ellipse cx="92.81090889707932" cy="117.56637120812695" rx="3" ry="3" fill="#FFEAB0" stroke="#875D22" stroke-width="1"/>
+<path d="M116 53Q123 52 123 46Q124 53 130 53Q123 54 123 60Q122 53 116 53Z" fill="#FFF4C6" stroke="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+</svg>

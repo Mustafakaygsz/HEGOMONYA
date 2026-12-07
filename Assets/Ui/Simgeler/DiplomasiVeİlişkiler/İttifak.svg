@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+<title>İttifak — iki sancak ve birbirine bağlı metal halkalar</title>
+<desc>Hegemonya material icon. Transparent canvas; atlas-free solid vector colors.</desc>
+<path d="M53 226L88 38M158 226L189 42" fill="none" stroke="#182735" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M53 226L88 38M158 226L189 42" fill="none" stroke="#EABF4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M90 47Q122 68 150 49L138 135Q112 151 76 128Z" fill="#BB4850" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M186 52Q211 66 237 50L222 135Q198 148 171 130Z" fill="#427C98" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M95 56Q120 75 143 59M189 62Q211 74 230 60" fill="none" stroke="#F0D19C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M87 108Q109 124 141 111M179 110Q196 124 227 111" fill="none" stroke="#EABF4F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="120" cy="87" rx="8" ry="8" fill="#EABF4F" stroke="#182735" stroke-width="2"/>
+<polygon points="205,78 211.3,87 205,96 198.7,87" fill="#C6FAF2" stroke="#374C61" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="205,78 205,87 198.7,87" fill="#F0FDF3" stroke="none" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="205,87 211.3,87 205,96" fill="#6D9FB8" stroke="none" stroke-width="3" stroke-linejoin="round"/>
+<path d="M64 171Q81 156 96 171L121 189Q132 204 115 216Q106 222 95 214L75 201" fill="none" stroke="#182735" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M64 171Q81 156 96 171L121 189Q132 204 115 216Q106 222 95 214L75 201" fill="none" stroke="#EABF4F" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M103 182Q110 164 125 168L150 184Q168 195 155 209Q146 219 133 211L110 197" fill="none" stroke="#182735" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M103 182Q110 164 125 168L150 184Q168 195 155 209Q146 219 133 211L110 197" fill="none" stroke="#ACBFCA" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+</svg>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+  <title>Müzakere Puanı — Uzlaşma Mührü</title>
+  <desc>An original burgundy wax seal with a bold five-leaf gold olive sprig. Formal agreement and peaceful negotiation, expressed with solid vector fills and a transparent canvas.</desc>
+  <!-- A soft, irregular wax silhouette rather than a medal or a star. -->
+  <path d="M129 18C148 16 158 30 176 31C198 31 204 46 208 65C213 80 234 87 234 107C234 123 225 130 231 148C239 170 223 182 209 190C197 199 201 218 181 226C164 232 152 221 136 230C119 241 103 235 91 226C78 217 59 227 46 211C33 196 40 184 30 171C17 155 21 140 27 125C31 111 18 98 27 80C36 62 53 66 61 50C72 29 87 33 103 29C113 26 116 19 129 18Z" fill="#8E3B49" stroke="#182735" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M33 106C37 90 29 83 46 76C65 71 68 58 78 49C90 41 103 45 116 36C133 25 145 42 162 43C177 45 188 41 195 58C203 81 222 85 222 105C198 75 174 58 134 56C85 54 55 76 33 106Z" fill="#D76B68"/>
+  <path d="M37 158C60 196 87 213 127 212C173 213 201 193 223 166C216 184 194 189 191 205C187 220 169 212 157 215C135 216 130 234 109 220C93 208 73 221 59 207C47 195 51 180 37 158Z" fill="#722E43"/>
+  <!-- Recessed stamp bed, with one broad edge highlight. -->
+  <circle cx="128" cy="126" r="82" fill="#722E43" stroke="#182735" stroke-width="5"/>
+  <circle cx="128" cy="123" r="74" fill="#BB4850"/>
+  <path d="M63 99C72 72 99 55 127 55C145 55 161 60 174 71" fill="none" stroke="#EF9678" stroke-width="4" stroke-linecap="round"/>
+  <!-- Five large leaves; no veins, lettering, ribbon or micro-ornaments. -->
+  <g transform="rotate(24 128 124)">
+    <path d="M128 182V85" fill="none" stroke="#722E43" stroke-width="14" stroke-linecap="round"/>
+    <path d="M128 182V85" fill="none" stroke="#EABF4F" stroke-width="8" stroke-linecap="round"/>
+    <g fill="#EABF4F" stroke="#722E43" stroke-width="3" stroke-linejoin="round">
+      <path d="M126 158C102 160 83 145 78 121C105 120 124 135 126 158Z"/>
+      <path d="M130 158C155 160 174 145 179 121C152 120 133 135 130 158Z"/>
+      <path d="M126 119C104 119 88 103 86 80C110 82 126 96 126 119Z"/>
+      <path d="M130 119C152 119 168 103 170 80C146 82 130 96 130 119Z"/>
+      <path d="M128 91C111 79 112 59 128 43C144 59 145 79 128 91Z"/>
+    </g>
+    <path d="M128 48C116 61 116 74 128 84Z" fill="#FFF0A4"/>
+    <path d="M90 85C109 90 119 100 122 114C108 107 98 97 90 85Z" fill="#FFF0A4"/>
+    <path d="M83 126C104 129 116 141 121 153C104 147 92 138 83 126Z" fill="#FFF0A4"/>
+  </g>
+</svg>

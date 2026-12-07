@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="112" viewBox="0 0 400 112">
+  <!-- Açık lacivert tur bitir: üst kenar uzun, alt kenar kısa; dik kenar sağda, alt kenar açıktır. -->
+  <path d="M84 112L0 4H400V112Z" fill="#263B56"/>
+  <path d="M84 110L2 4H398V110" fill="none" stroke="#C89C54" stroke-width="3" stroke-linejoin="miter"/>
+</svg>

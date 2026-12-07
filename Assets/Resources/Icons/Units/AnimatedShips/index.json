@@ -1,0 +1,197 @@
+{
+  "frameSize": 256,
+  "stride": 260,
+  "padding": 2,
+  "columns": 7,
+  "rowsPerPage": 7,
+  "pivotX": 0.5,
+  "pivotY": 0.25,
+  "clips": [
+    {
+      "tier": 1,
+      "motion": 0,
+      "frameCount": 24,
+      "fps": 12,
+      "loop": true,
+      "width": 1820,
+      "height": 1820,
+      "sheet": "Gemi1_Idle",
+      "pages": [
+        "Gemi1_Idle",
+        "Gemi1_Idle_p1",
+        "Gemi1_Idle_p2",
+        "Gemi1_Idle_p3"
+      ]
+    },
+    {
+      "tier": 1,
+      "motion": 1,
+      "frameCount": 16,
+      "fps": 12,
+      "loop": true,
+      "width": 1820,
+      "height": 1820,
+      "sheet": "Gemi1_Sail",
+      "pages": [
+        "Gemi1_Sail",
+        "Gemi1_Sail_p1",
+        "Gemi1_Sail_p2"
+      ]
+    },
+    {
+      "tier": 1,
+      "motion": 2,
+      "frameCount": 20,
+      "fps": 12,
+      "loop": false,
+      "width": 1820,
+      "height": 1820,
+      "sheet": "Gemi1_Attack",
+      "pages": [
+        "Gemi1_Attack",
+        "Gemi1_Attack_p1",
+        "Gemi1_Attack_p2",
+        "Gemi1_Attack_p3"
+      ]
+    },
+    {
+      "tier": 1,
+      "motion": 3,
+      "frameCount": 16,
+      "fps": 12,
+      "loop": false,
+      "width": 1820,
+      "height": 1820,
+      "sheet": "Gemi1_Defend",
+      "pages": [
+        "Gemi1_Defend",
+        "Gemi1_Defend_p1",
+        "Gemi1_Defend_p2"
+      ]
+    },
+    {
+      "tier": 2,
+      "motion": 0,
+      "frameCount": 24,
+      "fps": 12,
+      "loop": true,
+      "width": 1820,
+      "height": 1820,
+      "sheet": "Gemi2_Idle",
+      "pages": [
+        "Gemi2_Idle",
+        "Gemi2_Idle_p1",
+        "Gemi2_Idle_p2",
+        "Gemi2_Idle_p3"
+      ]
+    },
+    {
+      "tier": 2,
+      "motion": 1,
+      "frameCount": 16,
+      "fps": 12,
+      "loop": true,
+      "width": 1820,
+      "height": 1820,
+      "sheet": "Gemi2_Sail",
+      "pages": [
+        "Gemi2_Sail",
+        "Gemi2_Sail_p1",
+        "Gemi2_Sail_p2"
+      ]
+    },
+    {
+      "tier": 2,
+      "motion": 2,
+      "frameCount": 20,
+      "fps": 12,
+      "loop": false,
+      "width": 1820,
+      "height": 1820,
+      "sheet": "Gemi2_Attack",
+      "pages": [
+        "Gemi2_Attack",
+        "Gemi2_Attack_p1",
+        "Gemi2_Attack_p2",
+        "Gemi2_Attack_p3"
+      ]
+    },
+    {
+      "tier": 2,
+      "motion": 3,
+      "frameCount": 16,
+      "fps": 12,
+      "loop": false,
+      "width": 1820,
+      "height": 1820,
+      "sheet": "Gemi2_Defend",
+      "pages": [
+        "Gemi2_Defend",
+        "Gemi2_Defend_p1",
+        "Gemi2_Defend_p2"
+      ]
+    },
+    {
+      "tier": 3,
+      "motion": 0,
+      "frameCount": 24,
+      "fps": 12,
+      "loop": true,
+      "width": 1820,
+      "height": 1820,
+      "sheet": "Gemi3_Idle",
+      "pages": [
+        "Gemi3_Idle",
+        "Gemi3_Idle_p1",
+        "Gemi3_Idle_p2",
+        "Gemi3_Idle_p3"
+      ]
+    },
+    {
+      "tier": 3,
+      "motion": 1,
+      "frameCount": 16,
+      "fps": 12,
+      "loop": true,
+      "width": 1820,
+      "height": 1820,
+      "sheet": "Gemi3_Sail",
+      "pages": [
+        "Gemi3_Sail",
+        "Gemi3_Sail_p1",
+        "Gemi3_Sail_p2"
+      ]
+    },
+    {
+      "tier": 3,
+      "motion": 2,
+      "frameCount": 20,
+      "fps": 12,
+      "loop": false,
+      "width": 1820,
+      "height": 1820,
+      "sheet": "Gemi3_Attack",
+      "pages": [
+        "Gemi3_Attack",
+        "Gemi3_Attack_p1",
+        "Gemi3_Attack_p2",
+        "Gemi3_Attack_p3"
+      ]
+    },
+    {
+      "tier": 3,
+      "motion": 3,
+      "frameCount": 16,
+      "fps": 12,
+      "loop": false,
+      "width": 1820,
+      "height": 1820,
+      "sheet": "Gemi3_Defend",
+      "pages": [
+        "Gemi3_Defend",
+        "Gemi3_Defend_p1",
+        "Gemi3_Defend_p2"
+      ]
+    }
+  ]
+}

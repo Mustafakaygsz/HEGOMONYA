@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+<title>Ordu kampı — kırmızı bez, keten ve kamp ateşi</title>
+<desc>Hegemonya material icon. Transparent canvas; atlas-free solid vector colors.</desc>
+<path d="M36 214L58 130L127 69L201 130L223 214Z" fill="#E1D2AA" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M58 133L76 137L66 215H38ZM179 138L201 133L222 214H197Z" fill="#BB4850" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M92 142L165 142L184 218H73Z" fill="#422D27" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M94 141L128 150L75 216ZM161 141L128 150L183 216Z" fill="#BB4850" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M128 59Q94 104 30 124Q62 153 128 151Q197 152 229 124Q166 102 128 59Z" fill="#BB4850" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M128 60Q111 110 77 141L106 149L128 77L151 149L180 140Q146 111 128 60Z" fill="#E1D2AA" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M34 126Q126 159 224 126" fill="none" stroke="#EABF4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M57 141L21 221M201 143L237 221" fill="none" stroke="#BEAB83" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M20 216V229M237 216V229" fill="none" stroke="#A36639" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="translate(128 65) scale(0.8)">
+<path d="M0 0V-42" fill="none" stroke="#A36639" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M1 -42Q17 -48 31 -38L29 -17Q16 -27 1 -21Z" fill="#BB4850" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 -40Q17 -42 25 -37" fill="none" stroke="#ECD3AC" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<path d="M91 177L81 203M168 179L176 203" fill="none" stroke="#E7C7A0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M111 217L128 202L144 217" fill="none" stroke="#9B7349" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M116 213Q111 200 126 191Q121 204 133 199Q144 216 130 220Z" fill="#F4AE40" stroke="#182735" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+</svg>

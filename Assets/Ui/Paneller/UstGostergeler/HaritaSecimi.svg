@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="224" height="332" viewBox="0 0 224 332">
+<title>Colony Era - HaritaSecimi</title>
+  <path d="M10 2H214L222 10V322L214 330H10L2 322V10Z" fill="#142233" stroke="#6C6758" stroke-width="1.5"/>
+  <path d="M12 7H212L217 12V320L212 325H12L7 320V12Z" fill="#1B2D40" stroke="#334951" stroke-width="0.8"/>
+  <path d="M2 24V10L10 2H31M193 2H214L222 10V24M2 308V322L10 330H31M193 330H214L222 322V308" stroke="#C89C54" stroke-width="1.6" fill="none"/>
+  <path d="M13 8H211" stroke="#D8C68F" stroke-opacity="0.17" fill="none" stroke-width="0.8"/>
+  <circle cx="10" cy="11" r="1.2" fill="#D8C68F"/><circle cx="214" cy="321" r="1.2" fill="#A58950"/>
+</svg>

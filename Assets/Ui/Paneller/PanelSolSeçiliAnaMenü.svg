@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="620" viewBox="0 0 420 620">
+  <title>Sol Panel — Ana Menü</title>
+  <desc>PanelSolSeçili kopyası. Ana menünün lacivert düğmeleriyle uyumlu ince, mat çelik mavisi kenarlık ve hafif yuvarlatılmış köşeler.</desc>
+  <rect x="2" y="2" width="416" height="616" rx="12" fill="#111927" stroke="#526980" stroke-width="2"/>
+  <rect x="14" y="14" width="392" height="592" rx="7" fill="#162235"/>
+</svg>

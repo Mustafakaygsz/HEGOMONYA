@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="84" viewBox="0 0 320 84">
+  <title>Hegemonya — üst hazine ve gelir yuvası</title>
+  <desc>Empty top-edge panel. Safe content area x18 y14 width262 height48. Curved lower-right return; attach the straight left side beside the flag frame.</desc>
+  <path d="M1 1H319L307 53C303 72 295 83 274 83H1Z" fill="#111927"/>
+  <path d="M7 7H311L301 52C297 69 290 76 272 76H7Z" fill="#162235"/>
+  <path d="M1 1H319L307 53C303 72 295 83 274 83H1" fill="none" stroke="#9F814E" stroke-width="2"/>
+  <path d="M1 1V83" fill="none" stroke="#34455A" stroke-width="2"/>
+  <path d="M9 9H308M9 75H272C289 75 296 68 300 51L306 23" fill="none" stroke="#405872" stroke-width="1"/>
+  <path d="M18 5H278" fill="none" stroke="#52647A" stroke-width="1"/>
+  <path d="M252 79H274C292 79 299 69 303 54" fill="none" stroke="#C89C54" stroke-width="1"/>
+</svg>

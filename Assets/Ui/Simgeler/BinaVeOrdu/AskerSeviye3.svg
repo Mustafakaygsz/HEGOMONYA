@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+<title>Kılıç, kalkan ve miğferli asker — seviye 3</title>
+<desc>Hegemonya infantry tier 3. Transparent canvas; solid vector colors matching the ship icons.</desc>
+<path d="M110 165L106 218H126L134 175L144 218H165L156 164Z" fill="#63758A" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M107 203L105 221L96 228V236H128V205Z" fill="#422D27" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M144 205L146 236H177V228L166 220L164 203Z" fill="#422D27" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M109 218H123M149 218H162" fill="none" stroke="#A36639" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M110 84Q93 82 85 102L74 128L61 125L54 140L83 150Q90 151 95 138L111 115Z" fill="#E1D2AA" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M159 84Q177 84 181 103L190 136L175 143L160 115Z" fill="#E1D2AA" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M177 130L190 130L194 151Q192 162 182 160L175 152Z" fill="#CA9068" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M114 79L101 91L107 132L98 174L127 183L135 172L143 183L171 174L161 132L169 92L154 79Z" fill="#427C98" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M134 90V165L127 178L108 172L116 133L111 98Z" fill="#344C5B" stroke="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M122 73V86L134 98L147 86V73Z" fill="#CA9068" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M114 83L124 103L134 98L145 103L156 83" fill="none" stroke="#C89C54" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M113 94L125 104H144L156 94L161 128L149 142H119L108 128Z" fill="#63758A" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M134 105V137H149L158 127L154 102L143 108Z" fill="#344C5B" stroke="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M115 111L119 129H128" fill="none" stroke="#ACD7D7" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M104 88L117 94L111 112L94 107L97 94Z" fill="#63758A" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M157 89L170 93L177 108L161 113L152 96Z" fill="#63758A" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M98 106L110 109M162 109L172 106" fill="none" stroke="#C89C54" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M106 133H163V145H105Z" fill="#422D27" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M127 132H143V147H127Z" fill="#C89C54" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M132 137H138V142H132Z" fill="#422D27" stroke="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M116 152L111 169M153 153L158 169" fill="none" stroke="#C89C54" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M115 47Q114 30 134 29Q155 30 156 49L153 68Q146 82 134 84Q121 80 115 67Z" fill="#E1B78D" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M140 47L154 44L152 66Q147 78 135 81L135 70L143 64Z" fill="#CA9068" stroke="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M113 32Q121 13 138 16Q154 16 164 30L153 39L139 30L122 43Z" fill="#BB4850" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M119 31Q133 20 150 28" fill="none" stroke="#EF9678" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M110 53V43Q111 26 133 26Q156 26 159 44V56L151 62L153 78L141 85L136 65H130L125 85L112 78L116 60Z" fill="#63758A" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M134 29Q149 29 154 44V51H137Z" fill="#344C5B" stroke="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M112 49H157V56H139L136 72H130L128 56H112Z" fill="#C89C54" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M116 59L126 61M142 61L152 59" fill="none" stroke="#182735" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M122 34L119 43" fill="none" stroke="#ACD7D7" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M51 116L42 46L51 20L60 46L57 116Z" fill="#ACD7D7" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M51 24L57 47L54 113H51Z" fill="#63758A" stroke="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M38 115L51 118L66 114L69 123L53 127L36 124Z" fill="#C89C54" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M47 126H57V153H47Z" fill="#422D27" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M47 153H58L59 161L51 165L44 161Z" fill="#C89C54" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M61 129L52 127L47 131V143L54 148L64 143Z" fill="#E1B78D" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M51 135H59M51 140H58" fill="none" stroke="#A36639" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M174 106L214 116L211 151Q207 179 174 203Q143 180 138 152L135 116Z" fill="#C89C54" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M174 115L205 123L202 150Q198 172 174 192Q150 172 147 150L144 123Z" fill="#427C98" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M174 116V190Q198 172 202 150L205 123Z" fill="#344C5B" stroke="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M174 126V176M154 149H193" fill="none" stroke="#C89C54" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M174 138L184 149L174 161L164 149Z" fill="#E1D2AA" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M150 127L149 142" fill="none" stroke="#ACD7D7" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

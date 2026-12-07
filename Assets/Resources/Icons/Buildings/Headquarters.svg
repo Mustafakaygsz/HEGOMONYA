@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+<title>Ordugâh — mavi komuta çadırı ve arma</title>
+<desc>Hegemonya material icon. Transparent canvas; atlas-free solid vector colors.</desc>
+<path d="M36 214L58 130L127 69L201 130L223 214Z" fill="#E1D2AA" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M58 133L76 137L66 215H38ZM179 138L201 133L222 214H197Z" fill="#427C98" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M92 142L165 142L184 218H73Z" fill="#422D27" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M94 141L128 150L75 216ZM161 141L128 150L183 216Z" fill="#427C98" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M128 59Q94 104 30 124Q62 153 128 151Q197 152 229 124Q166 102 128 59Z" fill="#427C98" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M128 60Q111 110 77 141L106 149L128 77L151 149L180 140Q146 111 128 60Z" fill="#E1D2AA" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M34 126Q126 159 224 126" fill="none" stroke="#EABF4F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M57 141L21 221M201 143L237 221" fill="none" stroke="#BEAB83" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M20 216V229M237 216V229" fill="none" stroke="#A36639" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="translate(128 65) scale(0.8)">
+<path d="M0 0V-42" fill="none" stroke="#A36639" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M1 -42Q17 -48 31 -38L29 -17Q16 -27 1 -21Z" fill="#427C98" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 -40Q17 -42 25 -37" fill="none" stroke="#ECD3AC" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<path d="M91 177L81 203M168 179L176 203" fill="none" stroke="#E7C7A0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="translate(95 113) scale(.26)">
+<path d="M40 99L59 188Q128 217 197 188L216 99L175 139L154 75L128 139L102 75L81 139Z" fill="#EABF4F" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M40 99L61 163L82 163L102 75L81 139ZM154 75L173 164L193 164L216 99L175 139Z" fill="#805020" stroke="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M60 169Q128 195 196 169L197 190Q128 216 59 190Z" fill="#EABF4F" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M64 174Q128 198 192 174" fill="none" stroke="#FFF0A2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<polygon points="128,169 137.1,182 128,195 118.9,182" fill="#BB4850" stroke="#374C61" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="128,169 128,182 118.9,182" fill="#F0FDF3" stroke="none" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="128,182 137.1,182 128,195" fill="#8E3049" stroke="none" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="86,171 92.3,180 86,189 79.7,180" fill="#C6FAF2" stroke="#374C61" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="86,171 86,180 79.7,180" fill="#F0FDF3" stroke="none" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="86,180 92.3,180 86,189" fill="#6D9FB8" stroke="none" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="170,171 176.3,180 170,189 163.7,180" fill="#C6FAF2" stroke="#374C61" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="170,171 170,180 163.7,180" fill="#F0FDF3" stroke="none" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="170,180 176.3,180 170,189" fill="#6D9FB8" stroke="none" stroke-width="3" stroke-linejoin="round"/>
+<ellipse cx="65" cy="185" rx="2.5" ry="2.5" fill="#EAD79D" stroke="#715736" stroke-width="1"/>
+<ellipse cx="191" cy="185" rx="2.5" ry="2.5" fill="#EAD79D" stroke="#715736" stroke-width="1"/>
+<ellipse cx="105" cy="191" rx="2.5" ry="2.5" fill="#EAD79D" stroke="#715736" stroke-width="1"/>
+<ellipse cx="151" cy="191" rx="2.5" ry="2.5" fill="#EAD79D" stroke="#715736" stroke-width="1"/>
+<ellipse cx="40" cy="96" rx="6" ry="6" fill="#EABF4F" stroke="#182735" stroke-width="2"/>
+<ellipse cx="102" cy="72" rx="6" ry="6" fill="#EABF4F" stroke="#182735" stroke-width="2"/>
+<ellipse cx="154" cy="72" rx="6" ry="6" fill="#EABF4F" stroke="#182735" stroke-width="2"/>
+<ellipse cx="216" cy="96" rx="6" ry="6" fill="#EABF4F" stroke="#182735" stroke-width="2"/>
+<path d="M106 128Q113 127 113 121Q114 128 120 128Q113 129 113 135Q112 128 106 128Z" fill="#FFF4C6" stroke="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="translate(12 140) scale(.31)">
+<path d="M41 51Q128 69 215 51L203 146Q190 198 128 229Q65 198 53 146Z" fill="#ACBFCA" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M53 64Q128 80 202 64L192 144Q179 190 128 215Q76 190 65 144Z" fill="#427C98" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M128 72V215Q76 190 65 144L60 112H197L192 144H128V72Z" fill="#E1D2AA" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M53 64Q128 80 202 64" fill="none" stroke="#F4F0CE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="48" cy="59" rx="2.5" ry="2.5" fill="#E7E9D5" stroke="#715736" stroke-width="1"/>
+<ellipse cx="208" cy="59" rx="2.5" ry="2.5" fill="#E7E9D5" stroke="#715736" stroke-width="1"/>
+<ellipse cx="57" cy="120" rx="2.5" ry="2.5" fill="#E7E9D5" stroke="#715736" stroke-width="1"/>
+<ellipse cx="199" cy="120" rx="2.5" ry="2.5" fill="#E7E9D5" stroke="#715736" stroke-width="1"/>
+<ellipse cx="128" cy="221" rx="2.5" ry="2.5" fill="#E7E9D5" stroke="#715736" stroke-width="1"/>
+<path d="M154 163L168 151M148 161L158 151" fill="none" stroke="#AEC7CB" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="translate(166 140) scale(.31)">
+<path d="M41 51Q128 69 215 51L203 146Q190 198 128 229Q65 198 53 146Z" fill="#ACBFCA" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M53 64Q128 80 202 64L192 144Q179 190 128 215Q76 190 65 144Z" fill="#427C98" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M128 72V215Q76 190 65 144L60 112H197L192 144H128V72Z" fill="#E1D2AA" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M53 64Q128 80 202 64" fill="none" stroke="#F4F0CE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="48" cy="59" rx="2.5" ry="2.5" fill="#E7E9D5" stroke="#715736" stroke-width="1"/>
+<ellipse cx="208" cy="59" rx="2.5" ry="2.5" fill="#E7E9D5" stroke="#715736" stroke-width="1"/>
+<ellipse cx="57" cy="120" rx="2.5" ry="2.5" fill="#E7E9D5" stroke="#715736" stroke-width="1"/>
+<ellipse cx="199" cy="120" rx="2.5" ry="2.5" fill="#E7E9D5" stroke="#715736" stroke-width="1"/>
+<ellipse cx="128" cy="221" rx="2.5" ry="2.5" fill="#E7E9D5" stroke="#715736" stroke-width="1"/>
+<path d="M154 163L168 151M148 161L158 151" fill="none" stroke="#AEC7CB" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+</svg>

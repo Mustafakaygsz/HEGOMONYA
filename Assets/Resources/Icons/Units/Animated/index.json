@@ -1,0 +1,185 @@
+{
+  "frameSize": 256,
+  "stride": 260,
+  "padding": 2,
+  "columns": 7,
+  "rowsPerPage": 7,
+  "pivotX": 0.5,
+  "pivotY": 0.16976520419120789,
+  "clips": [
+    {
+      "tier": 1,
+      "motion": 0,
+      "frameCount": 24,
+      "fps": 12,
+      "loop": true,
+      "width": 1820,
+      "height": 1820,
+      "sheet": "Seviye1_Idle",
+      "pages": [
+        "Seviye1_Idle",
+        "Seviye1_Idle_p1",
+        "Seviye1_Idle_p2",
+        "Seviye1_Idle_p3"
+      ]
+    },
+    {
+      "tier": 1,
+      "motion": 1,
+      "frameCount": 12,
+      "fps": 12,
+      "loop": true,
+      "width": 1820,
+      "height": 1820,
+      "sheet": "Seviye1_Walk",
+      "pages": [
+        "Seviye1_Walk",
+        "Seviye1_Walk_p1"
+      ]
+    },
+    {
+      "tier": 1,
+      "motion": 2,
+      "frameCount": 12,
+      "fps": 12,
+      "loop": false,
+      "width": 1820,
+      "height": 1820,
+      "sheet": "Seviye1_Attack",
+      "pages": [
+        "Seviye1_Attack",
+        "Seviye1_Attack_p1"
+      ]
+    },
+    {
+      "tier": 1,
+      "motion": 3,
+      "frameCount": 12,
+      "fps": 12,
+      "loop": false,
+      "width": 1820,
+      "height": 1820,
+      "sheet": "Seviye1_Defend",
+      "pages": [
+        "Seviye1_Defend",
+        "Seviye1_Defend_p1"
+      ]
+    },
+    {
+      "tier": 2,
+      "motion": 0,
+      "frameCount": 24,
+      "fps": 12,
+      "loop": true,
+      "width": 1820,
+      "height": 1820,
+      "sheet": "Seviye2_Idle",
+      "pages": [
+        "Seviye2_Idle",
+        "Seviye2_Idle_p1",
+        "Seviye2_Idle_p2",
+        "Seviye2_Idle_p3"
+      ]
+    },
+    {
+      "tier": 2,
+      "motion": 1,
+      "frameCount": 12,
+      "fps": 12,
+      "loop": true,
+      "width": 1820,
+      "height": 1820,
+      "sheet": "Seviye2_Walk",
+      "pages": [
+        "Seviye2_Walk",
+        "Seviye2_Walk_p1"
+      ]
+    },
+    {
+      "tier": 2,
+      "motion": 2,
+      "frameCount": 12,
+      "fps": 12,
+      "loop": false,
+      "width": 1820,
+      "height": 1820,
+      "sheet": "Seviye2_Attack",
+      "pages": [
+        "Seviye2_Attack",
+        "Seviye2_Attack_p1"
+      ]
+    },
+    {
+      "tier": 2,
+      "motion": 3,
+      "frameCount": 12,
+      "fps": 12,
+      "loop": false,
+      "width": 1820,
+      "height": 1820,
+      "sheet": "Seviye2_Defend",
+      "pages": [
+        "Seviye2_Defend",
+        "Seviye2_Defend_p1"
+      ]
+    },
+    {
+      "tier": 3,
+      "motion": 0,
+      "frameCount": 24,
+      "fps": 12,
+      "loop": true,
+      "width": 1820,
+      "height": 1820,
+      "sheet": "Seviye3_Idle",
+      "pages": [
+        "Seviye3_Idle",
+        "Seviye3_Idle_p1",
+        "Seviye3_Idle_p2",
+        "Seviye3_Idle_p3"
+      ]
+    },
+    {
+      "tier": 3,
+      "motion": 1,
+      "frameCount": 12,
+      "fps": 12,
+      "loop": true,
+      "width": 1820,
+      "height": 1820,
+      "sheet": "Seviye3_Walk",
+      "pages": [
+        "Seviye3_Walk",
+        "Seviye3_Walk_p1"
+      ]
+    },
+    {
+      "tier": 3,
+      "motion": 2,
+      "frameCount": 12,
+      "fps": 12,
+      "loop": false,
+      "width": 1820,
+      "height": 1820,
+      "sheet": "Seviye3_Attack",
+      "pages": [
+        "Seviye3_Attack",
+        "Seviye3_Attack_p1"
+      ]
+    },
+    {
+      "tier": 3,
+      "motion": 3,
+      "frameCount": 12,
+      "fps": 12,
+      "loop": false,
+      "width": 1820,
+      "height": 1820,
+      "sheet": "Seviye3_Defend",
+      "pages": [
+        "Seviye3_Defend",
+        "Seviye3_Defend_p1"
+      ]
+    }
+  ]
+}

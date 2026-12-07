@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="192" viewBox="0 0 432 192">
+  <title>Hegemonya — sağ üst kamera ve minimap çerçevesi</title>
+  <desc>Transparent 384 by 144 opening at x24 y14 (8:3). Opaque outer frame reaches every canvas edge. No camera image, viewport marker or controls are baked in.</desc>
+  <path d="M0 0H432V192H0ZM24 14V158H408V14Z" fill="#111927" fill-rule="nonzero"/>
+  <path d="M6 6H426V186H62C38 186 25 179 20 161L7 105V15H17V162H414V6Z" fill="#1C2B40"/>
+  <path d="M1 1H431V191H1Z" fill="none" stroke="#34455A" stroke-width="2"/>
+  <path d="M1 1V191H431" fill="none" stroke="#9F814E" stroke-width="2"/>
+  <path d="M20 10H412V162H20Z" fill="none" stroke="#405872" stroke-width="2"/>
+  <path d="M22.5 12.5H409.5V159.5H22.5Z" fill="none" stroke="#7B8D9B" stroke-width="1"/>
+  <path d="M31 6H398M418 22V148" fill="none" stroke="#526981" stroke-width="1"/>
+  <path d="M29 171C36 180 45 182 65 182H419" fill="none" stroke="#405872" stroke-width="1"/>
+  <path d="M24 170C30 182 42 186 64 186H106" fill="none" stroke="#C89C54" stroke-width="1.5"/>
+</svg>

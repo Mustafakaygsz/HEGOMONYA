@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+  <title>Hareket Puanı — Mavi Hareket Enerjisi</title>
+  <desc>Kalan hareket hakkını temsil eden sade mavi enerji kıvılcımı. Miktar ikondan bağımsız gösterilir. Hegomonya çelik ve buz mavisi paleti, lacivert kontur, saydam arka plan.</desc>
+  <path d="M126 26H182L153 96H204L81 230L101 145H52Z" fill="#6D9FB8" stroke="#182735" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M130 34H170L142 104H185L109 137H65Z" fill="#C6FAF2"/>
+  <path d="M106 150L178 122L89 216Z" fill="#427C98"/>
+</svg>

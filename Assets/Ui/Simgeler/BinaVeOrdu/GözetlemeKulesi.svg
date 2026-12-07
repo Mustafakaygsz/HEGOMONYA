@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+<title>Gözetleme kulesi — örme taş ve sancak</title>
+<desc>Hegemonya material icon. Transparent canvas; atlas-free solid vector colors.</desc>
+<polygon points="58,227 77,181 85,89 171,89 179,181 198,227" fill="#B2B4A6" stroke="#182735" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="151,93 171,89 179,181 198,227 165,227" fill="#4F6268" stroke="#182735" stroke-width="3" stroke-linejoin="round"/>
+<path d="M81 121H171M110 100V121M144 121V140" fill="none" stroke="#7B8782" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M81 147H171M110 126V147M144 147V166" fill="none" stroke="#7B8782" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M81 174H171M110 153V174M144 174V193" fill="none" stroke="#7B8782" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M81 201H171M110 180V201M144 201V220" fill="none" stroke="#7B8782" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M72 96V51H91V69H113V51H137V69H160V51H182V96L168 111H88Z" fill="#B2B4A6" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M76 78H178M89 101H166" fill="none" stroke="#F3E9C9" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M116 151V123Q126.0 112 136 123V151Z" fill="#182735" stroke="#D7D4B9" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M117 225V186Q128.0 175 139 186V225Z" fill="#182735" stroke="#D7D4B9" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="54" y="222" width="148" height="11" rx="2" fill="#4F6268" stroke="#182735" stroke-width="3"/>
+<g transform="translate(128 53) scale(0.7)">
+<path d="M0 0V-42" fill="none" stroke="#A36639" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M1 -42Q17 -48 31 -38L29 -17Q16 -27 1 -21Z" fill="#BB4850" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 -40Q17 -42 25 -37" fill="none" stroke="#ECD3AC" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+</svg>

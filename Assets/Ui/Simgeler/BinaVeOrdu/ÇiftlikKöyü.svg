@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+<title>Çiftlik köyü — kiremit, sıva, ahşap ve buğday</title>
+<desc>Hegemonya material icon. Transparent canvas; atlas-free solid vector colors.</desc>
+<path d="M29 222L83 196L148 201L227 226L204 235L113 222L54 236Z" fill="#699566" stroke="#182735" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="54" y="120" width="137" height="91" rx="0" fill="#E1D2AA" stroke="#182735" stroke-width="3"/>
+<polygon points="164,118 197,125 197,204 164,212" fill="#4F6268" stroke="#182735" stroke-width="3" stroke-linejoin="round"/>
+<rect x="68" y="70" width="20" height="52" rx="0" fill="#B2B4A6" stroke="#182735" stroke-width="3"/>
+<polygon points="35,127 117,47 211,124 197,137 117,72 48,140" fill="#BB4850" stroke="#182735" stroke-width="3" stroke-linejoin="round"/>
+<path d="M52 123L117 60L192 124M76 109L164 109M94 92H144" fill="none" stroke="#EBA37C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M62 138V203M155 136V208M64 158H156M115 137V205" fill="none" stroke="#855B3D" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="78" y="166" width="28" height="44" rx="2" fill="#422D27" stroke="#182735" stroke-width="3"/>
+<rect x="128" y="147" width="21" height="27" rx="2" fill="#427C98" stroke="#182735" stroke-width="3"/>
+<path d="M139 150V172M130 161H148" fill="none" stroke="#E9D5A7" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="99" cy="190" rx="2" ry="2" fill="#EABF4F" stroke="none" stroke-width="3"/>
+<path d="M30 220V177" fill="none" stroke="#CAAD57" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="26" cy="186" rx="4" ry="7" fill="#EABF4F" stroke="#7F7443" stroke-width="1"/>
+<ellipse cx="34" cy="182" rx="4" ry="7" fill="#EABF4F" stroke="#7F7443" stroke-width="1"/>
+<ellipse cx="26" cy="195" rx="4" ry="7" fill="#EABF4F" stroke="#7F7443" stroke-width="1"/>
+<ellipse cx="34" cy="191" rx="4" ry="7" fill="#EABF4F" stroke="#7F7443" stroke-width="1"/>
+<ellipse cx="26" cy="204" rx="4" ry="7" fill="#EABF4F" stroke="#7F7443" stroke-width="1"/>
+<ellipse cx="34" cy="200" rx="4" ry="7" fill="#EABF4F" stroke="#7F7443" stroke-width="1"/>
+<path d="M213 212V169" fill="none" stroke="#CAAD57" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="209" cy="178" rx="4" ry="7" fill="#EABF4F" stroke="#7F7443" stroke-width="1"/>
+<ellipse cx="217" cy="174" rx="4" ry="7" fill="#EABF4F" stroke="#7F7443" stroke-width="1"/>
+<ellipse cx="209" cy="187" rx="4" ry="7" fill="#EABF4F" stroke="#7F7443" stroke-width="1"/>
+<ellipse cx="217" cy="183" rx="4" ry="7" fill="#EABF4F" stroke="#7F7443" stroke-width="1"/>
+<ellipse cx="209" cy="196" rx="4" ry="7" fill="#EABF4F" stroke="#7F7443" stroke-width="1"/>
+<ellipse cx="217" cy="192" rx="4" ry="7" fill="#EABF4F" stroke="#7F7443" stroke-width="1"/>
+<path d="M227 227V184" fill="none" stroke="#CAAD57" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="223" cy="193" rx="4" ry="7" fill="#EABF4F" stroke="#7F7443" stroke-width="1"/>
+<ellipse cx="231" cy="189" rx="4" ry="7" fill="#EABF4F" stroke="#7F7443" stroke-width="1"/>
+<ellipse cx="223" cy="202" rx="4" ry="7" fill="#EABF4F" stroke="#7F7443" stroke-width="1"/>
+<ellipse cx="231" cy="198" rx="4" ry="7" fill="#EABF4F" stroke="#7F7443" stroke-width="1"/>
+<ellipse cx="223" cy="211" rx="4" ry="7" fill="#EABF4F" stroke="#7F7443" stroke-width="1"/>
+<ellipse cx="231" cy="207" rx="4" ry="7" fill="#EABF4F" stroke="#7F7443" stroke-width="1"/>
+</svg>

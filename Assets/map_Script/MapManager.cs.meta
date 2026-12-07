@@ -1,0 +1,22 @@
+﻿fileFormatVersion: 2
+guid: 09b07ba67a469de4483b8f82b96fcd72
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - idMap: {fileID: 2800000, guid: 2918974dcd392bc4fbe105cd2e5fd27c, type: 3}
+  - mapQuad: {instanceID: 0}
+  - provinceNameText: {instanceID: 0}
+  - provinceInfoText: {instanceID: 0}
+  - politicalMapShader: {fileID: 4800000, guid: 657cb2b5c5e84c0580b2f238c7914133, type: 3}
+  - populationMapShader: {fileID: 4800000, guid: 6bb4345da009456d8d52db7bb422effc, type: 3}
+  - economyMapShader: {fileID: 4800000, guid: 68db08dcc7f24ffbbc91ff8537679a6e, type: 3}
+  - militaryMapShader: {fileID: 4800000, guid: cc053920866c4ad0bd2f05308638f83d, type: 3}
+  - buildingMapShader: {fileID: 4800000, guid: 68638cc5a5a443bea4233b0fe1b288f0, type: 3}
+  - diplomaticMapShader: {fileID: 4800000, guid: 882250f3eed54d1db69e38aad3bdf7d0, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+

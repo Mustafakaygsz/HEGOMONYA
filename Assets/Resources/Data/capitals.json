@@ -1,0 +1,600 @@
+{
+    "capitals": [
+        {
+            "tag": "AE",
+            "province_id": "map_land_06502"
+        },
+        {
+            "tag": "AF",
+            "province_id": "map_r20260921_af_001"
+        },
+        {
+            "tag": "AL",
+            "province_id": "map_r20260921_al_001"
+        },
+        {
+            "tag": "AM",
+            "province_id": "map_land_07730"
+        },
+        {
+            "tag": "AO",
+            "province_id": "map_land_08076"
+        },
+        {
+            "tag": "AR",
+            "province_id": "map_land_06518"
+        },
+        {
+            "tag": "AT",
+            "province_id": "map_r20260921_at_001"
+        },
+        {
+            "tag": "AU",
+            "province_id": "map_land_04890"
+        },
+        {
+            "tag": "AZ",
+            "province_id": "map_land_06338"
+        },
+        {
+            "tag": "BA",
+            "province_id": "map_r20260921_ba_001"
+        },
+        {
+            "tag": "BE",
+            "province_id": "map_r20260921_be_001"
+        },
+        {
+            "tag": "BF",
+            "province_id": "map_land_03495"
+        },
+        {
+            "tag": "BG",
+            "province_id": "map_r20260921_bg_001"
+        },
+        {
+            "tag": "BJ",
+            "province_id": "map_land_06277"
+        },
+        {
+            "tag": "BO",
+            "province_id": "map_land_06552"
+        },
+        {
+            "tag": "BR",
+            "province_id": "map_r20260921_br_001"
+        },
+        {
+            "tag": "BW",
+            "province_id": "map_land_07516"
+        },
+        {
+            "tag": "BY",
+            "province_id": "map_r20260921_by_001"
+        },
+        {
+            "tag": "BZ",
+            "province_id": "map_land_07495"
+        },
+        {
+            "tag": "CA",
+            "province_id": "map_land_05205"
+        },
+        {
+            "tag": "CD",
+            "province_id": "map_land_05842"
+        },
+        {
+            "tag": "CF",
+            "province_id": "map_land_05885"
+        },
+        {
+            "tag": "CH",
+            "province_id": "map_r20260921_ch_001"
+        },
+        {
+            "tag": "CI",
+            "province_id": "map_land_05166"
+        },
+        {
+            "tag": "CL",
+            "province_id": "map_land_06186"
+        },
+        {
+            "tag": "CM",
+            "province_id": "map_land_06181"
+        },
+        {
+            "tag": "CN",
+            "province_id": "map_land_04107"
+        },
+        {
+            "tag": "CO",
+            "province_id": "map_land_08069"
+        },
+        {
+            "tag": "CR",
+            "province_id": "map_land_07140"
+        },
+        {
+            "tag": "CU",
+            "province_id": "map_land_06020"
+        },
+        {
+            "tag": "CY",
+            "province_id": "map_sea_04286__part_02"
+        },
+        {
+            "tag": "CZ",
+            "province_id": "map_r20260921_cz_001"
+        },
+        {
+            "tag": "DE",
+            "province_id": "map_r20260921_de_001"
+        },
+        {
+            "tag": "DJ",
+            "province_id": "map_land_04894"
+        },
+        {
+            "tag": "DK",
+            "province_id": "map_r20260921_dk_001"
+        },
+        {
+            "tag": "DO",
+            "province_id": "map_land_07156"
+        },
+        {
+            "tag": "DZ",
+            "province_id": "map_r20260921_dz_001"
+        },
+        {
+            "tag": "EC",
+            "province_id": "map_land_04366"
+        },
+        {
+            "tag": "EE",
+            "province_id": "map_r20260921_ee_001"
+        },
+        {
+            "tag": "EG",
+            "province_id": "map_land_07789"
+        },
+        {
+            "tag": "EH",
+            "province_id": "map_land_06574"
+        },
+        {
+            "tag": "ER",
+            "province_id": "map_land_07945"
+        },
+        {
+            "tag": "ES",
+            "province_id": "map_r20260921_es_001"
+        },
+        {
+            "tag": "ET",
+            "province_id": "map_land_06950"
+        },
+        {
+            "tag": "FI",
+            "province_id": "map_r20260921_fi_001"
+        },
+        {
+            "tag": "FR",
+            "province_id": "map_r20260921_fr_001"
+        },
+        {
+            "tag": "GA",
+            "province_id": "map_land_06121"
+        },
+        {
+            "tag": "GB",
+            "province_id": "map_r20260921_gb_001"
+        },
+        {
+            "tag": "GE",
+            "province_id": "map_land_05300"
+        },
+        {
+            "tag": "GH",
+            "province_id": "map_land_05757"
+        },
+        {
+            "tag": "GL",
+            "province_id": "map_land_06956"
+        },
+        {
+            "tag": "GN",
+            "province_id": "map_land_07424"
+        },
+        {
+            "tag": "GR",
+            "province_id": "map_r20260921_gr_001"
+        },
+        {
+            "tag": "GT",
+            "province_id": "map_land_05693"
+        },
+        {
+            "tag": "GY",
+            "province_id": "map_land_05143"
+        },
+        {
+            "tag": "HN",
+            "province_id": "map_land_06337"
+        },
+        {
+            "tag": "HR",
+            "province_id": "map_r20260921_hr_001"
+        },
+        {
+            "tag": "HU",
+            "province_id": "map_r20260921_hu_001"
+        },
+        {
+            "tag": "ID",
+            "province_id": "map_r20260921_id_001"
+        },
+        {
+            "tag": "IE",
+            "province_id": "map_r20260921_ie_001"
+        },
+        {
+            "tag": "IN",
+            "province_id": "map_land_05289"
+        },
+        {
+            "tag": "IQ",
+            "province_id": "map_land_06911"
+        },
+        {
+            "tag": "IR",
+            "province_id": "map_land_04906"
+        },
+        {
+            "tag": "IS",
+            "province_id": "map_land_06381"
+        },
+        {
+            "tag": "IT",
+            "province_id": "map_r20260921_it_001"
+        },
+        {
+            "tag": "JO",
+            "province_id": "map_land_07665"
+        },
+        {
+            "tag": "JP",
+            "province_id": "map_r20260921_jp_001"
+        },
+        {
+            "tag": "KE",
+            "province_id": "map_land_05142"
+        },
+        {
+            "tag": "KG",
+            "province_id": "map_land_05403"
+        },
+        {
+            "tag": "KH",
+            "province_id": "map_land_07817"
+        },
+        {
+            "tag": "KP",
+            "province_id": "map_r20260921_kp_001"
+        },
+        {
+            "tag": "KR",
+            "province_id": "map_r20260921_kr_001"
+        },
+        {
+            "tag": "KZ",
+            "province_id": "map_land_04756"
+        },
+        {
+            "tag": "LA",
+            "province_id": "map_land_07634"
+        },
+        {
+            "tag": "LK",
+            "province_id": "map_land_05363"
+        },
+        {
+            "tag": "LR",
+            "province_id": "map_land_04760"
+        },
+        {
+            "tag": "LS",
+            "province_id": "map_land_06368"
+        },
+        {
+            "tag": "LT",
+            "province_id": "map_r20260921_lt_001"
+        },
+        {
+            "tag": "LU",
+            "province_id": "map_r20260921_lu_001"
+        },
+        {
+            "tag": "LV",
+            "province_id": "map_r20260921_lv_001"
+        },
+        {
+            "tag": "LY",
+            "province_id": "map_land_06065"
+        },
+        {
+            "tag": "MA",
+            "province_id": "map_land_07352"
+        },
+        {
+            "tag": "MD",
+            "province_id": "map_r20260921_md_001"
+        },
+        {
+            "tag": "ME",
+            "province_id": "map_r20260921_me_001"
+        },
+        {
+            "tag": "MG",
+            "province_id": "map_land_04994"
+        },
+        {
+            "tag": "MK",
+            "province_id": "map_r20260921_mk_001"
+        },
+        {
+            "tag": "ML",
+            "province_id": "map_land_04192"
+        },
+        {
+            "tag": "MM",
+            "province_id": "map_land_07322"
+        },
+        {
+            "tag": "MN",
+            "province_id": "map_land_05168"
+        },
+        {
+            "tag": "MR",
+            "province_id": "map_land_06811"
+        },
+        {
+            "tag": "MW",
+            "province_id": "map_land_08237"
+        },
+        {
+            "tag": "MX",
+            "province_id": "map_land_08461"
+        },
+        {
+            "tag": "MY",
+            "province_id": "map_land_04495"
+        },
+        {
+            "tag": "MZ",
+            "province_id": "map_land_06762"
+        },
+        {
+            "tag": "NA",
+            "province_id": "map_land_06217"
+        },
+        {
+            "tag": "NC",
+            "province_id": "map_land_08371"
+        },
+        {
+            "tag": "NE",
+            "province_id": "map_land_07498"
+        },
+        {
+            "tag": "NG",
+            "province_id": "map_land_06728"
+        },
+        {
+            "tag": "NI",
+            "province_id": "map_land_03429"
+        },
+        {
+            "tag": "NL",
+            "province_id": "map_r20260921_nl_001"
+        },
+        {
+            "tag": "NO",
+            "province_id": "map_r20260921_no_001"
+        },
+        {
+            "tag": "NZ",
+            "province_id": "map_land_06387"
+        },
+        {
+            "tag": "OM",
+            "province_id": "map_land_05610"
+        },
+        {
+            "tag": "PA",
+            "province_id": "map_land_04968"
+        },
+        {
+            "tag": "PE",
+            "province_id": "map_land_05969"
+        },
+        {
+            "tag": "PG",
+            "province_id": "map_land_05722"
+        },
+        {
+            "tag": "PH",
+            "province_id": "map_land_05270"
+        },
+        {
+            "tag": "PK",
+            "province_id": "map_r20260921_pk_001"
+        },
+        {
+            "tag": "PL",
+            "province_id": "map_r20260921_pl_001"
+        },
+        {
+            "tag": "PT",
+            "province_id": "map_r20260921_pt_001"
+        },
+        {
+            "tag": "PY",
+            "province_id": "map_land_06199"
+        },
+        {
+            "tag": "QA",
+            "province_id": "map_sea_05219"
+        },
+        {
+            "tag": "RO",
+            "province_id": "map_r20260921_ro_001"
+        },
+        {
+            "tag": "RS",
+            "province_id": "map_r20260921_rs_001"
+        },
+        {
+            "tag": "RU",
+            "province_id": "map_land_05784"
+        },
+        {
+            "tag": "SA",
+            "province_id": "map_r20260921_sa_001"
+        },
+        {
+            "tag": "SD",
+            "province_id": "map_land_04740"
+        },
+        {
+            "tag": "SE",
+            "province_id": "map_r20260921_se_001"
+        },
+        {
+            "tag": "SI",
+            "province_id": "map_r20260921_si_001"
+        },
+        {
+            "tag": "SK",
+            "province_id": "map_r20260921_sk_001"
+        },
+        {
+            "tag": "SL",
+            "province_id": "map_land_07375"
+        },
+        {
+            "tag": "SN",
+            "province_id": "map_land_06124"
+        },
+        {
+            "tag": "SO",
+            "province_id": "map_land_08161"
+        },
+        {
+            "tag": "SR",
+            "province_id": "map_land_06812"
+        },
+        {
+            "tag": "SS",
+            "province_id": "map_land_08279"
+        },
+        {
+            "tag": "SV",
+            "province_id": "map_land_06780"
+        },
+        {
+            "tag": "SY",
+            "province_id": "map_land_05709"
+        },
+        {
+            "tag": "TD",
+            "province_id": "map_land_08253"
+        },
+        {
+            "tag": "TF",
+            "province_id": "map_sea_03800__part_02"
+        },
+        {
+            "tag": "TG",
+            "province_id": "map_land_08387"
+        },
+        {
+            "tag": "TH",
+            "province_id": "map_land_07167"
+        },
+        {
+            "tag": "TJ",
+            "province_id": "map_land_08023"
+        },
+        {
+            "tag": "TM",
+            "province_id": "map_land_04193"
+        },
+        {
+            "tag": "TN",
+            "province_id": "map_land_04039"
+        },
+        {
+            "tag": "TR",
+            "province_id": "map_land_07626"
+        },
+        {
+            "tag": "TW",
+            "province_id": "map_land_07285"
+        },
+        {
+            "tag": "TZ",
+            "province_id": "map_land_07863"
+        },
+        {
+            "tag": "UA",
+            "province_id": "map_r20260921_ua_001"
+        },
+        {
+            "tag": "UG",
+            "province_id": "map_land_07455"
+        },
+        {
+            "tag": "US",
+            "province_id": "map_land_08059"
+        },
+        {
+            "tag": "UY",
+            "province_id": "map_land_06775"
+        },
+        {
+            "tag": "UZ",
+            "province_id": "map_land_07654"
+        },
+        {
+            "tag": "VE",
+            "province_id": "map_land_08017"
+        },
+        {
+            "tag": "VN",
+            "province_id": "map_land_06332"
+        },
+        {
+            "tag": "XK",
+            "province_id": "map_r20260921_xk_001"
+        },
+        {
+            "tag": "YE",
+            "province_id": "map_land_04632"
+        },
+        {
+            "tag": "ZA",
+            "province_id": "map_land_06166"
+        },
+        {
+            "tag": "ZM",
+            "province_id": "map_land_06289"
+        },
+        {
+            "tag": "ZW",
+            "province_id": "map_land_05222"
+        }
+    ]
+}
